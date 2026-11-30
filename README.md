@@ -16,3 +16,21 @@ Sur cette page, on retrouve notamment :
 - le casting, avec un aperçu au survol et une page dédiée pour chaque acteur ;
 - des informations sur le coût et les plateformes où regarder le film, avec des liens directs ;
 - une citation aléatoire pour apporter une touche éditoriale.
+
+## Direction visuelle
+
+Le projet cherche à créer une expérience immersive sans compliquer l’accès à l’information. Le header en parallaxe et les couleurs "flat" et désaturées s’inspirent du site de [Firewatch](https://www.firewatchgame.com), tandis que les cartes et leurs animations au survol s’inspirent d’exemples de [UIverse](https://uiverse.io). Sur une fiche film, les couleurs d’accent du film se fondent progressivement dans une palette sombre et neutre.
+
+## Maquette
+
+Cette maquette présente le parcours principal : le carrousel de la page d’accueil mène à une fiche film, puis les éléments de casting et les plateformes renvoient vers leurs pages ou leurs liens respectifs.
+
+![Maquette du site : page d’accueil et fiche film](img/plan.png)
+
+## Films concernés
+
+- The Odyssey
+- Oppenheimer
+- TENET
+- Inception
+- Interstellar
