@@ -81,7 +81,7 @@ main {
     transition: background-color 0.2s ease;
 }
 
-.option-button a {
+.navbar a, .option-button a {
     color: var(--muted);
     text-decoration: none;
 }

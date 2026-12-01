@@ -1,45 +1,58 @@
-body {
+:root {
+    color-scheme: dark;
     --bg: #171a21;
-    --bg-text: #a5adba;
-    --accent-color: #9cc2ff;  /* Default accent color */
-    --glass-bg: rgba(41, 47, 59, 0.72);
-    --shadow-color: rgba(0, 0, 0, 0.38);
-    margin: 0;
-    padding: 0;
+    --surface: #202630;
+    --surface-light: #29313d;
+    --text: #e6e9ef;
+    --muted: #a5adba;
+    --accent: #9cc2ff;
+    --border: rgba(156, 194, 255, 0.2);
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
-nav {
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text);
+    background: var(--bg);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
     position: fixed;
     top: 10px;
     left: 50%;
-    transform: translateX(-50%);
-    box-sizing: border-box;
+    z-index: 100;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 20px;
-    gap: 20px;
     width: min(95%, 1200px);
     height: 60px;
-    z-index: 100;
-    background-color: var(--glass-bg);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-radius: 10px;
-    box-shadow: 0px 0px 10px var(--shadow-color);
+    padding: 10px 20px;
+    transform: translateX(-50%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    background: rgba(41, 47, 59, 0.88);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
-    min-width: 182px;
-    height: 35px;
     gap: 10px;
-}
-
-.logo-icon {
-    flex: 0 0 auto;
 }
 
 .logo-icon img {
@@ -47,62 +60,40 @@ nav {
     width: 35px;
     height: 35px;
     border-radius: 50%;
+    object-fit: cover;
 }
 
-.logo-name {
-    color: var(--bg-text);
-    font-weight: bold;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 12px;
-    white-space: nowrap;
+.logo-name h1 {
+    margin: 0;
+    color: var(--text);
+    font-size: 15px;
 }
 
 .options {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    height: 35px;
     gap: 8px;
 }
 
 .option-button {
-    background-color: transparent;
-    color: var(--bg-text);
-    border: none;
     padding: 8px 12px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s, color 0.3s;
+    border-radius: 7px;
+    transition: background-color 0.2s ease;
+}
+
+.navbar a, .option-button a {
+    color: var(--muted);
+    text-decoration: none;
 }
 
 .option-button:hover,
-.option-button:focus-visible {
-    background-color: var(--glass-bg);
-    color: var(--accent-color);
-    outline: none;
+.option-button:focus-within {
+    background: var(--surface-light);
 }
 
-@media (max-width: 600px) {
-    nav {
-        width: calc(100% - 20px);
-        padding: 8px 10px;
-    }
-
-    .logo {
-        min-width: 0;
-    }
-
-    .logo-name {
-        display: none;
-    }
-
-    .options {
-        gap: 2px;
-    }
-
-    .option-button {
-        padding: 8px;
-    }
+.option-button:hover a,
+.option-button:focus-within a {
+    color: var(--accent);
 }
 
 .content {
