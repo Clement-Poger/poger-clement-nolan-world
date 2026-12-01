@@ -187,6 +187,22 @@ main {
     font-weight: 600;
 }
 
+details>summary {
+  list-style-type: none;
+}
+
+details>summary::-webkit-details-marker {
+  display: none;
+}
+
+details>summary::before {
+  content: '';
+}
+
+details[open]>summary::before {
+  content: '';
+}
+
 @media (max-width: 700px) {
     .site-footer {
         grid-template-columns: 1fr;
@@ -220,9 +236,4 @@ main {
     .faq-item {
         padding: 18px;
     }
-}
-
-
-.faq-item>details>summary::-webkit-details-marker {
-  display: none;
 }
