@@ -132,18 +132,23 @@
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
         <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom">
+        <input type="text" id="nom" name="nom" placeholder="Micheal" required>
         <label for="email">E-mail</label>
-        <input type="email" id="email" name="email">
+        <input type="email" id="email" name="email" placeholder="Caine" required>
         <label for="date">Date</label>
-        <input type="date" id="date" name="date">
+        <input type="date" id="date" name="date" required>
         <label for="places">Nombre de places</label>
-        <input type="number" id="places" name="places" min="1" max="10">
+        <input type="number" id="places" name="places" placeholder="1" min="1" max="10" required>
         <label for="message">Message</label>
         <textarea id="message" name="message"></textarea>
+        <label for="program">
+          <input id="program" name="program" type="checkbox"> Recevoir le Programme
+        </label>
+        <div class="buttons">
+          <button type="submit">Réserver</button>
+          <button type="reset">Annuler</button>
+        </div>
       </form>
-      <button type="submit">Réserver</button>
-      <button type="reset">Annuler</button>
     </section>
     
     <style>
@@ -175,6 +180,12 @@
         outline: none;
         border-color: #4CAF50;
       }
+      .buttons {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 0.5rem;
+      }
+
       button {
         padding: 0.5rem 1rem;
         margin-top: 0.5rem;
@@ -215,13 +226,14 @@
       const date = document.getElementById('date').value;
       const places = document.getElementById('places').value;
       const message = document.getElementById('message').value;
+      const program = document.getElementById('program').value;
 
       if (!nom || !email || !date || !places) {
         alert('Veuillez remplir tous les champs obligatoires.');
         return;
       }
 
-      alert(`Réservation confirmée pour ${nom} le ${date} pour ${places} place(s).`);
+      alert(`Réservation confirmée: \n- Nom: ${nom}\n- Mail: ${email} \n- Date: ${date} \n- Places: ${places} place(s) \n- Message: ${message} \n- Programme: ${(program) ? "Oui" : "Non"}.`);
       form.reset();
     });
 
