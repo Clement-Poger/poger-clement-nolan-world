@@ -1,0 +1,148 @@
+/* =========================================================
+   Thème « Ciné Loire » – NE PAS MODIFIER CE FICHIER
+   Il habille les balises HTML et quelques classes :
+   .a-la-une  .grille  .carte  .badge  .prix  .bouton
+   Lis le guide du thème pour savoir comment t'en servir.
+   ========================================================= */
+
+:root {
+  --noir: #111111;
+  --violet: #4B00EB;
+  --jaune: #DDF849;
+  --fond: #F4F4F6;
+  --gris: #666666;
+  --rayon: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fond);
+  color: var(--noir);
+  line-height: 1.5;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--violet); }
+
+/* ---------- En-tête et menu ---------- */
+body > header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 6%;
+  background: var(--noir); color: #fff;
+}
+body > header p { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: .5px; }
+body > header strong { color: var(--jaune); }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+nav a {
+  display: block; padding: 6px 14px; border-radius: 999px;
+  color: #fff; text-decoration: none; font-weight: 600;
+}
+nav a:hover { background: var(--jaune); color: var(--noir); }
+
+/* ---------- Contenu principal ---------- */
+main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
+h1 { font-size: 2.2rem; margin: 10px 0 20px; }
+h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: var(--jaune); border-radius: 3px; }
+h2 { font-size: 1.6rem; margin: 0 0 16px; }
+main > section { margin: 48px 0; }
+
+/* ---------- Article à la une ---------- */
+.a-la-une {
+  display: grid; grid-template-columns: 1.2fr 1fr; overflow: hidden;
+  background: var(--noir); color: #fff; border-radius: var(--rayon);
+}
+.a-la-une img { width: 100%; height: 100%; object-fit: cover; }
+.a-la-une > :not(img) { margin-left: 28px; margin-right: 28px; }
+.a-la-une h2 { margin-top: 28px; color: var(--jaune); }
+.a-la-une time { color: #bbb; font-size: .9rem; }
+.a-la-une .bouton { margin-bottom: 28px; justify-self: start; }
+.a-la-une { grid-auto-flow: dense; }
+.a-la-une img { grid-column: 1; grid-row: 1 / span 10; }
+.a-la-une > :not(img) { grid-column: 2; }
+
+/* ---------- Grille de cartes ---------- */
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.carte {
+  background: #fff; border-radius: var(--rayon); overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08); transition: transform .2s;
+  padding-bottom: 16px;
+}
+.carte:hover { transform: translateY(-6px); }
+.carte img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.carte > :not(img) { margin-left: 16px; margin-right: 16px; }
+.carte h3 { margin-top: 14px; margin-bottom: 4px; }
+.carte p { color: var(--gris); margin-top: 0; }
+
+/* ---------- Petites étiquettes ---------- */
+.badge {
+  display: inline-block; margin: 2px 4px 2px 0; padding: 3px 12px;
+  border-radius: 999px; background: var(--violet); color: #fff;
+  font-weight: 700; font-size: .85rem;
+}
+.prix {
+  display: inline-block; padding: 2px 10px; border-radius: 8px;
+  background: var(--jaune); color: var(--noir); font-weight: 800;
+}
+.bouton {
+  display: inline-block; padding: 12px 24px; border-radius: 999px;
+  background: var(--jaune); color: var(--noir); font-weight: 800; text-decoration: none;
+}
+.bouton:hover { background: #fff; }
+
+/* ---------- Tableau ---------- */
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+caption { text-align: left; font-weight: 700; padding: 0 0 10px; color: var(--gris); }
+thead th { background: var(--violet); color: #fff; }
+th, td { padding: 12px 16px; text-align: left; }
+tbody tr:nth-child(even) { background: #F1EDFF; }
+tbody th { font-weight: 700; }
+
+/* ---------- Formulaire ---------- */
+form {
+  display: grid; gap: 6px; max-width: 560px; padding: 28px;
+  background: #fff; border-radius: var(--rayon); box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+label { font-weight: 600; margin-top: 8px; }
+input, select, textarea {
+  font: inherit; padding: 10px 12px; border: 2px solid #ddd; border-radius: 10px; background: #fff;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--violet); }
+input:user-invalid { border-color: #C0392B; }
+fieldset { border: 2px solid #eee; border-radius: 10px; margin-top: 10px; }
+legend { font-weight: 700; padding: 0 6px; }
+fieldset label { font-weight: 400; margin-right: 14px; }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--violet); width: 18px; height: 18px; vertical-align: middle; }
+button {
+  margin-top: 14px; padding: 14px; border: 0; border-radius: 999px;
+  background: var(--violet); color: #fff; font: inherit; font-weight: 800; cursor: pointer;
+}
+button:hover { background: var(--noir); }
+
+/* ---------- Encadré ---------- */
+aside {
+  margin: 48px 0; padding: 20px 24px; border-left: 8px solid var(--violet);
+  background: var(--jaune); border-radius: var(--rayon);
+}
+aside h2 { margin-bottom: 4px; }
+
+/* ---------- FAQ ---------- */
+details { background: #fff; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
+summary { font-weight: 700; cursor: pointer; }
+details[open] summary { color: var(--violet); }
+
+/* ---------- Pied de page ---------- */
+body > footer { background: var(--noir); color: #bbb; text-align: center; padding: 28px 6%; }
+body > footer a { color: var(--jaune); }
+address { font-style: normal; }
+
+/* ---------- Téléphone ---------- */
+@media (max-width: 700px) {
+  .a-la-une { grid-template-columns: 1fr; }
+  .a-la-une img { grid-row: auto; aspect-ratio: 16 / 9; }
+  .a-la-une > :not(img) { grid-column: 1; }
+  h1 { font-size: 1.7rem; }
+}
