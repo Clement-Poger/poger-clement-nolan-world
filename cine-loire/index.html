@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ciné Loire, le petit cinéma associatif d'Orléans : programme, tarifs et réservation.">
+  <title>Ciné Loire - Le petit cinéma d'Orléans</title>
+</head>
+<body>
+
+  <header>
+    <p><strong>Ciné</strong> Loire</p>
+    <nav>
+      <ul>
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#reservation">Réserver</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Le petit cinéma d'Orléans</h1>
+
+    <article>
+      <h2>Le film de la semaine : Les Pieds dans la Loire</h2>
+      <p>Publié le <time datetime="2026-12-01">1er décembre 2026</time></p>
+      <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.</p>
+    </article>
+
+    <section id="programme">
+      <h2>À l'affiche</h2>
+      <!-- À toi 1 -->
+      <div class="grille">
+        <article class="carte">
+          <h3>Les Pieds dans la Loire</h3>
+          <p>Comédie · 1h38</p>
+          <span class="badge">14h00</span>
+          <span class="badge">20h45</span>
+        </article>
+        <article class="carte">
+          <h3>Le Robot qui voulait dormir</h3>
+          <p>Animation · 1h22</p>
+          <span class="badge">10h30</span>
+          <span class="badge">16h30</span>
+        </article>
+        <article class="carte">
+          <h3>Nuit noire sur le pont George-V</h3>
+          <p>Thriller · 1h54</p>
+          <span class="badge">18h15</span>
+          <span class="badge">22h00</span>
+        </article>
+      </div>
+    </section>
+    
+    <style>
+      .grille {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+      }
+      .carte {
+        border: 1px solid #ccc;
+        padding: 1rem;
+        border-radius: 5px;
+      }
+      .badge {
+        display: inline-block;
+        background-color: #eee;
+        padding: 0.2rem 0.5rem;
+        margin-right: 0.5rem;
+        border-radius: 3px;
+      }
+    </style>
+
+    <section id="tarifs">
+      <h2>Tarifs</h2>
+      <!-- À toi 2 -->
+      <table>
+        <caption>Prix d'une place, toutes séances</caption>
+        <thead>
+          <tr>
+            <th scope="col">Public</th>
+            <th scope="col">Quand ?</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Plein tarif</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">9 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Étudiant</th>
+            <td>Du lundi au jeudi</td>
+            <td><span class="prix">5 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Moins de 14 ans</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">4,50 €</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th, td {
+        border: 1px solid #ccc;
+        padding: 0.5rem;
+        text-align: left;
+      }
+      caption {
+        caption-side: top;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+      .prix {
+        font-weight: bold;
+      }
+    </style>
+
+
+    <section>
+      <h2>Réserver</h2>
+      <!-- À toi 3 et 4 -->
+      <form action="/reserver" method="post">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places" min="1" max="10">
+        <label for="message">Message</label>
+        <textarea id="message" name="message"></textarea>
+      </form>
+      <button type="submit">Réserver</button>
+      <button type="reset">Annuler</button>
+    </section>
+    
+    <style>
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      label {
+        font-weight: bold;
+      }
+      input {
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+      }
+      textarea {
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        min-height: 25px;
+        border-radius: 3px;
+        resize: vertical;
+      }
+      textarea:focus, input:focus {
+        outline: none;
+        border-color: #4CAF50;
+      }
+      textarea:active {
+        outline: none;
+        border-color: #4CAF50;
+      }
+      button {
+        padding: 0.5rem 1rem;
+        margin-top: 0.5rem;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+      button[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+      }
+      button[type="reset"] {
+        background-color: #f44336;
+        color: white;
+      }
+    </style>
+
+    <aside>
+      <h2>Le saviez-vous ?</h2>
+      <p>Le Ciné Loire est une salle associative de 120 places, ouverte depuis 1987 et tenue par des bénévoles.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <address>Ciné Loire · 3 rue du Cinéma · 45000 Orléans</address>
+    <p><a href="mentions.html">Mentions légales</a> · <a href="mailto:contact@cine-loire.fr">contact@cine-loire.fr</a></p>
+  </footer>
+
+  <script>
+    const form = document.querySelector('form');
+    const submitButton = document.querySelector('button[type="submit"]');
+    const resetButton = document.querySelector('button[type="reset"]');
+
+    submitButton.addEventListener('click', (event) => {
+      event.preventDefault();
+      const nom = document.getElementById('nom').value;
+      const email = document.getElementById('email').value;
+      const date = document.getElementById('date').value;
+      const places = document.getElementById('places').value;
+      const message = document.getElementById('message').value;
+
+      if (!nom || !email || !date || !places) {
+        alert('Veuillez remplir tous les champs obligatoires.');
+        return;
+      }
+
+      alert(`Réservation confirmée pour ${nom} le ${date} pour ${places} place(s).`);
+      form.reset();
+    });
+
+    resetButton.addEventListener('click', () => {
+      form.reset();
+    });
+  </script>
+</body>
+</html>
