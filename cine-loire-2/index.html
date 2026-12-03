@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- Ciné Loire, version réparée (fin du jour 3) -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ciné Loire, le petit cinéma associatif d'Orléans : programme, tarifs et réservation.">
+  <title>Ciné Loire - Le petit cinéma d'Orléans</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <p><strong>Ciné</strong> Loire</p>
+    <nav>
+      <ul>
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#reservation">Réserver</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Le petit cinéma d'Orléans</h1>
+
+    <article class="a-la-une">
+      <img src="img/a-la-une.jpg" alt="La Loire au coucher du soleil, avec les piles d'un pont">
+      <h2>Le film de la semaine : Les Pieds dans la Loire</h2>
+      <p>Publié le <time datetime="2026-12-01">1er décembre 2026</time></p>
+      <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.</p>
+      <a class="bouton" href="#reservation">Réserver ma place</a>
+    </article>
+
+    <section id="programme">
+      <h2>À l'affiche</h2>
+      <div class="grille">
+        <article class="carte">
+          <img src="img/pieds-loire.jpg" alt="Affiche du film Les Pieds dans la Loire">
+          <h3>Les Pieds dans la Loire</h3>
+          <p>Comédie · 1h38</p>
+          <span class="badge">14h00</span>
+          <span class="badge">20h45</span>
+        </article>
+        <article class="carte">
+          <img src="img/robot.jpg" alt="Affiche du film Le Robot qui voulait dormir">
+          <h3>Le Robot qui voulait dormir</h3>
+          <p>Animation · 1h22</p>
+          <span class="badge">10h30</span>
+          <span class="badge">16h30</span>
+        </article>
+        <article class="carte">
+          <img src="img/nuit-noire.jpg" alt="Affiche du film Nuit noire sur le pont George-V">
+          <h3>Nuit noire sur le pont George-V</h3>
+          <p>Thriller · 1h54</p>
+          <span class="badge">18h15</span>
+          <span class="badge">22h00</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="tarifs">
+      <h2>Tarifs</h2>
+      <table>
+        <caption>Prix d'une place, toutes séances</caption>
+        <thead>
+          <tr>
+            <th scope="col">Public</th>
+            <th scope="col">Quand ?</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Plein tarif</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">9 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Étudiant</th>
+            <td>Du lundi au jeudi</td>
+            <td><span class="prix">5 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Moins de 14 ans</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">4,50 €</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="reservation">
+      <h2>Réserver</h2>
+      <form action="/reserver" method="post">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places" min="1" max="10" value="1">
+
+        <label for="message">Un message ?</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+
+        <p>
+          <input type="checkbox" id="lettre" name="lettre">
+          <label for="lettre">Recevoir le programme</label>
+        </p>
+
+        <button type="submit">Réserver</button>
+      </form>
+    </section>
+
+    <aside>
+      <h2>Le saviez-vous ?</h2>
+      <p>Le Ciné Loire est une salle associative de 120 places, ouverte depuis 1987 et tenue par des bénévoles.</p>
+    </aside>
+
+    <section id="faq">
+      <h2>Questions fréquentes</h2>
+      <details>
+        <summary>Faut-il réserver ?</summary>
+        <p>Non, mais c'est conseillé le samedi soir : la salle est souvent pleine.</p>
+      </details>
+      <details>
+        <summary>La salle est-elle accessible en fauteuil ?</summary>
+        <p>Oui, l'entrée et 6 places sont accessibles de plain-pied.</p>
+      </details>
+      <details>
+        <summary>Peut-on venir avec du pop-corn ?</summary>
+        <p>Oui, à condition de ne pas le jeter sur l'écran.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ciné Loire · 3 rue du Cinéma · 45000 Orléans</p>
+    <p><a href="mentions.html">Mentions légales</a> · <a href="mailto:contact@cine-loire.fr">contact@cine-loire.fr</a></p>
+  </footer>
+
+</body>
+</html>
