@@ -20,13 +20,50 @@ body {
    color: #F2F0FF;
 }
 
+header {
+   position: sticky;
+   top: 0;
+   z-index: 100;
+}
+
 .entete, .pied {
    background-color: #070512;
    padding: 10px 30px;
 }
 
-a {
-   color: #00E5FF;
+.menu, .reseaux {
+   display: flex;
+   list-style: none;
+   flex-direction: row;
+   gap: 10px;
+   justify-content: center;
+   padding: 0;
+}
+
+.menu a, footer > .reseaux a {
+   color: #fff;
+   text-decoration: none;
+}
+
+.menu a:hover::after, footer > .reseaux a:hover::after {
+   transform: scaleX(1);
+}
+
+.menu a, footer > .reseaux a {
+   position: relative;
+}
+
+.menu a::after, footer > .reseaux a::after {
+   content: "";
+   position: absolute;
+   left: 0;
+   bottom: -4px;
+   width: 100%;
+   height: 2px;
+   background-color: #FF2D8B;
+   transform: scaleX(0);
+   transform-origin: left;
+   transition: transform 0.3s ease;
 }
 
 .logo {
@@ -47,15 +84,6 @@ img {
    background-size: cover;
    padding: 80px 30px;
    border-radius: 16px;
-}
-
-.menu, .reseaux {
-   display: flex;
-   list-style: none;
-   flex-direction: row;
-   gap: 10px;
-   justify-content: center;
-   padding: 0;
 }
 
 nav {
@@ -90,4 +118,30 @@ nav {
    grid-template-columns: repeat(2, 1fr);
    gap: 1em;
    padding: 1em;
+}
+
+.badge {
+   display: inline-block;
+   padding: 4px 12px;
+   border-radius: 20px;
+   background-color: #FF3D8B;
+   color: #fff;
+}
+
+.bouton {
+   display: inline-block;
+   padding: 12px 16px;
+   border-radius: 20px;
+   background-color: #00E5FF;
+   color: #0E0B1F;
+   font-weight: bold;
+   text-decoration: none;
+}
+
+.bloc {
+   background-color: #1B1638;
+   border-radius: 20px;
+   box-shadow: 0 0 20px #070512;
+   padding: 5px 20px;
+   margin-bottom: 10px;
 }
