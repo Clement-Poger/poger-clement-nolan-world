@@ -1,0 +1,93 @@
+/* =====================================================
+   style.css : la feuille de style de Pixel Arena
+   Tu écris tout ici, atelier après atelier.
+   ===================================================== */
+
+* {
+   box-sizing: border-box;
+}
+
+main {
+   max-width: 1000px;
+   margin: 0 auto;
+   padding: 20px;
+}
+
+body {
+   margin: 0;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   background-color: #0E0B1F;
+   color: #F2F0FF;
+}
+
+.entete, .pied {
+   background-color: #070512;
+   padding: 10px 30px;
+}
+
+a {
+   color: #00E5FF;
+}
+
+.logo {
+   font-size: 24px;
+   font-weight: bold;
+   color: #FF2D8B;
+}
+
+img {
+   max-width: 100%;
+}
+
+.hero {
+   background-image: 
+   linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+   url("../img/hero.jpg");
+   background-position: center;
+   background-size: cover;
+   padding: 80px 30px;
+   border-radius: 16px;
+}
+
+.menu, .reseaux {
+   display: flex;
+   list-style: none;
+   flex-direction: row;
+   gap: 10px;
+   justify-content: center;
+   padding: 0;
+}
+
+nav {
+   display: flex;
+   align-items: center;
+}
+
+.entete {
+   display: flex;
+   justify-content: space-between;
+}
+
+.pied > p {
+      text-align: center;
+      padding: 0;
+}
+
+.carte {
+   background-color: #1B1638;
+   padding: 14px;
+   border-radius: 10px;
+   box-shadow: #070512 0 0 20px;
+}
+
+.carte img {
+   border-radius: 10px;
+   width: 100%;
+}
+
+.grille {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   gap: 1em;
+   padding: 1em;
+}
