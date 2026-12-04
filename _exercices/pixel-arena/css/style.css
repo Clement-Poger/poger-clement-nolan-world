@@ -115,7 +115,7 @@ nav {
 
 .grille {
    display: grid;
-   grid-template-columns: repeat(2, 1fr);
+   grid-template-columns: repeat(4, 1fr);
    gap: 1em;
    padding: 1em;
 }
@@ -138,10 +138,18 @@ nav {
    text-decoration: none;
 }
 
+.tournois {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr); */
+   gap: 20px;
+   margin-top: 40px;
+}
+
 .bloc {
    background-color: #1B1638;
-   border-radius: 20px;
    box-shadow: 0 0 20px #070512;
-   padding: 5px 20px;
-   margin-bottom: 10px;
+   border-radius: 20px;
+   padding: 16px;
+   border-left: #FF2D8B solid 6px;
 }

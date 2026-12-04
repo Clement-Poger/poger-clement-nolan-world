@@ -1,0 +1,416 @@
+{
+    "interstellar" : {
+        "name": "Interstellar",
+        "year": "2014",
+        "poster": "../img/posters/interstellar.jpg",
+        "logo": "../img/movies-logo/interstellar_logo.jpg",
+        "movie_colors": {
+            "primary_color": [94, 110, 122],
+            "secondary_color": [10, 10, 15]
+        },
+        "trailers_link": {
+            "us":"https://www.youtube.com/watch?v=zSWdZVtXT7E",
+            "fr":"https://www.youtube.com/watch?v=VaOijhK3CRU"
+        },
+        "description": "Quick Description",
+        "synopsis": "Quick Synopsis",
+        "why_watch": "",
+        "where_watch": [
+            {
+                "platform-name":"Netflix",
+                "link":"https://www.netflix.com/title/70305903"
+            }
+        ],
+        "actors":[
+            {
+                "actor_id": 0,
+                "name":"Matthew McConaughey",
+                "role":"Joseph Cooper"
+            },
+            {
+                "actor_id": 1,
+                "name":"Anne Hathaway",
+                "role":"Dr. Amelia Brand"
+            },
+            {
+                "actor_id": 2,
+                "name":"Michael Caine",
+                "role":"Dr. Brand"
+            },
+            {
+                "actor_id": 3,
+                "name":"Matt Damon",
+                "role":"Dr. Mann"
+            },
+            {
+                "actor_id": 4,
+                "name":"Jessica Chastain",
+                "role":"Murphy Cooper (Adulte)"
+            },
+            {
+                "actor_id": 5,
+                "name":"Casey Affleck",
+                "role":"Tom Cooper (Adulte)"
+            },
+            {
+                "actor_id": 6,
+                "name":"Mackenzie Foy",
+                "role":"Murphy Cooper (Jeune)"
+            },
+            {
+                "actor_id": 7,
+                "name":"Timothee Chalamet",
+                "role":"Tom Cooper (Jeune)"
+            }
+        ],
+        "citations": [
+            {
+                "text":"We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+                "author":"Joseph Cooper"
+            },
+            {
+                "text":"Mankind was born on Earth. It was never meant to die here.",
+                "author":"Joseph Cooper"
+            },
+            {
+                "text":"When you become a parent, one thing becomes really clear. And that's that you want to make sure your children feel safe. And that rules out telling a 10-year old that the world's ending.",
+                "author":"Joseph Cooper"
+            },
+            {
+                "text":"Cooper, this is no time for caution.",
+                "author":"CASE"
+            }
+        ]
+    },
+    "inception" : {
+        "name": "Inception",
+        "year": "2010",
+        "poster": "../img/posters/inception.jpg",
+        "logo": "../img/movies-logo/inception_logo.svg",
+        "movie_colors": {
+            "primary_color": [226, 48, 70],
+            "secondary_color": [29, 40, 48]
+        },
+        "trailers_link": {
+            "us":"https://www.youtube.com/watch?v=JE9z-gy4De4",
+            "fr":"https://www.youtube.com/watch?v=HcoZbHBDHQA"
+        },
+        "description": "Quick Description",
+        "synopsis": "Quick Synopsis",
+        "why_watch": "",
+        "where_watch": [
+            {
+                "platform-name":"Netflix",
+                "link":"https://www.netflix.com/title/70131314"
+            }
+        ],
+        "actors":[
+            {
+                "actor_id": 8,
+                "name":"Leonardo DiCaprio",
+                "role":"Coob"
+            },
+            {
+                "actor_id": 9,
+                "name":"Cillian Murphy",
+                "role":"Robert Fischer Jr."
+            },
+            {
+                "actor_id": 10,
+                "name":"Joseph Gorfon-Levitt",
+                "role":"Arthur"
+            },
+            {
+                "actor_id": 11,
+                "name":"Tom Hardy",
+                "role":"Eames"
+            },
+            {
+                "actor_id": 12,
+                "name":"Elliot Page",
+                "role":"Ariadne"
+            },
+            {
+                "actor_id": 13,
+                "name":"Marion Cotillard",
+                "role":"Mall"
+            },
+            {
+                "actor_id": 14,
+                "name":"Ken Watanabe",
+                "role":"Saito"
+            },
+            {
+                "actor_id": 15,
+                "name":"Michael Caine",
+                "role":"Professeur Miles"
+            }
+        ],
+        "citations": [
+            {
+                "text":"Don't you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone!",
+                "author":"Saito"
+            },
+            {
+                "text":"Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange.",
+                "author":"Cobb"
+            },
+            {
+                "text":"An idea is like a virus, resilient, highly contagious. The smallest seed of an idea can grow. It can grow to define or destroy you.",
+                "author":"Cobb"
+            },
+            {
+                "text":"The dreamer can always remember the genesis of the idea. True inspiration is impossible to fake.",
+                "author":"Arthur"
+            }
+        ]
+    },
+    "tenet" : {
+        "name": "Tenet",
+        "year": "2020",
+        "poster": "../img/posters/tenet.jpg",
+        "logo": "../img/movies-logo/tenet_logo.webp",
+        "movie_colors": {
+            "primary_color": [210, 201, 176],
+            "secondary_color": [168, 167, 152]
+        },
+        "trailers_link": {
+            "us":"https://www.youtube.com/watch?v=L3pk_TBkihU",
+            "fr":"https://www.youtube.com/watch?v=6UG5LJQNjts"
+        },
+        "description": "Quick Description",
+        "synopsis": "Quick Synopsis",
+        "why_watch": "",
+        "where_watch": [
+            {
+                "platform-name":"Netflix",
+                "link":"https://www.netflix.com/title/81198930"
+            }
+        ],
+        "actors":[
+            {
+                "actor_id": 16,
+                "name":"John David Washington",
+                "role":"The Protagonist"
+            },
+            {
+                "actor_id": 17,
+                "name":"Robert Pattinson",
+                "role":"Neil"
+            },
+            {
+                "actor_id": 18,
+                "name":"Elizabeth Debicki",
+                "role":"Kat"
+            },
+            {
+                "actor_id": 2,
+                "name":"Michael Caine",
+                "role":"Michael Crosby"
+            },
+            {
+                "actor_id": 19,
+                "name":"Kenneth Branagh",
+                "role":"Andrei Sator"
+            },
+            {
+                "actor_id": 20,
+                "name":"Dimple Kapadia",
+                "role":"Priya Singh"
+            },
+            {
+                "actor_id": 21,
+                "name":"Himesh Patel",
+                "role":"Mahir"
+            },
+            {
+                "actor_id": 22,
+                "name":"Fiona Dourif",
+                "role":"Wheeler"
+            }
+        ],
+        "citations": [
+            {
+                "text":"Don't try to understand it. Feel it.",
+                "author":"Barbara"
+            },
+            {
+                "text":"Lying is the Standard Operational Procedure.",
+                "author":"Neil"
+            },
+            {
+                "text":"What's happened, happened.",
+                "author":"Neil"
+            },
+            {
+                "text":"I realized we're both working for me.",
+                "author":"The Protagonist"
+            }
+        ]
+    },
+    "oppenheimer" : {
+        "name": "Oppenheimer",
+        "year": "2023",
+        "poster": "../img/posters/oppenheimer.jpg",
+        "logo": "../img/movies-logo/oppenheimer_logo.png",
+        "movie_colors": {
+            "primary_color": [242, 140, 40],
+            "secondary_color": [26, 14, 8]
+        },
+        "trailers_link": {
+            "us":"https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+            "fr":"https://www.youtube.com/watch?v=CoXtvSRpHgM"
+        },
+        "description": "Quick Description",
+        "synopsis": "Quick Synopsis",
+        "why_watch": "",
+        "where_watch": [
+            {
+                "platform-name":"Netflix",
+                "link":"https://www.netflix.com/title/81198930"
+            }
+        ],
+        "actors":[
+            {
+                "actor_id": 9,
+                "name":"Cillian Murphy",
+                "role":"Robert Oppenheimer"
+            },
+            {
+                "actor_id": 23,
+                "name":"Kitty Oppenheimer",
+                "role":"Neil"
+            },
+            {
+                "actor_id": 24,
+                "name":"Florence Pugh",
+                "role":"Jean Tatlock"
+            },
+            {
+                "actor_id": 25,
+                "name":"Josh Hartnett",
+                "role":"Ernest Lawrence"
+            },
+            {
+                "actor_id": 3,
+                "name":"Matt Damon",
+                "role":"Leslie Groes"
+            },
+            {
+                "actor_id": 26,
+                "name":"Ben Safdie",
+                "role":"Edward Teller"
+            },
+            {
+                "actor_id": 27,
+                "name":"Robert Downey Jr.",
+                "role":"Lewis Strauss"
+            },
+            {
+                "actor_id": 28,
+                "name":"Tom Conti",
+                "role":"Albert Einstein"
+            }
+        ],
+        "citations": [
+            {
+                "text":"They won't fear it until they understand it. And they won't understand it until they've used it.",
+                "author":"Robert Oppenheimer"
+            },
+            {
+                "text":"Now I am become Death, the destroyer of worlds.",
+                "author":"Robert Oppenheimer"
+            },
+            {
+                "text":"I don't wish the culmination of three centuries of physics to be a weapon of mass destruction.",
+                "author":"Isidor Rabi"
+            },
+            {
+                "text":"We imagine a future, and our imaginings horrify us.",
+                "author":"Robert Oppenheimer"
+            }
+        ]
+    },
+    "the-odyssey" : {
+        "name": "The Odyssey",
+        "year": "2026",
+        "poster": "../img/posters/the_odyssey.jpg",
+        "logo": "../img/movies-logo/the_odyssey_logo.png",
+        "movie_colors": {
+            "primary_color": [169, 88, 29],
+            "secondary_color": [11, 0, 55]
+        },
+        "trailers_link": {
+            "us":"https://www.youtube.com/watch?v=f_bKjZeJBBI",
+            "fr":"https://www.youtube.com/watch?v=dGPaUiHt958"
+        },
+        "description": "Quick Description",
+        "synopsis": "Quick Synopsis",
+        "why_watch": "",
+        "where_watch": "None",
+        "actors":[
+            {
+                "actor_id": 29,
+                "name":"Matt Damon",
+                "role":"Ulysse"
+            },
+            {
+                "actor_id": 1,
+                "name":"Anne Hathaway",
+                "role":"Pénélope"
+            },
+            {
+                "actor_id": 30,
+                "name":"Tom Holland",
+                "role":"Télémaque"
+            },
+            {
+                "actor_id": 19,
+                "name":"Robert Pattinson",
+                "role":"Antinoos"
+            },
+            {
+                "actor_id": 31,
+                "name":"Zendaya",
+                "role":"Athena"
+            },
+            {
+                "actor_id": 32,
+                "name":"Ben Safdie",
+                "role":"Agamemnon"
+            },
+            {
+                "actor_id": 33,
+                "name":"Elliot Page",
+                "role":"Sinon"
+            },
+            {
+                "actor_id":34,
+                "name":"Jon Bernthal",
+                "role":"Ménélas"
+            }
+        ],
+        "citations": [
+            {
+                "text":"The power of the sacrifice is in the cost to the person making it.",
+                "author":"Ulysse"
+            },
+            {
+                "text":"Don't look for gods in men; you'll always be disappointed.",
+                "author":"Ulysse"
+            },
+            {
+                "text":"The structure's nothing without people's respect for its meaning.",
+                "author":"Pénélope"
+            },
+            {
+                "text":"You can't win with a perfect defence.",
+                "author":"Eumée"
+            },
+            {
+                "text":"Somebody get these beggars out of here!",
+                "author":"Antinoos"
+            }
+        ]
+    }
+}
