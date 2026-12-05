@@ -1,9 +1,10 @@
 {
     "interstellar" : {
+        "id": "interstellar",
         "name": "Interstellar",
         "year": "2014",
-        "poster": "../img/posters/interstellar.jpg",
-        "logo": "../img/movies-logo/interstellar_logo.jpg",
+        "poster": "./img/posters/interstellar.jpg",
+        "logo": "./img/movies-logo/interstellar_logo.jpg",
         "movie_colors": {
             "primary_color": [94, 110, 122],
             "secondary_color": [10, 10, 15]
@@ -83,10 +84,11 @@
         ]
     },
     "inception" : {
+        "id": "inception",
         "name": "Inception",
         "year": "2010",
-        "poster": "../img/posters/inception.jpg",
-        "logo": "../img/movies-logo/inception_logo.svg",
+        "poster": "./img/posters/inception.jpg",
+        "logo": "./img/movies-logo/inception_logo.svg",
         "movie_colors": {
             "primary_color": [226, 48, 70],
             "secondary_color": [29, 40, 48]
@@ -166,10 +168,11 @@
         ]
     },
     "tenet" : {
+        "id": "tenet",
         "name": "Tenet",
         "year": "2020",
-        "poster": "../img/posters/tenet.jpg",
-        "logo": "../img/movies-logo/tenet_logo.webp",
+        "poster": "./img/posters/tenet.jpg",
+        "logo": "./img/movies-logo/tenet_logo.webp",
         "movie_colors": {
             "primary_color": [210, 201, 176],
             "secondary_color": [168, 167, 152]
@@ -249,10 +252,11 @@
         ]
     },
     "oppenheimer" : {
+        "id": "oppenheimer",
         "name": "Oppenheimer",
         "year": "2023",
-        "poster": "../img/posters/oppenheimer.jpg",
-        "logo": "../img/movies-logo/oppenheimer_logo.png",
+        "poster": "./img/posters/oppenheimer.jpg",
+        "logo": "./img/movies-logo/oppenheimer_logo.png",
         "movie_colors": {
             "primary_color": [242, 140, 40],
             "secondary_color": [26, 14, 8]
@@ -332,12 +336,13 @@
         ]
     },
     "the-odyssey" : {
+        "id": "the-odyssey",
         "name": "The Odyssey",
         "year": "2026",
-        "poster": "../img/posters/the_odyssey.jpg",
-        "logo": "../img/movies-logo/the_odyssey_logo.png",
+        "poster": "./img/posters/the_odyssey.jpg",
+        "logo": "./img/movies-logo/the_odyssey_logo.png",
         "movie_colors": {
-            "primary_color": [169, 88, 29],
+            "primary_color": [53, 118, 158],
             "secondary_color": [11, 0, 55]
         },
         "trailers_link": {

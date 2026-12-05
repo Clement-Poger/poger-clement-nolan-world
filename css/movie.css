@@ -1,0 +1,388 @@
+.movie-page {
+    width: min(100%, 1000px);
+    margin: 0 auto;
+    padding: 104px 0 72px;
+}
+
+.movie-page-status {
+    --movie-accent: #eafb45;
+    width: min(100%, 780px);
+    margin: 104px auto 72px;
+    padding: 22px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.site-header:hover,
+.site-header:focus-within {
+    border-color: var(--movie-accent, var(--accent));
+}
+
+.site-brand:hover,
+.site-brand:focus-visible {
+    color: var(--movie-accent, var(--accent));
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: var(--movie-accent, var(--accent));
+    color: var(--movie-accent-ink, #191916);
+}
+
+.site-footer h2,
+.site-footer a:hover,
+.site-footer a:focus-visible,
+.footer-brand b {
+    color: var(--movie-accent, var(--accent));
+}
+
+.movie-page-status a {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    margin-top: 12px;
+    color: var(--accent);
+}
+
+.movie-hero {
+    position: relative;
+    display: flex;
+    min-height: clamp(360px, 62vh, 590px);
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid var(--border);
+    background: #101010;
+    text-align: center;
+}
+
+.movie-hero::after {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.08) 10%, rgba(0, 0, 0, 0.28) 48%, #101010 100%),
+        linear-gradient(135deg, color-mix(in srgb, var(--movie-accent), transparent 68%), transparent 58%);
+    content: "";
+}
+
+.movie-hero-poster {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.78;
+}
+
+.movie-hero-content {
+    width: 100%;
+    padding: 36px 24px 30px;
+}
+
+.movie-kicker {
+    margin: 0 0 12px;
+    color: var(--movie-accent);
+    font: 700 0.7rem var(--display-font);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.movie-kicker span + span {
+    padding: 0 0.35em;
+    color: var(--text);
+}
+
+.movie-hero h1 {
+    margin: 0;
+    font: 900 clamp(2rem, 7vw, 3.8rem)/1.08 var(--display-font);
+    letter-spacing: -0.035em;
+    text-transform: uppercase;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
+}
+
+.movie-accent-bar {
+    height: 5px;
+    background: linear-gradient(90deg, var(--movie-accent), #777 58%, #222 100%);
+}
+
+.movie-content {
+    border: 1px solid var(--border);
+    border-top: 0;
+    background: rgba(25, 25, 22, 0.9);
+}
+
+.movie-section {
+    padding: 26px 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.movie-section:last-child {
+    border-bottom: 0;
+}
+
+.movie-section h2 {
+    margin: 0;
+    color: var(--text);
+    font: 800 0.88rem/1.35 var(--display-font);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.movie-section > p {
+    margin: 16px 0 0;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.movie-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.movie-trailer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 1px solid var(--movie-accent);
+    color: var(--movie-accent);
+    font: 700 0.62rem var(--display-font);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.movie-trailer-link:hover,
+.movie-trailer-link:focus-visible {
+    background: var(--movie-accent);
+    color: #191916;
+}
+
+.cast-search {
+    display: flex;
+    width: min(100%, 220px);
+    min-width: 0;
+    height: 38px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #11110f;
+}
+
+.cast-search input {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    padding: 0 10px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font: 600 0.9rem var(--body-font);
+}
+
+.cast-search input::placeholder {
+    color: var(--muted);
+}
+
+.cast-search:focus-within {
+    border-color: var(--movie-accent);
+}
+
+.cast-search button {
+    display: inline-flex;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    color: var(--movie-accent);
+    cursor: pointer;
+}
+
+.cast-search button:hover,
+.cast-search button:focus-visible {
+    background: var(--movie-accent);
+    color: #191916;
+}
+
+.cast-search button:focus-visible {
+    outline: 2px solid var(--movie-accent);
+    outline-offset: -3px;
+}
+
+.cast-search svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+.cast-list {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 18px;
+    padding: 2px 2px 12px;
+}
+
+.cast-card {
+    min-width: 0;
+    min-height: 160px;
+    padding: 14px 10px;
+    border: 1px solid var(--border);
+    background: linear-gradient(145deg, #252522, #1d1d1a);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cast-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--movie-accent);
+}
+
+.cast-card[hidden] {
+    display: none;
+}
+
+.cast-avatar {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 12px;
+    place-items: center;
+    border: 1px solid var(--movie-accent);
+    background: color-mix(in srgb, var(--movie-accent), transparent 88%);
+    color: var(--movie-accent);
+    font: 800 0.72rem var(--display-font);
+}
+
+.cast-card h3 {
+    margin: 0;
+    color: var(--text);
+    font: 700 0.7rem/1.4 var(--display-font);
+    overflow-wrap: anywhere;
+}
+
+.cast-card p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.3;
+}
+
+.cast-empty,
+.movie-empty {
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.cast-empty[hidden],
+.movie-empty[hidden] {
+    display: none;
+}
+
+.watch-platforms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.watch-platform {
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    background: #22221f;
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.watch-platform:hover,
+.watch-platform:focus-visible {
+    border-color: var(--movie-accent);
+    color: var(--movie-accent);
+}
+
+.watch-platform span {
+    color: var(--movie-accent);
+}
+
+.movie-quote {
+    margin: 0;
+    padding: 28px 22px;
+    border: 1px solid var(--border);
+    border-top: 0;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--movie-accent), transparent 92%), #191916);
+    text-align: center;
+}
+
+.movie-quote blockquote {
+    margin: 0;
+    color: var(--text);
+    font: 600 clamp(1rem, 3vw, 1.3rem)/1.6 var(--body-font);
+}
+
+.movie-quote figcaption {
+    margin-top: 12px;
+    color: var(--movie-accent);
+    font: 700 0.65rem var(--display-font);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+    .movie-page {
+        padding: 104px 0 48px;
+    }
+
+    .movie-hero {
+        min-height: clamp(300px, 58vh, 440px);
+    }
+
+    .movie-hero-content {
+        padding: 28px 16px 22px;
+    }
+
+    .movie-section {
+        padding: 22px 16px;
+    }
+
+    .movie-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cast-search {
+        width: 100%;
+    }
+
+    .cast-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .movie-quote {
+        padding: 24px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cast-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

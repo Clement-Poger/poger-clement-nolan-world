@@ -3,9 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta name="theme-color" content="#191916">
+  <title>Nolan Verse — Film</title>
+  <link rel="stylesheet" href="../css/complement.css">
+  <link rel="stylesheet" href="../css/movie.css">
 </head>
 <body>
-  
+  <header class="site-header">
+    <a class="site-brand" href="../index.html" aria-label="Nolan Verse, accueil">
+      <img src="https://placehold.co/35x35" alt="">
+      <h1>Nolan Verse</h1>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="./presentation.html">Présentation</a>
+      <a href="./faq.html">FAQ</a>
+      <a href="./credits.html">Crédits</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="movie-page-status" data-page-status role="status" aria-live="polite" hidden>
+      <span data-page-message></span>
+      <a href="../index.html">Retour à l’accueil</a>
+    </p>
+
+    <article class="movie movie-page" data-movie-page hidden>
+      <section class="movie-hero" data-movie-hero aria-labelledby="movie-name">
+        <img class="movie-hero-poster" data-movie-poster alt="">
+        <div class="movie-hero-content">
+          <p class="movie-kicker"><span data-movie-year></span> <span aria-hidden="true">/</span> Un film de Christopher Nolan</p>
+          <h1 id="movie-name" data-movie-name></h1>
+        </div>
+      </section>
+
+      <div class="movie-accent-bar" aria-hidden="true"></div>
+
+      <div class="movie-content">
+        <section class="movie-section" aria-labelledby="synopsis-title">
+          <header class="movie-section-heading">
+            <h2 id="synopsis-title">Synopsis</h2>
+            <a class="movie-trailer-link" data-movie-trailer target="_blank" rel="noopener noreferrer">
+              Voir la bande-annonce <span aria-hidden="true">↗</span>
+            </a>
+          </header>
+          <p data-movie-synopsis></p>
+        </section>
+
+        <section class="movie-section" aria-labelledby="why-watch-title">
+          <h2 id="why-watch-title">Pourquoi le voir&nbsp;?</h2>
+          <p data-movie-why-watch></p>
+        </section>
+
+        <section class="movie-section" aria-labelledby="cast-title">
+          <header class="movie-section-heading">
+            <h2 id="cast-title">Casting</h2>
+            <form class="cast-search" data-cast-form role="search">
+              <input id="cast-search-input" type="search" placeholder="Rechercher" data-cast-search>
+              <button type="submit" aria-label="Rechercher">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+                  <path d="M502.661,457.569l-99.046-99.067c74.18-99.06,54.01-239.499-45.05-313.678S119.067-9.187,44.887,89.873  s-54.01,239.499,45.05,313.678c79.587,59.597,188.929,59.623,268.544,0.063l99.088,99.088c12.452,12.452,32.64,12.452,45.092,0  c12.452-12.452,12.452-32.64,0-45.092L502.661,457.569z M225.116,384.49c-88.02,0-159.374-71.354-159.374-159.374  S137.097,65.742,225.116,65.742s159.374,71.354,159.374,159.374C384.397,313.097,313.098,384.397,225.116,384.49z"/>
+                </svg>
+              </button>
+            </form>
+          </header>
+          <div class="cast-list" data-cast-list aria-live="polite"></div>
+          <p class="cast-empty" data-cast-empty hidden>Aucun membre du casting ne correspond à cette recherche.</p>
+        </section>
+
+        <section class="movie-section" aria-labelledby="watch-title">
+          <h2 id="watch-title">Où le regarder&nbsp;?</h2>
+          <div class="watch-platforms" data-watch-platforms></div>
+          <p class="movie-empty" data-watch-empty hidden>Aucune plateforme de visionnage renseignée.</p>
+        </section>
+
+        <figure class="movie-quote" data-movie-quote hidden>
+          <blockquote data-quote-text></blockquote>
+          <figcaption data-quote-author></figcaption>
+        </figure>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="../index.html"><span>Nolan <b>Verse</b></span></a>
+      <p>Nolan Verse est un site pour découvrir les films de Christopher Nolan.</p>
+      <p>Par Clément POGER.</p>
+    </div>
+    <div aria-label="Liens utiles">
+      <h2>Navigation</h2>
+      <a href="../index.html">Accueil</a>
+      <a href="./presentation.html">Présentation</a>
+      <a href="./faq.html">FAQ</a>
+      <a href="./credits.html">Crédits</a>
+    </div>
+    <div class="footer-contact">
+      <h2>Contact</h2>
+      <a href="https://www.linkedin.com/in/clement-poger/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/Clement-Poger" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="mailto:clementpog@gmail.com">Mail</a>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
 </body>
 </html>

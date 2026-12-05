@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap");
+
 /* =====================================================
                     CSS : index.html
    ===================================================== */
@@ -149,18 +151,19 @@ main {
 .movies {
   border-radius: 4px;
   display: flex;
-  width: min(90%, 1000px);
+  width: min(90%, 1250px);
   height: clamp(280px, 60vh, 500px);
-  margin: 0 auto;
+  margin: 20px auto;
   gap: 5px;
 }
 
 .movies .movie-box {
-  position: relative;
+    position: relative;
     box-sizing: border-box;
     min-width: 0;
-  height: 100%;
-  flex: 1;
+    height: 100%;
+    padding: 20px;
+    flex: 1;
     overflow: hidden;
   cursor: pointer;
   border-radius: 10px;
@@ -178,29 +181,24 @@ main {
 
 .movie-box:hover {
   flex: 7;
-  border: 1px solid #ffffff;
-  box-shadow: #d4d7dd 0 0 20px;
 }
 
 .movie-title{
-    position: absolute;
-    right: 0;
+    max-width: 400px;
     bottom: 0;
-    left: 0;
+    position: absolute;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     gap: 8px;
     padding: 12px;
     z-index: 1;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
 }
 
 .movie-title img {
     display: block;
     max-width: 100%;
-    max-height: 48px;
     object-fit: contain;
     filter: drop-shadow(0 0 24px #0c1016);
 }
@@ -210,7 +208,7 @@ main {
 }
 
 .movie-btn {
-  transform: scale(0.4);
+  transform: scale(0.6);
   opacity: 0;
   position: relative;
   max-width: 100%;
@@ -238,7 +236,7 @@ main {
 }
 
 .movie-btn:hover {
-  transform: scale(0.6);
+  transform: scale(0.8);
   border-color: #fff9;
 }
 
@@ -365,5 +363,228 @@ main {
     .site-footer {
         gap: 18px;
         padding: 20px;
+    }
+}
+
+/* Nolan Verse visual theme, inspired by Cod'Lan's sharp neon shapes. */
+:root {
+    --bg: #191916;
+    --surface: #252522;
+    --surface-light: #302f2a;
+    --text: #fff;
+    --muted: rgba(255, 255, 255, 0.68);
+    --accent: #eafb45;
+    --border: rgba(184, 180, 255, 0.28);
+    --shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+    --display-font: "Orbitron", "Arial Black", Impact, sans-serif;
+    --body-font: "Rajdhani", "Trebuchet MS", Arial, sans-serif;
+}
+
+body {
+    font-family: var(--body-font);
+    background:
+        linear-gradient(90deg, rgba(34, 7, 182, 0.08) 1px, transparent 1px),
+        linear-gradient(rgba(34, 7, 182, 0.08) 1px, transparent 1px),
+        linear-gradient(180deg, #191916, #22221f 58%, #1a1060);
+    background-size: 44px 44px, 44px 44px, auto;
+}
+
+.site-header {
+    border-color: var(--border);
+    border-radius: 3px;
+    background: rgba(25, 25, 22, 0.94);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.42);
+}
+
+.site-brand img {
+    border-color: var(--border);
+    border-radius: 3px;
+    box-shadow: none;
+}
+
+.site-brand h1,
+.site-nav a,
+.site-footer h2,
+.footer-brand {
+    font-family: var(--display-font);
+    text-transform: uppercase;
+}
+
+.site-brand h1 {
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+}
+
+.site-nav a {
+    border-radius: 2px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    color: #191916;
+    background: var(--accent);
+}
+
+.site-nav a::after {
+    display: none;
+}
+
+.site-header:hover,
+.site-header:focus-within {
+    border-color: var(--accent);
+    background: rgba(25, 25, 22, 0.98);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.48);
+}
+
+.movies .movie-box {
+    border: 1px solid rgba(184, 180, 255, 0.24);
+    border-radius: 3px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.48);
+}
+
+.movie-title img {
+    filter: drop-shadow(0 0 18px rgba(0, 0, 0, 0.85));
+}
+
+.movie-title {
+    right: 0;
+    left: 0;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.movie-logo-frame {
+    display: flex;
+    width: 100%;
+    max-width: 280px;
+    height: 72px;
+    min-width: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.movie-logo-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.movie-btn {
+    min-height: 40px;
+    transform: none;
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    background: rgba(25, 25, 22, 0.92);
+    color: var(--accent);
+    font-family: var(--display-font);
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.movie-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #191916;
+}
+
+.movie-btn-icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.movie-btn-label-short {
+    display: none;
+}
+
+.movie-box:focus-within .movie-btn {
+    opacity: 1;
+}
+
+.site-footer {
+    border-top-color: var(--border);
+    background: rgba(25, 25, 22, 0.94);
+}
+
+.site-footer h2 {
+    color: var(--accent);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+}
+
+.site-footer p {
+    color: var(--muted);
+}
+
+.footer-brand {
+    letter-spacing: 0.02em;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: var(--accent);
+}
+
+@media (max-width: 480px) {
+    .movie-logo-frame {
+        height: 56px;
+    }
+}
+
+@media (max-width: 600px) {
+    .movies {
+        flex-direction: column;
+        height: auto;
+        gap: 12px;
+    }
+
+    .movies .movie-box,
+    .movie-box:hover {
+        width: 100%;
+        height: clamp(150px, 15vw, 340px);
+        flex: none;
+    }
+
+    .movie-title {
+        max-width: none;
+        padding: 14px;
+        gap: 6px;
+    }
+
+    .movie-btn {
+        align-self: flex-end;
+        min-height: 36px;
+        padding: 6px 10px;
+        opacity: 1;
+    }
+
+    .movie-btn-label {
+        display: none;
+    }
+
+    .movie-btn-label-short {
+        display: inline;
+    }
+
+    .site-footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 14px;
+        padding: 24px 20px;
+    }
+
+    .site-footer > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .site-footer .footer-contact {
+        grid-column: auto;
     }
 }
