@@ -1,9 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap");
 
-/* =====================================================
-                    CSS : index.html
-   ===================================================== */
-
+/* Base styles and shared components */
 :root {
     color-scheme: dark;
     --bg: #0c1016;
@@ -297,10 +294,10 @@ main {
 }
 
 .site-footer h2 {
-    margin: 0 0 4px;
+    margin: 0.83em 0;
     color: var(--text);
     font-size: 16px;
-    font-weight: 650;
+    font-weight: 700;
     letter-spacing: 0.01em;
 }
 
@@ -308,7 +305,7 @@ main {
     max-width: 420px;
     margin: 0;
     line-height: 1.6;
-    color: #9fa8b5;
+    color: var(--muted);
 }
 
 .site-footer a {
@@ -328,42 +325,8 @@ main {
     font-weight: 600;
 }
 
-@media (max-width: 700px) {
-
-    .site-footer {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 26px;
-        padding: 22px 24px;
-    }
-
-    .site-footer .footer-contact {
-        grid-column: 1 / -1;
-    }
-}
-
-@media (max-width: 480px) {
-    .site-header {
-        width: calc(100% - 20px);
-        padding: 8px 12px;
-    }
-
-    .site-brand h1 {
-        display: none;
-    }
-
-    .site-nav {
-        gap: 2px;
-    }
-
-    .site-nav a {
-        padding: 8px;
-        font-size: 13px;
-    }
-
-    .site-footer {
-        gap: 18px;
-        padding: 20px;
-    }
+.footer-brand b {
+    color: var(--accent);
 }
 
 /* Nolan Verse visual theme, inspired by Cod'Lan's sharp neon shapes. */
@@ -510,8 +473,21 @@ body {
 }
 
 .site-footer {
-    border-top-color: var(--border);
-    background: rgba(25, 25, 22, 0.94);
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+    padding: 32px max(24px, calc((100% - 1100px) / 2));
+    border-top: 1px solid var(--border);
+    background: rgba(12, 13, 17, 0.84);
+    color: var(--muted);
+}
+
+.site-footer > div,
+.site-footer nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
 }
 
 .site-footer h2 {
@@ -521,16 +497,47 @@ body {
 }
 
 .site-footer p {
-    color: var(--muted);
+    max-width: 420px;
+    margin: 0;
+    line-height: 1.6;
 }
 
-.footer-brand {
-    letter-spacing: 0.02em;
+.site-footer a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 .site-footer a:hover,
 .site-footer a:focus-visible {
     color: var(--accent);
+}
+
+.footer-brand {
+    color: var(--text) !important;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Responsive layout */
+@media (max-width: 480px) {
+    .site-header {
+        width: calc(100% - 20px);
+        padding: 8px 12px;
+    }
+
+    .site-brand h1 {
+        display: none;
+    }
+
+    .site-nav {
+        gap: 2px;
+    }
+
+    .site-nav a {
+        padding: 8px;
+        font-size: 13px;
+    }
 }
 
 @media (max-width: 480px) {

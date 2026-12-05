@@ -2,6 +2,7 @@
     {
         "actor-id": 0,
         "name": "Matthew McConaughey",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -24,6 +25,7 @@
     {
         "actor-id": 1,
         "name": "Anne Hathaway",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -47,6 +49,7 @@
     {
         "actor-id": 2,
         "name": "Michael Caine",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -71,6 +74,7 @@
     {
         "actor-id": 3,
         "name": "Matt Damon",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -95,6 +99,7 @@
     {
         "actor-id": 4,
         "name": "Jessica Chastain",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -117,6 +122,7 @@
     {
         "actor-id": 5,
         "name": "Casey Affleck",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -139,6 +145,7 @@
     {
         "actor-id": 6,
         "name": "Mackenzie Foy",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -161,6 +168,7 @@
     {
         "actor-id": 7,
         "name": "Timothee Chalamet",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "interstellar",
@@ -183,6 +191,7 @@
     {
         "actor-id": 8,
         "name": "Leonardo DiCaprio",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -205,6 +214,7 @@
     {
         "actor-id": 9,
         "name": "Cillian Murphy",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -233,6 +243,7 @@
     {
         "actor-id": 10,
         "name": "Joseph Gorfon-Levitt",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -255,6 +266,7 @@
     {
         "actor-id": 11,
         "name": "Tom Hardy",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -277,6 +289,7 @@
     {
         "actor-id": 12,
         "name": "Elliot Page",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -300,6 +313,7 @@
     {
         "actor-id": 13,
         "name": "Marion Cotillard",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "inception",
@@ -322,6 +336,7 @@
     {
         "actor-id": 14,
         "name": "Ken Watanabe",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "inception",
@@ -344,6 +359,7 @@
     {
         "actor-id": 16,
         "name": "John David Washington",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -366,6 +382,7 @@
     {
         "actor-id": 17,
         "name": "Robert Pattinson",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -389,6 +406,7 @@
     {
         "actor-id": 18,
         "name": "Elizabeth Debicki",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -411,6 +429,7 @@
     {
         "actor-id": 19,
         "name": "Kenneth Branagh",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -433,6 +452,7 @@
     {
         "actor-id": 20,
         "name": "Dimple Kapadia",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -455,6 +475,7 @@
     {
         "actor-id": 21,
         "name": "Himesh Patel",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -477,6 +498,7 @@
     {
         "actor-id": 22,
         "name": "Fiona Dourif",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "tenet",
@@ -499,6 +521,7 @@
     {
         "actor-id": 23,
         "name": "Emily Blunt",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -521,6 +544,7 @@
     {
         "actor-id": 24,
         "name": "Florence Pugh",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -543,6 +567,7 @@
     {
         "actor-id": 25,
         "name": "Josh Hartnett",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -565,6 +590,7 @@
     {
         "actor-id": 26,
         "name": "Ben Safdie",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -588,6 +614,7 @@
     {
         "actor-id": 27,
         "name": "Robert Downey Jr.",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -610,6 +637,7 @@
     {
         "actor-id": 28,
         "name": "Tom Conti",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "oppenheimer",
@@ -633,6 +661,7 @@
     {
         "actor-id": 30,
         "name": "Tom Holland",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "the-odyssey",
@@ -655,6 +684,7 @@
     {
         "actor-id": 31,
         "name": "Zendaya",
+        "genre": "woman",
         "movies": [
             {
                 "movie-id": "the-odyssey",
@@ -677,6 +707,7 @@
     {
         "actor-id": 34,
         "name": "Jon Bernthal",
+        "genre": "man",
         "movies": [
             {
                 "movie-id": "the-odyssey",

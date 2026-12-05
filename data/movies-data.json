@@ -3,8 +3,8 @@
         "id": "interstellar",
         "name": "Interstellar",
         "year": "2014",
-        "poster": "./img/posters/interstellar.jpg",
-        "logo": "./img/movies-logo/interstellar_logo.jpg",
+        "poster": "./img/posters/interstellar.avif",
+        "logo": "./img/movies-logo/interstellar_logo.webp",
         "movie_colors": {
             "primary_color": [94, 110, 122],
             "secondary_color": [10, 10, 15]
@@ -143,7 +143,7 @@
                 "role":"Saito"
             },
             {
-                "actor_id": 15,
+                "actor_id": 2,
                 "name":"Michael Caine",
                 "role":"Professeur Miles"
             }
@@ -355,7 +355,7 @@
         "where_watch": "None",
         "actors":[
             {
-                "actor_id": 29,
+                "actor_id": 3,
                 "name":"Matt Damon",
                 "role":"Ulysse"
             },
@@ -380,12 +380,12 @@
                 "role":"Athena"
             },
             {
-                "actor_id": 32,
+                "actor_id": 26,
                 "name":"Ben Safdie",
                 "role":"Agamemnon"
             },
             {
-                "actor_id": 33,
+                "actor_id": 12,
                 "name":"Elliot Page",
                 "role":"Sinon"
             },

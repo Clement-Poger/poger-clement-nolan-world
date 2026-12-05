@@ -75,13 +75,24 @@ async function FillMoviesSelector() {
   });
 }
 
-function OpenMoviePage(movieId) {
+function GetMoviePageUrl(movieId) {
   const moviePageUrl = new URL("pages/movie.html", siteRoot);
   moviePageUrl.searchParams.set("id", movieId);
+  return moviePageUrl;
+}
+
+function OpenMoviePage(movieId) {
+  const moviePageUrl = GetMoviePageUrl(movieId);
   window.location.href = moviePageUrl.href;
 }
 
-function ShowMoviePageStatus(message) {
+function GetActorPageUrl(actorId) {
+  const actorPageUrl = new URL("pages/actor.html", siteRoot);
+  actorPageUrl.searchParams.set("id", actorId);
+  return actorPageUrl;
+}
+
+function ShowPageStatus(message) {
   const status = document.querySelector("[data-page-status]");
   const messageElement = document.querySelector("[data-page-message]");
 
@@ -120,19 +131,25 @@ function FillCast(movie, actorsData) {
     const movieCredit = actorRecord?.movies?.find(credit => credit["movie-id"] === movie.id);
     const actorName = actorRecord?.name || movieActor.name || "Acteur";
     const role = movieCredit?.role || movieActor.role || "";
-    const card = CreateElement("article", "cast-card");
-    const initials = actorName
-      .split(/\s+/)
-      .filter(Boolean)
-      .slice(0, 2)
-      .map(namePart => namePart[0])
-      .join("")
-      .toUpperCase();
+    const card = CreateElement("a", "cast-card");
+    card.href = GetActorPageUrl(movieActor.actor_id).href;
+    card.setAttribute("aria-label", `${actorName} : ${role}`);
+    const portrait = CreateElement("img", "cast-portrait");
+    const actorGenre = movieActor.genre || actorRecord?.genre;
+    portrait.src = ResolveSiteAsset(
+      actorGenre === "woman"
+        ? "./img/actors/defaut-femme.svg"
+        : "./img/actors/defaut-homme.svg"
+    );
+    portrait.alt = "";
+    portrait.loading = "lazy";
+    const info = CreateElement("div", "cast-info");
 
     card.dataset.search = `${actorName} ${role}`.toLocaleLowerCase("fr");
-    card.appendChild(CreateElement("span", "cast-avatar", initials));
-    card.appendChild(CreateElement("h3", "", actorName));
-    card.appendChild(CreateElement("p", "", role));
+    info.appendChild(CreateElement("p", "cast-role", role));
+    info.appendChild(CreateElement("h3", "cast-name", actorName));
+    card.appendChild(portrait);
+    card.appendChild(info);
     castList.appendChild(card);
   });
 
@@ -190,7 +207,7 @@ async function FillMoviePage() {
 
   const movieId = new URLSearchParams(window.location.search).get("id");
   if (!movieId) {
-    ShowMoviePageStatus("Aucun film n’a été sélectionné.");
+    ShowPageStatus("Aucun film n’a été sélectionné.");
     return;
   }
 
@@ -201,7 +218,7 @@ async function FillMoviePage() {
   const movie = moviesData[movieId];
 
   if (!movie) {
-    ShowMoviePageStatus("Ce film est introuvable.");
+    ShowPageStatus("Ce film est introuvable.");
     return;
   }
   const poster = document.querySelector("[data-movie-poster]");
@@ -273,15 +290,131 @@ async function FillMoviePage() {
   moviePage.hidden = false;
 }
 
+function FillActorRoles(actor, moviesData, roleList, emptyMessage) {
+  const credits = Array.isArray(actor.movies) ? actor.movies : [];
+
+  credits.forEach(credit => {
+    const linkedMovie = credit["movie-id"]
+      ? moviesData[credit["movie-id"]]
+      : Object.values(moviesData).find(movie => movie.name === credit["movie-name"]);
+    const movieName = credit["movie-name"] || linkedMovie?.name || "Film non renseigné";
+    const card = CreateElement("article", "actor-role-card");
+    const role = CreateElement("h3", "actor-role-name", credit.role || "Rôle non renseigné");
+    const movieTitle = linkedMovie
+      ? document.createElement("a")
+      : CreateElement("p");
+    movieTitle.className = "actor-role-film";
+    movieTitle.textContent = movieName;
+
+    if (linkedMovie) {
+      movieTitle.href = GetMoviePageUrl(linkedMovie.id).href;
+    }
+
+    card.appendChild(role);
+    card.appendChild(movieTitle);
+
+    if (linkedMovie?.year || credit.year) {
+      card.appendChild(CreateElement("p", "actor-role-year", linkedMovie?.year || credit.year));
+    }
+
+    roleList.appendChild(card);
+  });
+
+  emptyMessage.hidden = credits.length > 0;
+}
+
+async function FillActorPage() {
+  const actorPage = document.querySelector("[data-actor-page]");
+  if (!actorPage) {
+    throw new Error("NV by Clement POGER: Unable to find the actor detail page.");
+  }
+
+  const actorIdValue = new URLSearchParams(window.location.search).get("id");
+  if (!actorIdValue) {
+    ShowPageStatus("Aucun artiste n’a été sélectionné.");
+    return;
+  }
+
+  const actorId = Number(actorIdValue);
+  if (!Number.isInteger(actorId)) {
+    ShowPageStatus("Cet artiste est introuvable.");
+    return;
+  }
+
+  const [actorsData, moviesData] = await Promise.all([
+    actorsDataPromise,
+    moviesDataPromise
+  ]);
+  const actor = actorsData.find(item => item["actor-id"] === actorId);
+
+  if (!actor) {
+    ShowPageStatus("Cet artiste est introuvable.");
+    return;
+  }
+
+  const portrait = document.querySelector("[data-actor-portrait]");
+  const name = document.querySelector("[data-actor-name]");
+  const profession = actor.genre === "woman" ? "Actrice" : actor.genre === "man" ? "Acteur" : "Artiste";
+  const professionElements = document.querySelectorAll("[data-actor-profession]");
+  const summary = document.querySelector("[data-actor-summary]");
+  const roleCountElements = document.querySelectorAll("[data-actor-role-count]");
+  const nolanMovieCountElement = document.querySelector("[data-actor-nolan-count]");
+  const roleList = document.querySelector("[data-actor-roles]");
+  const emptyMessage = document.querySelector("[data-actor-empty]");
+
+  if (!portrait || !name || !professionElements.length || !summary || !roleCountElements.length
+    || !nolanMovieCountElement || !roleList || !emptyMessage) {
+    throw new Error("NV by Clement POGER: The actor page template is incomplete.");
+  }
+
+  const credits = Array.isArray(actor.movies) ? actor.movies : [];
+  const nolanMovieCount = new Set(
+    credits
+      .filter(credit => credit["movie-id"] && moviesData[credit["movie-id"]])
+      .map(credit => credit["movie-id"])
+  ).size;
+  const roleLabel = `${credits.length} rôle${credits.length === 1 ? "" : "s"} répertorié${credits.length === 1 ? "" : "s"}`;
+  const nolanMovieLabel = `${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"}`;
+  const nolanSummary = nolanMovieCount === 0
+    ? "Aucun film de Christopher Nolan n’y est répertorié."
+    : `${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"} de Christopher Nolan y ${nolanMovieCount === 1 ? "est" : "sont"} répertorié${nolanMovieCount === 1 ? "" : "s"}.`;
+
+  portrait.src = ResolveSiteAsset(
+    actor.genre === "woman"
+      ? "./img/actors/defaut-femme.svg"
+      : "./img/actors/defaut-homme.svg"
+  );
+  portrait.alt = "";
+  name.textContent = actor.name;
+  professionElements.forEach(element => {
+    element.textContent = profession;
+  });
+  summary.textContent = `Les données de Nolan Verse recensent ${credits.length} rôle${credits.length === 1 ? "" : "s"} pour ${actor.name}. ${nolanSummary}`;
+  roleCountElements.forEach(element => {
+    element.textContent = roleLabel;
+  });
+  nolanMovieCountElement.textContent = nolanMovieLabel;
+  document.title = `${actor.name} — Nolan Verse`;
+
+  FillActorRoles(actor, moviesData, roleList, emptyMessage);
+  actorPage.hidden = false;
+}
+
 async function init() {
   if (document.querySelector(".movies")) {
     await FillMoviesSelector();
   } else if (document.querySelector("[data-movie-page]")) {
     await FillMoviePage();
+  } else if (document.querySelector("[data-actor-page]")) {
+    await FillActorPage();
   }
 }
 
 init().catch(error => {
   console.error(error);
-  ShowMoviePageStatus("Impossible de charger les informations du film.");
+  ShowPageStatus(
+    document.querySelector("[data-actor-page]")
+      ? "Impossible de charger le profil de cet artiste."
+      : "Impossible de charger les informations du film."
+  );
 });

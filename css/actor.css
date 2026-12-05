@@ -1,0 +1,102 @@
+.actor-page {
+    --movie-accent: var(--accent);
+}
+
+.actor-hero-portrait {
+    object-fit: contain;
+    object-position: center 20%;
+    padding: 32px;
+    filter: brightness(0) invert(1);
+    opacity: 0.14;
+}
+
+.actor-summary {
+    margin: 16px 0 0;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.actor-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 18px 0 0;
+}
+
+.actor-facts > div {
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--border);
+    background: #22221f;
+}
+
+.actor-facts dt {
+    color: var(--muted);
+    font: 700 0.62rem var(--display-font);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.actor-facts dd {
+    margin: 8px 0 0;
+    color: var(--movie-accent);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.actor-role-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.actor-role-card {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--border);
+    background: linear-gradient(145deg, #252522, #1e1e1b);
+}
+
+.actor-role-name {
+    margin: 0;
+    color: var(--movie-accent);
+    font: 700 0.76rem/1.4 var(--display-font);
+    overflow-wrap: anywhere;
+}
+
+.actor-role-film {
+    display: block;
+    margin: 10px 0 0;
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+a.actor-role-film:hover,
+a.actor-role-film:focus-visible {
+    color: var(--movie-accent);
+}
+
+.actor-role-year {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.actor-empty {
+    margin: 16px 0 0;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .actor-facts,
+    .actor-role-list {
+        grid-template-columns: 1fr;
+    }
+
+    .actor-hero-portrait {
+        padding: 20px;
+    }
+}
