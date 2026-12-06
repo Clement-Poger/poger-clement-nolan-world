@@ -3,6 +3,7 @@
         "id": "interstellar",
         "name": "Interstellar",
         "year": "2014",
+        "director": "Christopher Nolan",
         "poster": "./img/posters/interstellar.avif",
         "logo": "./img/movies-logo/interstellar_logo.webp",
         "movie_colors": {
@@ -87,6 +88,7 @@
         "id": "inception",
         "name": "Inception",
         "year": "2010",
+        "director": "Christopher Nolan",
         "poster": "./img/posters/inception.jpg",
         "logo": "./img/movies-logo/inception_logo.svg",
         "movie_colors": {
@@ -171,6 +173,7 @@
         "id": "tenet",
         "name": "Tenet",
         "year": "2020",
+        "director": "Christopher Nolan",
         "poster": "./img/posters/tenet.jpg",
         "logo": "./img/movies-logo/tenet_logo.webp",
         "movie_colors": {
@@ -255,6 +258,7 @@
         "id": "oppenheimer",
         "name": "Oppenheimer",
         "year": "2023",
+        "director": "Christopher Nolan",
         "poster": "./img/posters/oppenheimer.jpg",
         "logo": "./img/movies-logo/oppenheimer_logo.png",
         "movie_colors": {
@@ -339,6 +343,7 @@
         "id": "the-odyssey",
         "name": "The Odyssey",
         "year": "2026",
+        "director": "Christopher Nolan",
         "poster": "./img/posters/the_odyssey.jpg",
         "logo": "./img/movies-logo/the_odyssey_logo.png",
         "movie_colors": {

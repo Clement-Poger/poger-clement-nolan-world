@@ -92,7 +92,7 @@
     text-transform: uppercase;
 }
 
-.movie-kicker span + span {
+.movie-kicker span:nth-child(2) {
     padding: 0 0.35em;
     color: var(--text);
 }
@@ -446,6 +446,14 @@
     .cast-list {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+
+    .cast-name {
+        max-height: 3em;
+        margin-top: 4px;
+        opacity: 1;
+        transform: none;
+    }
+
 
     .movie-quote {
         padding: 24px 16px;

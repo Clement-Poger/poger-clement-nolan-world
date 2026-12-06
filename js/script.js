@@ -224,12 +224,13 @@ async function FillMoviePage() {
   const poster = document.querySelector("[data-movie-poster]");
   const title = document.querySelector("[data-movie-name]");
   const year = document.querySelector("[data-movie-year]");
+  const director = document.querySelector("[data-movie-director]");
   const synopsis = document.querySelector("[data-movie-synopsis]");
   const whyWatch = document.querySelector("[data-movie-why-watch]");
   const trailerLink = document.querySelector("[data-movie-trailer]");
   const movieHero = document.querySelector("[data-movie-hero]");
 
-  if (!poster || !title || !year || !synopsis || !whyWatch || !trailerLink || !movieHero) {
+  if (!poster || !title || !year || !director || !synopsis || !whyWatch || !trailerLink || !movieHero) {
     throw new Error("NV by Clement POGER: The movie page template is incomplete.");
   }
 
@@ -241,6 +242,7 @@ async function FillMoviePage() {
   poster.alt = "";
   title.textContent = movie.name;
   year.textContent = movie.year;
+  director.textContent = movie.director;
   document.title = `${movie.name} — Nolan Verse`;
   const linearizeColor = value => {
     const channel = value / 255;
