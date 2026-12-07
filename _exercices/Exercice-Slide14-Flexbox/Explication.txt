@@ -1,0 +1,15 @@
+JOUR 6
+
+Ouvre index.html dans ton navigateur (ou Live Server).
+Ne modifie pas le HTML. Écris uniquement dans style.css.
+Travaille sur une fenêtre d’ordinateur assez large.
+
+1. Place le logo à gauche et les trois liens à droite.
+2. Centre verticalement le logo et les liens.
+3. Ajoute exactement 20 px entre les liens.
+4. Explique quel élément est le parent du logo et du nav,
+   puis quel élément est le parent des trois liens.
+
+Bonus : personnalise les couleurs, la police et les marges.
+Le responsive sera traité cet après-midi.
+Durée suggérée : 3 à 5 minutes, puis correction collective.
