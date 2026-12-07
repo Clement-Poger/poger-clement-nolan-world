@@ -86,7 +86,7 @@
                 "movie-id": "oppenheimer",
                 "movie-name": "Oppenheimer",
                 "year": "2023",
-                "role": "Leslie Groes"
+                "role": "Leslie Groves"
             },
             {
                 "movie-id": "the-odyssey",
@@ -115,7 +115,7 @@
             {
                 "movie-name": "The Martian",
                 "year": "2015",
-                "role": "Capitain Melissa Lewis"
+                "role": "Captain Melissa Lewis"
             }
         ]
     },
@@ -197,7 +197,7 @@
                 "movie-id": "inception",
                 "movie-name": "Inception",
                 "year": "2010",
-                "role": "Coob"
+                "role": "Dom Cobb"
             },
             {
                 "movie-name": "Titanic",
@@ -225,7 +225,7 @@
             {
                 "movie-id": "oppenheimer",
                 "movie-name": "Oppenheimer",
-                "year": "2026",
+                "year": "2023",
                 "role": "Robert Oppenheimer"
             },
             {
@@ -242,7 +242,7 @@
     },
     {
         "actor-id": 10,
-        "name": "Joseph Gorfon-Levitt",
+        "name": "Joseph Gordon-Levitt",
         "genre": "man",
         "movies": [
             {
@@ -319,7 +319,7 @@
                 "movie-id": "inception",
                 "movie-name": "Inception",
                 "year": "2010",
-                "role": "Mall"
+                "role": "Mall Cobb"
             },
             {
                 "movie-name": "La Vie en Rose",
@@ -393,7 +393,7 @@
             {
                 "movie-id": "the-odyssey",
                 "movie-name": "The Odyssey",
-                "year": "2020",
+                "year": "2026",
                 "role": "Antinoos"
             },
             {
@@ -526,7 +526,7 @@
             {
                 "movie-id": "oppenheimer",
                 "movie-name": "Oppenheimer",
-                "year": "2026",
+                "year": "2023",
                 "role": "Katherine 'Kitty' Oppenheimer"
             },
             {
@@ -705,7 +705,7 @@
         ]
     },
     {
-        "actor-id": 34,
+        "actor-id": 32,
         "name": "Jon Bernthal",
         "genre": "man",
         "movies": [
@@ -724,6 +724,266 @@
                 "movie-name": "The Punisher",
                 "year": "2017",
                 "role": "Frank Castle"
+            }
+        ]
+    },
+    {
+        "actor-id": 33,
+        "name": "David Gyasi",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "interstellar",
+                "movie-name": "Interstellar",
+                "year": "2014",
+                "role": "Romilly"
+            }
+        ]
+    },
+    {
+        "actor-id": 34,
+        "name": "Wes Bentley",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "interstellar",
+                "movie-name": "Interstellar",
+                "year": "2014",
+                "role": "Doyle"
+            }
+        ]
+    },
+    {
+        "actor-id": 35,
+        "name": "Topher Grace",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "interstellar",
+                "movie-name": "Interstellar",
+                "year": "2014",
+                "role": "Getty"
+            }
+        ]
+    },
+    {
+        "actor-id": 36,
+        "name": "Bill Irwin",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "interstellar",
+                "movie-name": "Interstellar",
+                "year": "2014",
+                "role": "TARS (voix)"
+            }
+        ]
+    },
+    {
+        "actor-id": 37,
+        "name": "Dileep Rao",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "inception",
+                "movie-name": "Inception",
+                "year": "2010",
+                "role": "Yusuf"
+            }
+        ]
+    },
+    {
+        "actor-id": 38,
+        "name": "Tom Berenger",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "inception",
+                "movie-name": "Inception",
+                "year": "2010",
+                "role": "Peter Browning"
+            }
+        ]
+    },
+    {
+        "actor-id": 39,
+        "name": "Lukas Haas",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "inception",
+                "movie-name": "Inception",
+                "year": "2010",
+                "role": "Nash"
+            }
+        ]
+    },
+    {
+        "actor-id": 40,
+        "name": "Pete Postlethwaite",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "inception",
+                "movie-name": "Inception",
+                "year": "2010",
+                "role": "Maurice Fischer"
+            }
+        ]
+    },
+    {
+        "actor-id": 41,
+        "name": "Aaron Taylor-Johnson",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "tenet",
+                "movie-name": "Tenet",
+                "year": "2020",
+                "role": "Ives"
+            }
+        ]
+    },
+    {
+        "actor-id": 42,
+        "name": "Clémence Poésy",
+        "genre": "woman",
+        "movies": [
+            {
+                "movie-id": "tenet",
+                "movie-name": "Tenet",
+                "year": "2020",
+                "role": "Barbara"
+            }
+        ]
+    },
+    {
+        "actor-id": 43,
+        "name": "Martin Donovan",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "tenet",
+                "movie-name": "Tenet",
+                "year": "2020",
+                "role": "Fay"
+            }
+        ]
+    },
+    {
+        "actor-id": 44,
+        "name": "Andrew Howard",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "tenet",
+                "movie-name": "Tenet",
+                "year": "2020",
+                "role": "Case"
+            }
+        ]
+    },
+    {
+        "actor-id": 45,
+        "name": "Rami Malek",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "oppenheimer",
+                "movie-name": "Oppenheimer",
+                "year": "2023",
+                "role": "David Hill"
+            }
+        ]
+    },
+    {
+        "actor-id": 46,
+        "name": "Dane DeHaan",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "oppenheimer",
+                "movie-name": "Oppenheimer",
+                "year": "2023",
+                "role": "Kenneth Nichols"
+            }
+        ]
+    },
+    {
+        "actor-id": 47,
+        "name": "David Krumholtz",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "oppenheimer",
+                "movie-name": "Oppenheimer",
+                "year": "2023",
+                "role": "Isidor Rabi"
+            }
+        ]
+    },
+    {
+        "actor-id": 48,
+        "name": "Matthew Modine",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "oppenheimer",
+                "movie-name": "Oppenheimer",
+                "year": "2023",
+                "role": "Vannevar Bush"
+            }
+        ]
+    },
+    {
+        "actor-id": 49,
+        "name": "Charlize Theron",
+        "genre": "woman",
+        "movies": [
+            {
+                "movie-id": "the-odyssey",
+                "movie-name": "The Odyssey",
+                "year": "2026",
+                "role": "Calypso"
+            }
+        ]
+    },
+    {
+        "actor-id": 50,
+        "name": "Lupita Nyong'o",
+        "genre": "woman",
+        "movies": [
+            {
+                "movie-id": "the-odyssey",
+                "movie-name": "The Odyssey",
+                "year": "2026",
+                "role": "Helen of Troy"
+            }
+        ]
+    },
+    {
+        "actor-id": 51,
+        "name": "Corey Hawkins",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "the-odyssey",
+                "movie-name": "The Odyssey",
+                "year": "2026",
+                "role": "Polybus"
+            }
+        ]
+    },
+    {
+        "actor-id": 52,
+        "name": "Ryan Hurst",
+        "genre": "man",
+        "movies": [
+            {
+                "movie-id": "the-odyssey",
+                "movie-name": "The Odyssey",
+                "year": "2026",
+                "role": "Mentor"
             }
         ]
     }

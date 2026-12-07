@@ -17,7 +17,7 @@ function fillCast(movie, actorsData) {
     throw new Error("NV by Clement POGER: The movie page cast section is incomplete.");
   }
 
-  const movieActors = Array.isArray(movie.actors) ? movie.actors.slice(0, 8) : [];
+  const movieActors = Array.isArray(movie.actors) ? movie.actors.slice(0, 12) : [];
   movieActors.forEach(movieActor => {
     const actorRecord = actorsData.find(actor => actor["actor-id"] === movieActor.actor_id);
     const movieCredit = actorRecord?.movies?.find(credit => credit["movie-id"] === movie.id);

@@ -94,13 +94,13 @@ main {
 
 .site-brand img {
     display: block;
-    width: 35px;
-    height: 35px;
-    border: 1px solid var(--border);
+    width: 25px;
+    height: 25px;
     border-radius: 3px;
     box-shadow: none;
     object-fit: cover;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(1558%) hue-rotate(14deg) brightness(120%) contrast(100%) drop-shadow(0 0 20px rgba(168, 196, 255, 0.12));
+    transition: all 0.2s ease;
 }
 
 .site-brand h1,
@@ -127,8 +127,7 @@ main {
 }
 
 .site-brand:hover img {
-    border-color: rgba(168, 196, 255, 0.5);
-    box-shadow: 0 0 0 4px rgba(168, 196, 255, 0.12);
+    filter: brightness(0) saturate(100%) invert(85%) sepia(99%) saturate(397%) hue-rotate(6deg) brightness(102%) contrast(98%) drop-shadow(0 0 20px rgba(168, 196, 255, 0.12));
 }
 
 .site-nav {
@@ -595,7 +594,7 @@ details > summary::-webkit-details-marker {
 
 .movie-accent-bar {
     height: 5px;
-    background: linear-gradient(90deg, var(--movie-accent), #777 58%, #222 100%);
+    background: var(--movie-accent);
 }
 
 .movie-content {
@@ -725,7 +724,7 @@ details > summary::-webkit-details-marker {
 
 .cast-list {
     display: grid;
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 10px;
     margin-top: 18px;
     padding: 2px 2px 12px;

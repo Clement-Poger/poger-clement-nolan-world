@@ -7,7 +7,7 @@
         "poster": "./img/posters/interstellar.avif",
         "logo": "./img/movies-logo/interstellar_logo.webp",
         "movie_colors": {
-            "primary_color": [245, 247, 249],
+            "primary_color": [211, 221, 226],
             "secondary_color": [94, 110, 122]
         },
         "trailers_link": {
@@ -40,7 +40,7 @@
                 "actor_id": 2,
                 "genre": "man",
                 "name":"Michael Caine",
-                "role":"Dr. Brand"
+                "role":"Professor John Brand"
             },
             {
                 "actor_id": 3,
@@ -71,6 +71,30 @@
                 "genre": "man",
                 "name":"Timothee Chalamet",
                 "role":"Tom Cooper (Jeune)"
+            },
+            {
+                "actor_id": 33,
+                "genre": "man",
+                "name":"David Gyasi",
+                "role":"Romilly"
+            },
+            {
+                "actor_id": 34,
+                "genre": "man",
+                "name":"Wes Bentley",
+                "role":"Doyle"
+            },
+            {
+                "actor_id": 35,
+                "genre": "man",
+                "name":"Topher Grace",
+                "role":"Getty"
+            },
+            {
+                "actor_id": 36,
+                "genre": "man",
+                "name":"Bill Irwin",
+                "role":"TARS (voix)"
             }
         ],
         "citations": [
@@ -100,8 +124,8 @@
         "poster": "./img/posters/inception.jpg",
         "logo": "./img/movies-logo/inception_logo.svg",
         "movie_colors": {
-            "primary_color": [226, 48, 70],
-            "secondary_color": [29, 40, 48]
+            "primary_color": [193, 188, 150],
+            "secondary_color": [212, 184, 148]
         },
         "trailers_link": {
             "us":"https://www.youtube.com/watch?v=JE9z-gy4De4",
@@ -121,13 +145,13 @@
                 "actor_id": 8,
                 "genre": "man",
                 "name":"Leonardo DiCaprio",
-                "role":"Coob"
+                "role":"Cobb"
             },
             {
                 "actor_id": 9,
                 "genre": "man",
                 "name":"Cillian Murphy",
-                "role":"Robert Fischer Jr."
+                "role":"Robert Fischer"
             },
             {
                 "actor_id": 10,
@@ -151,7 +175,7 @@
                 "actor_id": 13,
                 "genre": "woman",
                 "name":"Marion Cotillard",
-                "role":"Mall"
+                "role":"Mal"
             },
             {
                 "actor_id": 14,
@@ -164,6 +188,30 @@
                 "genre": "man",
                 "name":"Michael Caine",
                 "role":"Professeur Miles"
+            },
+            {
+                "actor_id": 37,
+                "genre": "man",
+                "name":"Dileep Rao",
+                "role":"Yusuf"
+            },
+            {
+                "actor_id": 38,
+                "genre": "man",
+                "name":"Tom Berenger",
+                "role":"Peter Browning"
+            },
+            {
+                "actor_id": 39,
+                "genre": "man",
+                "name":"Lukas Haas",
+                "role":"Nash"
+            },
+            {
+                "actor_id": 40,
+                "genre": "man",
+                "name":"Pete Postlethwaite",
+                "role":"Maurice Fischer"
             }
         ],
         "citations": [
@@ -193,7 +241,7 @@
         "poster": "./img/posters/tenet.jpg",
         "logo": "./img/movies-logo/tenet_logo.webp",
         "movie_colors": {
-            "primary_color": [210, 201, 176],
+            "primary_color": [221, 201, 136],
             "secondary_color": [168, 167, 152]
         },
         "trailers_link": {
@@ -232,7 +280,7 @@
                 "actor_id": 2,
                 "genre": "man",
                 "name":"Michael Caine",
-                "role":"Michael Crosby"
+                "role":"Sir Michael Crosby"
             },
             {
                 "actor_id": 19,
@@ -257,6 +305,30 @@
                 "genre": "woman",
                 "name":"Fiona Dourif",
                 "role":"Wheeler"
+            },
+            {
+                "actor_id": 41,
+                "genre": "man",
+                "name":"Aaron Taylor-Johnson",
+                "role":"Ives"
+            },
+            {
+                "actor_id": 42,
+                "genre": "woman",
+                "name":"Clémence Poésy",
+                "role":"Barbara"
+            },
+            {
+                "actor_id": 43,
+                "genre": "man",
+                "name":"Martin Donovan",
+                "role":"Fay"
+            },
+            {
+                "actor_id": 44,
+                "genre": "man",
+                "name":"Andrew Howard",
+                "role":"Stephen"
             }
         ],
         "citations": [
@@ -312,8 +384,8 @@
             {
                 "actor_id": 23,
                 "genre": "woman",
-                "name":"Kitty Oppenheimer",
-                "role":"Neil"
+                "name":"Emily Blunt",
+                "role":"Katherine Oppenheimer"
             },
             {
                 "actor_id": 24,
@@ -331,7 +403,7 @@
                 "actor_id": 3,
                 "genre": "man",
                 "name":"Matt Damon",
-                "role":"Leslie Groes"
+                "role":"Leslie Groves"
             },
             {
                 "actor_id": 26,
@@ -350,6 +422,30 @@
                 "genre": "man",
                 "name":"Tom Conti",
                 "role":"Albert Einstein"
+            },
+            {
+                "actor_id": 45,
+                "genre": "man",
+                "name":"Rami Malek",
+                "role":"David Hill"
+            },
+            {
+                "actor_id": 46,
+                "genre": "man",
+                "name":"Dane DeHaan",
+                "role":"Kenneth Nichols"
+            },
+            {
+                "actor_id": 47,
+                "genre": "man",
+                "name":"David Krumholtz",
+                "role":"Isidor Rabi"
+            },
+            {
+                "actor_id": 48,
+                "genre": "man",
+                "name":"Matthew Modine",
+                "role":"Vannevar Bush"
             }
         ],
         "citations": [
@@ -410,7 +506,7 @@
                 "role":"Télémaque"
             },
             {
-                "actor_id": 19,
+                "actor_id": 17,
                 "genre": "man",
                 "name":"Robert Pattinson",
                 "role":"Antinoos"
@@ -438,6 +534,30 @@
                 "genre": "man",
                 "name":"Jon Bernthal",
                 "role":"Ménélas"
+            },
+            {
+                "actor_id": 49,
+                "genre": "woman",
+                "name":"Charlize Theron",
+                "role":"Calypso"
+            },
+            {
+                "actor_id": 50,
+                "genre": "woman",
+                "name":"Lupita Nyong'o",
+                "role":"Helen of Troy"
+            },
+            {
+                "actor_id": 51,
+                "genre": "man",
+                "name":"Corey Hawkins",
+                "role":"Polybus"
+            },
+            {
+                "actor_id": 52,
+                "genre": "man",
+                "name":"Ryan Hurst",
+                "role":"Mentor"
             }
         ],
         "citations": [

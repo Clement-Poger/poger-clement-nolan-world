@@ -126,8 +126,7 @@ async function fillActorPage() {
 
 
   const actors = await loadActorsData();
-  const lastActorId =Array.isArray(actors) ? actors.length : 0;
-  console.log("Last Actor ID:", lastActorId); // Debugging line to check the value of lastActorId
+  const lastActorId =Array.isArray(actors) ? actors.length + 1 : 0;
 
   previousActor.addEventListener("click", () => {
     const previousActorId = actorId === 0 ? lastActorId : actorId - 1;
