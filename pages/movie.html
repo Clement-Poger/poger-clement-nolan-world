@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#191916">
   <title>Nolan Verse — Film</title>
-  <link rel="stylesheet" href="../css/complement.css">
-  <link rel="stylesheet" href="../css/movie.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
 </head>
 <body>
   <header class="site-header">
@@ -30,15 +30,15 @@
     <article class="movie movie-page" data-movie-page hidden>
       <section class="movie-hero" data-movie-hero aria-labelledby="movie-name">
         <img class="movie-hero-poster" data-movie-poster alt="">
-        <div class="movie-hero-content">
+        <section class="movie-hero-content">
           <p class="movie-kicker"><span data-movie-year></span> <span aria-hidden="true">/</span> <span data-movie-director></span></p>
           <h1 id="movie-name" data-movie-name></h1>
-        </div>
+        </section>
       </section>
 
-      <div class="movie-accent-bar" aria-hidden="true"></div>
+      <section class="movie-accent-bar" aria-hidden="true"></section>
 
-      <div class="movie-content">
+      <section class="movie-content">
         <section class="movie-section" aria-labelledby="synopsis-title">
           <header class="movie-section-heading">
             <h2 id="synopsis-title">Synopsis</h2>
@@ -66,13 +66,13 @@
               </button>
             </form>
           </header>
-          <div class="cast-list" data-cast-list aria-live="polite"></div>
+          <section class="cast-list" data-cast-list aria-live="polite"></section>
           <p class="cast-empty" data-cast-empty hidden>Aucun membre du casting ne correspond à cette recherche.</p>
         </section>
 
         <section class="movie-section" aria-labelledby="watch-title">
-          <h2 id="watch-title">Où le regarder&nbsp;?</h2>
-          <div class="watch-platforms" data-watch-platforms></div>
+          <h2 id="watch-title">Où le regarder ?</h2>
+          <section class="watch-platforms" data-watch-platforms></section>
           <p class="movie-empty" data-watch-empty hidden>Aucune plateforme de visionnage renseignée.</p>
         </section>
 
@@ -80,31 +80,30 @@
           <blockquote data-quote-text></blockquote>
           <figcaption data-quote-author></figcaption>
         </figure>
-      </div>
+      </section>
     </article>
   </main>
 
   <footer class="site-footer">
-    <div>
+    <section>
       <a class="brand footer-brand" href="../index.html"><span>Nolan <b>Verse</b></span></a>
       <p>Nolan Verse est un site pour découvrir les films de Christopher Nolan.</p>
       <p>Par Clément POGER.</p>
-    </div>
-    <div aria-label="Liens utiles">
+    </section>
+    <section aria-label="Liens utiles">
       <h2>Navigation</h2>
-      <a href="../index.html">Accueil</a>
       <a href="./presentation.html">Présentation</a>
       <a href="./faq.html">FAQ</a>
       <a href="./credits.html">Crédits</a>
-    </div>
-    <div class="footer-contact">
+    </section>
+    <section class="footer-contact">
       <h2>Contact</h2>
       <a href="https://www.linkedin.com/in/clement-poger/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/Clement-Poger" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="mailto:clementpog@gmail.com">Mail</a>
-    </div>
+    </section>
   </footer>
 
-  <script src="../js/script.js"></script>
+  <script type="module" src="../js/movie.js"></script>
 </body>
 </html>

@@ -7,8 +7,8 @@
         "poster": "./img/posters/interstellar.avif",
         "logo": "./img/movies-logo/interstellar_logo.webp",
         "movie_colors": {
-            "primary_color": [94, 110, 122],
-            "secondary_color": [10, 10, 15]
+            "primary_color": [245, 247, 249],
+            "secondary_color": [94, 110, 122]
         },
         "trailers_link": {
             "us":"https://www.youtube.com/watch?v=zSWdZVtXT7E",
@@ -26,41 +26,49 @@
         "actors":[
             {
                 "actor_id": 0,
+                "genre": "man",
                 "name":"Matthew McConaughey",
                 "role":"Joseph Cooper"
             },
             {
                 "actor_id": 1,
+                "genre": "woman",
                 "name":"Anne Hathaway",
                 "role":"Dr. Amelia Brand"
             },
             {
                 "actor_id": 2,
+                "genre": "man",
                 "name":"Michael Caine",
                 "role":"Dr. Brand"
             },
             {
                 "actor_id": 3,
+                "genre": "man",
                 "name":"Matt Damon",
                 "role":"Dr. Mann"
             },
             {
                 "actor_id": 4,
+                "genre": "woman",
                 "name":"Jessica Chastain",
                 "role":"Murphy Cooper (Adulte)"
             },
             {
                 "actor_id": 5,
+                "genre": "man",
                 "name":"Casey Affleck",
                 "role":"Tom Cooper (Adulte)"
             },
             {
                 "actor_id": 6,
+                "genre": "woman",
                 "name":"Mackenzie Foy",
                 "role":"Murphy Cooper (Jeune)"
             },
             {
                 "actor_id": 7,
+                "genre": "man",
                 "name":"Timothee Chalamet",
                 "role":"Tom Cooper (Jeune)"
             }
@@ -111,41 +119,49 @@
         "actors":[
             {
                 "actor_id": 8,
+                "genre": "man",
                 "name":"Leonardo DiCaprio",
                 "role":"Coob"
             },
             {
                 "actor_id": 9,
+                "genre": "man",
                 "name":"Cillian Murphy",
                 "role":"Robert Fischer Jr."
             },
             {
                 "actor_id": 10,
+                "genre": "man",
                 "name":"Joseph Gorfon-Levitt",
                 "role":"Arthur"
             },
             {
                 "actor_id": 11,
+                "genre": "man",
                 "name":"Tom Hardy",
                 "role":"Eames"
             },
             {
                 "actor_id": 12,
+                "genre": "man",
                 "name":"Elliot Page",
                 "role":"Ariadne"
             },
             {
                 "actor_id": 13,
+                "genre": "woman",
                 "name":"Marion Cotillard",
                 "role":"Mall"
             },
             {
                 "actor_id": 14,
+                "genre": "man",
                 "name":"Ken Watanabe",
                 "role":"Saito"
             },
             {
                 "actor_id": 2,
+                "genre": "man",
                 "name":"Michael Caine",
                 "role":"Professeur Miles"
             }
@@ -196,41 +212,49 @@
         "actors":[
             {
                 "actor_id": 16,
+                "genre": "man",
                 "name":"John David Washington",
                 "role":"The Protagonist"
             },
             {
                 "actor_id": 17,
+                "genre": "man",
                 "name":"Robert Pattinson",
                 "role":"Neil"
             },
             {
                 "actor_id": 18,
+                "genre": "woman",
                 "name":"Elizabeth Debicki",
                 "role":"Kat"
             },
             {
                 "actor_id": 2,
+                "genre": "man",
                 "name":"Michael Caine",
                 "role":"Michael Crosby"
             },
             {
                 "actor_id": 19,
+                "genre": "man",
                 "name":"Kenneth Branagh",
                 "role":"Andrei Sator"
             },
             {
                 "actor_id": 20,
+                "genre": "man",
                 "name":"Dimple Kapadia",
                 "role":"Priya Singh"
             },
             {
                 "actor_id": 21,
+                "genre": "man",
                 "name":"Himesh Patel",
                 "role":"Mahir"
             },
             {
                 "actor_id": 22,
+                "genre": "woman",
                 "name":"Fiona Dourif",
                 "role":"Wheeler"
             }
@@ -281,41 +305,49 @@
         "actors":[
             {
                 "actor_id": 9,
+                "genre": "man",
                 "name":"Cillian Murphy",
                 "role":"Robert Oppenheimer"
             },
             {
                 "actor_id": 23,
+                "genre": "woman",
                 "name":"Kitty Oppenheimer",
                 "role":"Neil"
             },
             {
                 "actor_id": 24,
+                "genre": "woman",
                 "name":"Florence Pugh",
                 "role":"Jean Tatlock"
             },
             {
                 "actor_id": 25,
+                "genre": "man",
                 "name":"Josh Hartnett",
                 "role":"Ernest Lawrence"
             },
             {
                 "actor_id": 3,
+                "genre": "man",
                 "name":"Matt Damon",
                 "role":"Leslie Groes"
             },
             {
                 "actor_id": 26,
+                "genre": "man",
                 "name":"Ben Safdie",
                 "role":"Edward Teller"
             },
             {
                 "actor_id": 27,
+                "genre": "man",
                 "name":"Robert Downey Jr.",
                 "role":"Lewis Strauss"
             },
             {
                 "actor_id": 28,
+                "genre": "man",
                 "name":"Tom Conti",
                 "role":"Albert Einstein"
             }
@@ -361,41 +393,49 @@
         "actors":[
             {
                 "actor_id": 3,
+                "genre": "man",
                 "name":"Matt Damon",
                 "role":"Ulysse"
             },
             {
                 "actor_id": 1,
+                "genre": "woman",
                 "name":"Anne Hathaway",
                 "role":"Pénélope"
             },
             {
                 "actor_id": 30,
+                "genre": "man",
                 "name":"Tom Holland",
                 "role":"Télémaque"
             },
             {
                 "actor_id": 19,
+                "genre": "man",
                 "name":"Robert Pattinson",
                 "role":"Antinoos"
             },
             {
                 "actor_id": 31,
+                "genre": "woman",
                 "name":"Zendaya",
                 "role":"Athena"
             },
             {
                 "actor_id": 26,
+                "genre": "man",
                 "name":"Ben Safdie",
                 "role":"Agamemnon"
             },
             {
                 "actor_id": 12,
+                "genre": "man",
                 "name":"Elliot Page",
                 "role":"Sinon"
             },
             {
                 "actor_id":34,
+                "genre": "man",
                 "name":"Jon Bernthal",
                 "role":"Ménélas"
             }

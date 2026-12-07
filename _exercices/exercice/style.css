@@ -1,0 +1,89 @@
+/* À vous de jouer ! */
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.boutons {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-around;
+    gap: 10px;
+
+    button {
+        min-width: 120px;
+        width: 120px;
+        height: 35px;
+        transition: all ease .25s;
+        cursor: pointer;
+    }
+    button:hover {
+        box-shadow: 0 0 10px #252525;
+    }
+}
+
+.btn1 {
+    background-color: #641486;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn1:hover {
+    transform: scale(1.05);
+}
+
+.btn2 {
+    background-color: #fff;
+    color: #641486;
+    border: 2px solid #641486 ;
+    border-radius: 5px;
+}
+
+.btn2:hover {
+    transform:translateY(-2px);
+    background-color: #641486;
+    color: #fff;
+}
+
+.btn3 {
+    background-color: #137a1d;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+}
+
+.btn3:hover {
+    transform: scale(1.05);
+    color: #fff;
+    background-color: #20a32d;
+}
+
+.btn4 {
+    background-color: #252525;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn4::after {
+    content: "→";
+    padding-left: 10px;
+    transition: all ease .25s;
+}
+
+.btn4:hover {
+    transform: scale(1.05);
+}
+
+.btn4:hover::after {
+    padding-left: 5px;
+}
+
+
+/* 1. Aligner les boutons avec Flexbox et gap: 20px. */
+/* 2. Donner un style commun aux boutons. */
+/* 3. Reproduire les quatre styles du modèle. */
+/* 4. Ajouter un effet :hover. */
+/* 5. Ajouter une flèche au dernier bouton avec ::after. */

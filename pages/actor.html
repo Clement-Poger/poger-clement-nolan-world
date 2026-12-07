@@ -5,9 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#191916">
   <title>Nolan Verse — Artiste</title>
-  <link rel="stylesheet" href="../css/complement.css">
-  <link rel="stylesheet" href="../css/movie.css">
-  <link rel="stylesheet" href="../css/actor.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
 </head>
 <body>
   <header class="site-header">
@@ -68,31 +67,55 @@
           <div class="actor-role-list" data-actor-roles></div>
           <p class="actor-empty" data-actor-empty hidden>Aucun rôle n’est renseigné pour cet artiste.</p>
         </section>
+      
+        <section class="movie-section" aria-labelledby="actor-navigation">
+          <div class="actor-btns">
+            <button class="actor-btn" data-actor-prev>
+              <svg fill="currentColor" viewBox="0 0 24 24" class="actor-btn-icon-left reverse-v">
+                      <path
+                      clip-rule="evenodd"
+                      d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-4.28 10.28a.75.75 0 000-1.06l3-3a.75.75 0 111.06 1.06l-1.72 1.72h5.69a.75.75 0 010 1.5h-5.69l1.72 1.72a.75.75 0 11-1.06 1.06l-3-3z"
+                      fill-rule="evenodd">
+                      </path>
+              </svg>
+              Précédent
+            </button>
+            <button class="actor-btn" data-actor-next>Suivant
+              <svg fill="currentColor" viewBox="0 0 24 24" class="actor-btn-icon ">
+                      <path
+                      clip-rule="evenodd"
+                      d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+                      fill-rule="evenodd">
+                      </path>
+              </svg>
+            </button>
+          </div>
+        </section>
       </div>
     </article>
+    
   </main>
 
   <footer class="site-footer">
-    <div>
+    <section>
       <a class="brand footer-brand" href="../index.html"><span>Nolan <b>Verse</b></span></a>
       <p>Nolan Verse est un site pour découvrir les films de Christopher Nolan.</p>
       <p>Par Clément POGER.</p>
-    </div>
-    <div aria-label="Liens utiles">
+    </section>
+    <section aria-label="Liens utiles">
       <h2>Navigation</h2>
-      <a href="../index.html">Accueil</a>
       <a href="./presentation.html">Présentation</a>
       <a href="./faq.html">FAQ</a>
       <a href="./credits.html">Crédits</a>
-    </div>
-    <div class="footer-contact">
+    </section>
+    <section class="footer-contact">
       <h2>Contact</h2>
       <a href="https://www.linkedin.com/in/clement-poger/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/Clement-Poger" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="mailto:clementpog@gmail.com">Mail</a>
-    </div>
+    </section>
   </footer>
 
-  <script src="../js/script.js"></script>
+  <script type="module" src="../js/actor.js"></script>
 </body>
 </html>
