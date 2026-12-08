@@ -714,7 +714,11 @@ body.light-theme .movie-content {
 }
 
 .movie-section {
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto;
     padding: 26px 22px;
+    width: min(90%, 1250px);
     border-bottom: 1px solid var(--border);
 }
 
@@ -839,7 +843,7 @@ body.light-theme .cast-search {
 .cast-list {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 10px;
+    gap: 3px;
     margin-top: 18px;
     padding: 2px 2px 12px;
 }
