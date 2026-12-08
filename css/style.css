@@ -190,6 +190,22 @@ body.light-theme .site-brand img {
     display: none;
 }
 
+.site-nav a.active::after {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    height: 3px;
+    transform-origin: left;
+    background-color: var(--movie-accent, var(--accent));
+    content: "";
+    transition: transform 0.2s ease;
+}
+
+.site-nav a.active:hover {
+    color: var(--muted);
+    background: transparent;
+}
+
 .theme-toggle {
     padding: 8px 12px;
     border: 1px solid var(--border);
