@@ -294,7 +294,10 @@ body.light-theme .movies .movie-box {
     display: block;
     max-width: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 0 18px rgba(0, 0, 0, 0.85));
+    filter: drop-shadow(-3px 3px 10px rgba(39, 39, 39, 0.7))
+    drop-shadow(-3px -3px 10px rgba(39, 39, 39, 0.7))
+    drop-shadow(3px 3px 10px rgba(39, 39, 39, 0.7))
+    drop-shadow(3px -3px 10px rgba(39, 39, 39, 0.7));
 }
 
 .movie-box:hover .movie-btn,
