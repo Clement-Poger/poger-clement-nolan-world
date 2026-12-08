@@ -11,15 +11,9 @@ async function fillMoviesSelector() {
   Object.values(moviesData).forEach(movie => {
     const movieCard = document.createElement("section");
     movieCard.classList.add("movie-box");
-    movieCard.style.backgroundImage = `linear-gradient(to bottom, rgba(${movie.movie_colors.primary_color[0]},${movie.movie_colors.primary_color[1]},${movie.movie_colors.primary_color[2]}, 0.4), rgba(${movie.movie_colors.secondary_color[0]},${movie.movie_colors.secondary_color[1]},${movie.movie_colors.secondary_color[2]}, 0.7)), url("${resolveSiteAsset(movie.poster)}")`;
-
-    movieCard.addEventListener("mouseenter", () => {
-      movieCard.style.boxShadow = `0 0 20px rgba(${movie.movie_colors.primary_color[0]},${movie.movie_colors.primary_color[1]},${movie.movie_colors.primary_color[2]}, 0.8)`;
-    });
-
-    movieCard.addEventListener("mouseleave", () => {
-      movieCard.style.boxShadow = "";
-    });
+    movieCard.style.setProperty("--movie-primary-color", movie.movie_colors.primary_color.join(", "));
+    movieCard.style.setProperty("--movie-secondary-color", movie.movie_colors.secondary_color.join(", "));
+    movieCard.style.setProperty("--movie-poster", `url("${resolveSiteAsset(movie.poster)}")`);
 
     const movieTitle = document.createElement("section");
     movieTitle.classList.add("movie-title");

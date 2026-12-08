@@ -17,6 +17,7 @@
         justify-content: center;
         margin-left: auto;
         padding: 0;
+        order: 1;
         border: 1px solid var(--border);
         border-radius: 3px;
         color: var(--text);
@@ -92,6 +93,10 @@
         box-shadow: var(--shadow);
     }
 
+    body.light-theme .site-nav {
+        background: rgba(255, 255, 255, 0.98);
+    }
+
     .site-header.menu-open .site-nav {
         display: flex;
     }
@@ -100,6 +105,11 @@
         width: 100%;
         padding: 12px;
         text-align: center;
+    }
+
+    .theme-toggle {
+        align-self: center;
+        margin: 4px 0;
     }
 
     .site-nav a[only-for-phone] {

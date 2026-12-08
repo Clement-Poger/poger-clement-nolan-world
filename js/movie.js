@@ -128,8 +128,7 @@ async function fillMoviePage() {
   }
 
   const primaryColor = movie.movie_colors.primary_color;
-  const movieAccent = `rgb(${primaryColor.join(" ")})`;
-  document.body.style.background = `linear-gradient(90deg, rgba(${primaryColor.join(", ")}, 0.08) 1px, transparent 1px), linear-gradient(rgba(${primaryColor.join(", ")}, 0.08) 1px, transparent 1px), linear-gradient(180deg, #191916, #22221f 58%, ${movieAccent})`;
+  const secondaryColor = movie.movie_colors.secondary_color;
 
   poster.src = resolveSiteAsset(movie.poster);
   poster.alt = "";
@@ -144,12 +143,30 @@ async function fillMoviePage() {
       ? channel / 12.92
       : ((channel + 0.055) / 1.055) ** 2.4;
   };
-  const luminance = primaryColor
-    .map(linearizeColor)
-    .reduce((total, channel, index) => total + channel * [0.2126, 0.7152, 0.0722][index], 0);
-  document.body.style.setProperty("--movie-accent", movieAccent);
-  document.body.style.setProperty("--movie-accent-ink", luminance > 0.183 ? "#191916" : "#fff");
-  moviePage.style.setProperty("--movie-accent", movieAccent);
+  const getInkColor = color => {
+    const luminance = color
+      .map(linearizeColor)
+      .reduce((total, channel, index) => total + channel * [0.2126, 0.7152, 0.0722][index], 0);
+    return luminance > 0.183 ? "#191916" : "#fff";
+  };
+  document.body.style.setProperty("--movie-accent-dark", `rgb(${primaryColor.join(" ")})`);
+  document.body.style.setProperty("--movie-accent-dark-ink", getInkColor(primaryColor));
+  document.body.style.setProperty("--movie-accent-light", `rgb(${secondaryColor.join(" ")})`);
+  document.body.style.setProperty("--movie-accent-light-ink", getInkColor(secondaryColor));
+
+  const applyMovieTheme = isLight => {
+    if (isLight) {
+      document.body.style.removeProperty("background");
+      return;
+    }
+
+    const movieAccent = `rgb(${primaryColor.join(" ")})`;
+    document.body.style.background = `linear-gradient(90deg, rgba(${primaryColor.join(", ")}, 0.08) 1px, transparent 1px), linear-gradient(rgba(${primaryColor.join(", ")}, 0.08) 1px, transparent 1px), linear-gradient(180deg, #191916, #22221f 58%, ${movieAccent})`;
+  };
+  applyMovieTheme(document.body.classList.contains("light-theme"));
+  document.addEventListener("site-theme-change", event => {
+    applyMovieTheme(event.detail.isLight);
+  });
 
   const synopsisText = movie.synopsis && movie.synopsis !== "Quick Synopsis"
     ? movie.synopsis
