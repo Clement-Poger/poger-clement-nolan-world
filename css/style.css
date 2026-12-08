@@ -379,7 +379,7 @@ body.light-theme .movies .movie-box {
     align-self: center;
 }
 
-.actor-btn {
+.actor-btn, .actors-page-button {
     position: relative;
     display: flex;
     max-width: 100%;
@@ -405,15 +405,23 @@ body.light-theme .movies .movie-box {
     transition: all 0.3s ease-in-out;
 }
 
-.actor-btn:hover {
+.actor-btn:hover, .actors-page-button:hover {
     transform: translateY(-2px);
     border-color: var(--accent);
     background: var(--accent);
     color: #191916;
 }
 
+.actors-page-button:disabled:hover {
+    transform: translate(0px);
+    background: var(--surface);
+    border: 1px solid var(--surface-light);
+    color: var(--accent);
+}
+
 .actor-btn-icon,
-.actor-btn-icon-left {
+.actor-btn-icon-left
+{
     width: 20px;
     height: 20px;
     fill: currentColor;
@@ -428,11 +436,16 @@ body.light-theme .movies .movie-box {
     transform: translate(-4px);
 }
 
-.actor-btn:hover::before {
+.actor-btn:hover::before,
+.actors-page-button:hover::before {
     animation: shine 1.5s ease-out infinite;
 }
 
-.actor-btn::before {
+.actors-page-button:disabled:hover::before {
+    animation: none;
+}
+
+.actor-btn::before, .actors-page-button::before {
     position: absolute;
     top: 0;
     left: -100px;
@@ -813,6 +826,49 @@ body.light-theme .cast-search {
     gap: 10px;
     margin-top: 18px;
     padding: 2px 2px 12px;
+}
+
+.actors-browser {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.actors-browser .cast-list {
+    margin-top: 0;
+}
+
+.actors-page-button {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--movie-accent);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.actors-page-button:hover:not(:disabled),
+.actors-page-button:focus-visible {
+    border-color: var(--movie-accent);
+    background: var(--movie-accent);
+    color: #191916;
+}
+
+.actors-page-button:focus-visible {
+    outline: 2px solid var(--movie-accent);
+    outline-offset: 3px;
+}
+
+.actors-page-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
 }
 
 .cast-card {

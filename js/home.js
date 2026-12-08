@@ -1,4 +1,9 @@
-import { getMoviePageUrl, loadMoviesData, resolveSiteAsset } from "./shared/site.js";
+import { 
+  getMoviePageUrl, 
+  loadMoviesData, 
+  getActorPageUrl, 
+  loadActorsData, 
+  resolveSiteAsset } from "./shared/site.js";
 
 async function fillMoviesSelector() {
   const moviesSelector = document.querySelector(".movies");
@@ -48,6 +53,103 @@ async function fillMoviesSelector() {
   });
 }
 
-fillMoviesSelector().catch(error => {
+fillMoviesSelector(0, 20).catch(error => {
+  console.error(error);
+});
+
+async function fillActorsSelector() {
+  const castList = document.querySelector("[data-actors-list]");
+  const emptyMessage = document.querySelector("[data-cast-empty]");
+  const castForm = document.querySelector("[data-cast-form]");
+  const searchInput = document.querySelector("[data-cast-search]");
+  const previousButton = document.querySelector("[data-actors-previous]");
+  const nextButton = document.querySelector("[data-actors-next]");
+
+  if (!castList || !emptyMessage || !castForm || !searchInput || !previousButton || !nextButton) {
+    throw new Error("NV by Clement POGER: The movie page cast section is incomplete.");
+  }
+
+  const actorsData = await loadActorsData();
+  const actors = Array.isArray(actorsData) ? actorsData : Object.values(actorsData);
+  const actorsPerPage = 20;
+  let currentPage = 0;
+  let visibleActors = actors;
+
+  const renderActors = () => {
+    const pageCount = Math.ceil(visibleActors.length / actorsPerPage);
+    currentPage = Math.min(currentPage, Math.max(pageCount - 1, 0));
+    const firstActor = currentPage * actorsPerPage;
+    castList.replaceChildren();
+
+    visibleActors.slice(firstActor, firstActor + actorsPerPage).forEach(actor => {
+      const actorName = actor.name || "Acteur";
+      const role = actor.genre === "woman" ? "Actrice" : "Acteur";
+      const card = document.createElement("a");
+      card.classList.add("cast-card");
+      card.href = getActorPageUrl(actor["actor-id"]).href;
+      card.setAttribute("aria-label", `${actorName} : ${role}`);
+      const portrait = document.createElement("img");
+      portrait.classList.add("cast-portrait");
+      portrait.src = resolveSiteAsset(
+        actor.genre === "woman"
+          ? "./img/actors/defaut-femme.svg"
+          : "./img/actors/defaut-homme.svg"
+      );
+      portrait.alt = "";
+      portrait.loading = "lazy";
+      const info = document.createElement("div");
+      info.classList.add("cast-info");
+
+      card.dataset.search = `${actorName} ${role}`.toLocaleLowerCase("fr");
+      const roleElement = document.createElement("p");
+      roleElement.classList.add("cast-role");
+      roleElement.textContent = role;
+      const nameElement = document.createElement("h3");
+      nameElement.classList.add("cast-name");
+      nameElement.textContent = actorName;
+      info.appendChild(roleElement);
+      info.appendChild(nameElement);
+      card.appendChild(portrait);
+      card.appendChild(info);
+      castList.appendChild(card);
+    });
+
+    emptyMessage.hidden = visibleActors.length > 0;
+    previousButton.disabled = currentPage === 0;
+    nextButton.disabled = currentPage >= pageCount - 1;
+  };
+
+  const filterCast = () => {
+    const query = searchInput.value.trim().toLocaleLowerCase("fr");
+    visibleActors = actors.filter(actor => {
+      const actorName = actor.name || "Acteur";
+      const role = actor.genre === "woman" ? "Actrice" : "Acteur";
+      return `${actorName} ${role}`.toLocaleLowerCase("fr").includes(query);
+    });
+    currentPage = 0;
+    renderActors();
+  };
+
+  previousButton.addEventListener("click", () => {
+    if (currentPage > 0) {
+      currentPage -= 1;
+      renderActors();
+    }
+  });
+  nextButton.addEventListener("click", () => {
+    if ((currentPage + 1) * actorsPerPage < visibleActors.length) {
+      currentPage += 1;
+      renderActors();
+    }
+  });
+  searchInput.addEventListener("input", filterCast);
+  castForm.addEventListener("submit", event => {
+    event.preventDefault();
+    filterCast();
+  });
+  renderActors();
+}
+
+fillActorsSelector().catch(error => {
   console.error(error);
 });

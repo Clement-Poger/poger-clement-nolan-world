@@ -25,6 +25,45 @@
   <main id="home-content">
     <section class="movies">
     </section>
+    <section class="movie-section" aria-labelledby="cast-title">
+      <header class="movie-section-heading">
+        <h2 id="cast-title">Acteurs</h2>
+        <form class="cast-search" data-cast-form role="search">
+          <input id="cast-search-input" type="search" placeholder="Rechercher" data-cast-search>
+          <button type="submit" aria-label="Rechercher">
+            <svg fill="currentColor" viewBox="0 0 24 24" class="research-btn-icon">
+                  <path
+                  clip-rule="evenodd"
+                  d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+                  fill-rule="evenodd">
+                  </path>
+            </svg>
+          </button>
+        </form>
+      </header>
+      <div class="actors-browser">
+        <button class="actors-page-button" type="button" data-actors-previous aria-label="Acteurs précédents" aria-controls="actors-list">
+          <svg fill="currentColor" viewBox="0 0 24 24" class="actor-btn-icon-left reverse-v">
+             <path
+             clip-rule="evenodd"
+             d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-4.28 10.28a.75.75 0 000-1.06l3-3a.75.75 0 111.06 1.06l-1.72 1.72h5.69a.75.75 0 010 1.5h-5.69l1.72 1.72a.75.75 0 11-1.06 1.06l-3-3z"
+             fill-rule="evenodd">
+             </path>
+          </svg>
+        </button>
+        <section id="actors-list" class="cast-list" data-actors-list aria-live="polite"></section>
+        <button class="actors-page-button" type="button" data-actors-next aria-label="Acteurs suivants" aria-controls="actors-list">
+          <svg fill="currentColor" viewBox="0 0 24 24" class="actor-btn-icon ">
+             <path
+             clip-rule="evenodd"
+             d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+             fill-rule="evenodd">
+             </path>
+          </svg>
+        </button>
+      </div>
+      <p class="cast-empty" data-cast-empty hidden>Aucun acteur ne correspond à cette recherche.</p>
+    </section>
   </main>
   <footer class="site-footer">
     <section>
