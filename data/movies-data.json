@@ -1,5 +1,5 @@
 {
-    "interstellar" : {
+    "interstellar": {
         "id": "interstellar",
         "name": "Interstellar",
         "year": "2014",
@@ -7,116 +7,99 @@
         "poster": "./img/posters/interstellar.jpg",
         "logo": "./img/movies-logo/interstellar_logo.webp",
         "movie_colors": {
-            "primary_color": [211, 221, 226],
-            "secondary_color": [94, 110, 122]
+            "primary_color": [
+                211,
+                221,
+                226
+            ],
+            "secondary_color": [
+                94,
+                110,
+                122
+            ]
         },
         "trailers_link": {
-            "us":"https://www.youtube.com/watch?v=zSWdZVtXT7E",
-            "fr":"https://www.youtube.com/watch?v=VaOijhK3CRU"
+            "us": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+            "fr": "https://www.youtube.com/watch?v=VaOijhK3CRU"
         },
-        "description": "Quick Description",
-        "synopsis": "Quick Synopsis",
+        "synopsis": "",
         "why_watch": "",
         "where_watch": [
             {
-                "platform-name":"Netflix",
-                "link":"https://www.netflix.com/title/70305903"
+                "platform-name": "Netflix",
+                "link": "https://www.netflix.com/title/70305903"
             }
         ],
-        "actors":[
+        "actors": [
             {
                 "actor_id": 0,
-                "genre": "man",
-                "name":"Matthew McConaughey",
-                "role":"Joseph Cooper"
+                "role": "Joseph Cooper"
             },
             {
                 "actor_id": 1,
-                "genre": "woman",
-                "name":"Anne Hathaway",
-                "role":"Dr. Amelia Brand"
+                "role": "Dr. Amelia Brand"
             },
             {
                 "actor_id": 2,
-                "genre": "man",
-                "name":"Michael Caine",
-                "role":"Professor John Brand"
+                "role": "Professor John Brand"
             },
             {
                 "actor_id": 3,
-                "genre": "man",
-                "name":"Matt Damon",
-                "role":"Dr. Mann"
+                "role": "Dr. Mann"
             },
             {
                 "actor_id": 4,
-                "genre": "woman",
-                "name":"Jessica Chastain",
-                "role":"Murphy Cooper (Adulte)"
+                "role": "Murphy Cooper (Adulte)"
             },
             {
                 "actor_id": 5,
-                "genre": "man",
-                "name":"Casey Affleck",
-                "role":"Tom Cooper (Adulte)"
+                "role": "Tom Cooper (Adulte)"
             },
             {
                 "actor_id": 6,
-                "genre": "woman",
-                "name":"Mackenzie Foy",
-                "role":"Murphy Cooper (Jeune)"
+                "role": "Murphy Cooper (Jeune)"
             },
             {
                 "actor_id": 7,
-                "genre": "man",
-                "name":"Timothee Chalamet",
-                "role":"Tom Cooper (Jeune)"
+                "role": "Tom Cooper (Jeune)"
             },
             {
                 "actor_id": 33,
-                "genre": "man",
-                "name":"David Gyasi",
-                "role":"Romilly"
+                "role": "Romilly"
             },
             {
                 "actor_id": 34,
-                "genre": "man",
-                "name":"Wes Bentley",
-                "role":"Doyle"
+                "role": "Doyle"
             },
             {
                 "actor_id": 35,
-                "genre": "man",
-                "name":"Topher Grace",
-                "role":"Getty"
+                "role": "Getty"
             },
             {
                 "actor_id": 36,
-                "genre": "man",
-                "name":"Bill Irwin",
-                "role":"TARS (voix)"
+                "role": "TARS (voix)"
             }
         ],
         "citations": [
             {
-                "text":"We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
-                "author":"Joseph Cooper"
+                "text": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+                "author": "Joseph Cooper"
             },
             {
-                "text":"Mankind was born on Earth. It was never meant to die here.",
-                "author":"Joseph Cooper"
+                "text": "Mankind was born on Earth. It was never meant to die here.",
+                "author": "Joseph Cooper"
             },
             {
-                "text":"When you become a parent, one thing becomes really clear. And that's that you want to make sure your children feel safe. And that rules out telling a 10-year old that the world's ending.",
-                "author":"Joseph Cooper"
+                "text": "When you become a parent, one thing becomes really clear. And that's that you want to make sure your children feel safe. And that rules out telling a 10-year old that the world's ending.",
+                "author": "Joseph Cooper"
             },
             {
-                "text":"Cooper, this is no time for caution.",
-                "author":"CASE"
+                "text": "Cooper, this is no time for caution.",
+                "author": "CASE"
             }
         ]
     },
-    "inception" : {
+    "inception": {
         "id": "inception",
         "name": "Inception",
         "year": "2010",
@@ -124,116 +107,99 @@
         "poster": "./img/posters/inception.jpg",
         "logo": "./img/movies-logo/inception_logo.svg",
         "movie_colors": {
-            "primary_color": [193, 188, 150],
-            "secondary_color": [135, 100, 60]
+            "primary_color": [
+                193,
+                188,
+                150
+            ],
+            "secondary_color": [
+                135,
+                100,
+                60
+            ]
         },
         "trailers_link": {
-            "us":"https://www.youtube.com/watch?v=JE9z-gy4De4",
-            "fr":"https://www.youtube.com/watch?v=HcoZbHBDHQA"
+            "us": "https://www.youtube.com/watch?v=JE9z-gy4De4",
+            "fr": "https://www.youtube.com/watch?v=HcoZbHBDHQA"
         },
-        "description": "Quick Description",
-        "synopsis": "Quick Synopsis",
+        "synopsis": "",
         "why_watch": "",
         "where_watch": [
             {
-                "platform-name":"Netflix",
-                "link":"https://www.netflix.com/title/70131314"
+                "platform-name": "Netflix",
+                "link": "https://www.netflix.com/title/70131314"
             }
         ],
-        "actors":[
+        "actors": [
             {
                 "actor_id": 8,
-                "genre": "man",
-                "name":"Leonardo DiCaprio",
-                "role":"Cobb"
+                "role": "Cobb"
             },
             {
                 "actor_id": 9,
-                "genre": "man",
-                "name":"Cillian Murphy",
-                "role":"Robert Fischer"
+                "role": "Robert Fischer"
             },
             {
                 "actor_id": 10,
-                "genre": "man",
-                "name":"Joseph Gorfon-Levitt",
-                "role":"Arthur"
+                "role": "Arthur"
             },
             {
                 "actor_id": 11,
-                "genre": "man",
-                "name":"Tom Hardy",
-                "role":"Eames"
+                "role": "Eames"
             },
             {
                 "actor_id": 12,
-                "genre": "man",
-                "name":"Elliot Page",
-                "role":"Ariadne"
+                "role": "Ariadne"
             },
             {
                 "actor_id": 13,
-                "genre": "woman",
-                "name":"Marion Cotillard",
-                "role":"Mal"
+                "role": "Mal"
             },
             {
                 "actor_id": 14,
-                "genre": "man",
-                "name":"Ken Watanabe",
-                "role":"Saito"
+                "role": "Saito"
             },
             {
                 "actor_id": 2,
-                "genre": "man",
-                "name":"Michael Caine",
-                "role":"Professeur Miles"
+                "role": "Professeur Miles"
             },
             {
                 "actor_id": 37,
-                "genre": "man",
-                "name":"Dileep Rao",
-                "role":"Yusuf"
+                "role": "Yusuf"
             },
             {
                 "actor_id": 38,
-                "genre": "man",
-                "name":"Tom Berenger",
-                "role":"Peter Browning"
+                "role": "Peter Browning"
             },
             {
                 "actor_id": 39,
-                "genre": "man",
-                "name":"Lukas Haas",
-                "role":"Nash"
+                "role": "Nash"
             },
             {
                 "actor_id": 40,
-                "genre": "man",
-                "name":"Pete Postlethwaite",
-                "role":"Maurice Fischer"
+                "role": "Maurice Fischer"
             }
         ],
         "citations": [
             {
-                "text":"Don't you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone!",
-                "author":"Saito"
+                "text": "Don't you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone!",
+                "author": "Saito"
             },
             {
-                "text":"Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange.",
-                "author":"Cobb"
+                "text": "Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange.",
+                "author": "Cobb"
             },
             {
-                "text":"An idea is like a virus, resilient, highly contagious. The smallest seed of an idea can grow. It can grow to define or destroy you.",
-                "author":"Cobb"
+                "text": "An idea is like a virus, resilient, highly contagious. The smallest seed of an idea can grow. It can grow to define or destroy you.",
+                "author": "Cobb"
             },
             {
-                "text":"The dreamer can always remember the genesis of the idea. True inspiration is impossible to fake.",
-                "author":"Arthur"
+                "text": "The dreamer can always remember the genesis of the idea. True inspiration is impossible to fake.",
+                "author": "Arthur"
             }
         ]
     },
-    "tenet" : {
+    "tenet": {
         "id": "tenet",
         "name": "Tenet",
         "year": "2020",
@@ -241,116 +207,99 @@
         "poster": "./img/posters/tenet.jpg",
         "logo": "./img/movies-logo/tenet_logo.webp",
         "movie_colors": {
-            "primary_color": [221, 201, 136],
-            "secondary_color": [108, 106, 92]
+            "primary_color": [
+                221,
+                201,
+                136
+            ],
+            "secondary_color": [
+                108,
+                106,
+                92
+            ]
         },
         "trailers_link": {
-            "us":"https://www.youtube.com/watch?v=L3pk_TBkihU",
-            "fr":"https://www.youtube.com/watch?v=6UG5LJQNjts"
+            "us": "https://www.youtube.com/watch?v=L3pk_TBkihU",
+            "fr": "https://www.youtube.com/watch?v=6UG5LJQNjts"
         },
-        "description": "Quick Description",
-        "synopsis": "Quick Synopsis",
+        "synopsis": "",
         "why_watch": "",
         "where_watch": [
             {
-                "platform-name":"Netflix",
-                "link":"https://www.netflix.com/title/81198930"
+                "platform-name": "Netflix",
+                "link": "https://www.netflix.com/title/81198930"
             }
         ],
-        "actors":[
+        "actors": [
             {
                 "actor_id": 16,
-                "genre": "man",
-                "name":"John David Washington",
-                "role":"The Protagonist"
+                "role": "The Protagonist"
             },
             {
                 "actor_id": 17,
-                "genre": "man",
-                "name":"Robert Pattinson",
-                "role":"Neil"
+                "role": "Neil"
             },
             {
                 "actor_id": 18,
-                "genre": "woman",
-                "name":"Elizabeth Debicki",
-                "role":"Kat"
+                "role": "Kat"
             },
             {
                 "actor_id": 2,
-                "genre": "man",
-                "name":"Michael Caine",
-                "role":"Sir Michael Crosby"
+                "role": "Sir Michael Crosby"
             },
             {
                 "actor_id": 19,
-                "genre": "man",
-                "name":"Kenneth Branagh",
-                "role":"Andrei Sator"
+                "role": "Andrei Sator"
             },
             {
                 "actor_id": 20,
-                "genre": "man",
-                "name":"Dimple Kapadia",
-                "role":"Priya Singh"
+                "role": "Priya Singh"
             },
             {
                 "actor_id": 21,
-                "genre": "man",
-                "name":"Himesh Patel",
-                "role":"Mahir"
+                "role": "Mahir"
             },
             {
                 "actor_id": 22,
-                "genre": "woman",
-                "name":"Fiona Dourif",
-                "role":"Wheeler"
+                "role": "Wheeler"
             },
             {
                 "actor_id": 41,
-                "genre": "man",
-                "name":"Aaron Taylor-Johnson",
-                "role":"Ives"
+                "role": "Ives"
             },
             {
                 "actor_id": 42,
-                "genre": "woman",
-                "name":"Clémence Poésy",
-                "role":"Barbara"
+                "role": "Barbara"
             },
             {
                 "actor_id": 43,
-                "genre": "man",
-                "name":"Martin Donovan",
-                "role":"Fay"
+                "role": "Fay"
             },
             {
                 "actor_id": 44,
-                "genre": "man",
-                "name":"Andrew Howard",
-                "role":"Stephen"
+                "role": "Stephen"
             }
         ],
         "citations": [
             {
-                "text":"Don't try to understand it. Feel it.",
-                "author":"Barbara"
+                "text": "Don't try to understand it. Feel it.",
+                "author": "Barbara"
             },
             {
-                "text":"Lying is the Standard Operational Procedure.",
-                "author":"Neil"
+                "text": "Lying is the Standard Operational Procedure.",
+                "author": "Neil"
             },
             {
-                "text":"What's happened, happened.",
-                "author":"Neil"
+                "text": "What's happened, happened.",
+                "author": "Neil"
             },
             {
-                "text":"I realized we're both working for me.",
-                "author":"The Protagonist"
+                "text": "I realized we're both working for me.",
+                "author": "The Protagonist"
             }
         ]
     },
-    "oppenheimer" : {
+    "oppenheimer": {
         "id": "oppenheimer",
         "name": "Oppenheimer",
         "year": "2023",
@@ -358,116 +307,99 @@
         "poster": "./img/posters/oppenheimer.jpg",
         "logo": "./img/movies-logo/oppenheimer_logo.png",
         "movie_colors": {
-            "primary_color": [242, 140, 40],
-            "secondary_color": [150, 59, 27]
+            "primary_color": [
+                242,
+                140,
+                40
+            ],
+            "secondary_color": [
+                150,
+                59,
+                27
+            ]
         },
         "trailers_link": {
-            "us":"https://www.youtube.com/watch?v=bK6ldnjE3Y0",
-            "fr":"https://www.youtube.com/watch?v=CoXtvSRpHgM"
+            "us": "https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+            "fr": "https://www.youtube.com/watch?v=CoXtvSRpHgM"
         },
-        "description": "Quick Description",
-        "synopsis": "Quick Synopsis",
+        "synopsis": "",
         "why_watch": "",
         "where_watch": [
             {
-                "platform-name":"Netflix",
-                "link":"https://www.netflix.com/title/81198930"
+                "platform-name": "Netflix",
+                "link": "https://www.netflix.com/title/81198930"
             }
         ],
-        "actors":[
+        "actors": [
             {
                 "actor_id": 9,
-                "genre": "man",
-                "name":"Cillian Murphy",
-                "role":"Robert Oppenheimer"
+                "role": "Robert Oppenheimer"
             },
             {
                 "actor_id": 23,
-                "genre": "woman",
-                "name":"Emily Blunt",
-                "role":"Katherine Oppenheimer"
+                "role": "Katherine Oppenheimer"
             },
             {
                 "actor_id": 24,
-                "genre": "woman",
-                "name":"Florence Pugh",
-                "role":"Jean Tatlock"
+                "role": "Jean Tatlock"
             },
             {
                 "actor_id": 25,
-                "genre": "man",
-                "name":"Josh Hartnett",
-                "role":"Ernest Lawrence"
+                "role": "Ernest Lawrence"
             },
             {
                 "actor_id": 3,
-                "genre": "man",
-                "name":"Matt Damon",
-                "role":"Leslie Groves"
+                "role": "Leslie Groves"
             },
             {
                 "actor_id": 26,
-                "genre": "man",
-                "name":"Ben Safdie",
-                "role":"Edward Teller"
+                "role": "Edward Teller"
             },
             {
                 "actor_id": 27,
-                "genre": "man",
-                "name":"Robert Downey Jr.",
-                "role":"Lewis Strauss"
+                "role": "Lewis Strauss"
             },
             {
                 "actor_id": 28,
-                "genre": "man",
-                "name":"Tom Conti",
-                "role":"Albert Einstein"
+                "role": "Albert Einstein"
             },
             {
                 "actor_id": 45,
-                "genre": "man",
-                "name":"Rami Malek",
-                "role":"David Hill"
+                "role": "David Hill"
             },
             {
                 "actor_id": 46,
-                "genre": "man",
-                "name":"Dane DeHaan",
-                "role":"Kenneth Nichols"
+                "role": "Kenneth Nichols"
             },
             {
                 "actor_id": 47,
-                "genre": "man",
-                "name":"David Krumholtz",
-                "role":"Isidor Rabi"
+                "role": "Isidor Rabi"
             },
             {
                 "actor_id": 48,
-                "genre": "man",
-                "name":"Matthew Modine",
-                "role":"Vannevar Bush"
+                "role": "Vannevar Bush"
             }
         ],
         "citations": [
             {
-                "text":"They won't fear it until they understand it. And they won't understand it until they've used it.",
-                "author":"Robert Oppenheimer"
+                "text": "They won't fear it until they understand it. And they won't understand it until they've used it.",
+                "author": "Robert Oppenheimer"
             },
             {
-                "text":"Now I am become Death, the destroyer of worlds.",
-                "author":"Robert Oppenheimer"
+                "text": "Now I am become Death, the destroyer of worlds.",
+                "author": "Robert Oppenheimer"
             },
             {
-                "text":"I don't wish the culmination of three centuries of physics to be a weapon of mass destruction.",
-                "author":"Isidor Rabi"
+                "text": "I don't wish the culmination of three centuries of physics to be a weapon of mass destruction.",
+                "author": "Isidor Rabi"
             },
             {
-                "text":"We imagine a future, and our imaginings horrify us.",
-                "author":"Robert Oppenheimer"
+                "text": "We imagine a future, and our imaginings horrify us.",
+                "author": "Robert Oppenheimer"
             }
         ]
     },
-    "the-odyssey" : {
+    "the-odyssey": {
         "id": "the-odyssey",
         "name": "The Odyssey",
         "year": "2026",
@@ -475,111 +407,94 @@
         "poster": "./img/posters/the_odyssey.jpg",
         "logo": "./img/movies-logo/the_odyssey_logo.png",
         "movie_colors": {
-            "primary_color": [53, 118, 158],
-            "secondary_color": [11, 0, 55]
+            "primary_color": [
+                53,
+                118,
+                158
+            ],
+            "secondary_color": [
+                11,
+                0,
+                55
+            ]
         },
         "trailers_link": {
-            "us":"https://www.youtube.com/watch?v=f_bKjZeJBBI",
-            "fr":"https://www.youtube.com/watch?v=dGPaUiHt958"
+            "us": "https://www.youtube.com/watch?v=f_bKjZeJBBI",
+            "fr": "https://www.youtube.com/watch?v=dGPaUiHt958"
         },
-        "description": "Quick Description",
-        "synopsis": "Quick Synopsis",
+        "synopsis": "",
         "why_watch": "",
-        "where_watch": "None",
-        "actors":[
+        "where_watch": [],
+        "actors": [
             {
                 "actor_id": 3,
-                "genre": "man",
-                "name":"Matt Damon",
-                "role":"Ulysse"
+                "role": "Ulysse"
             },
             {
                 "actor_id": 1,
-                "genre": "woman",
-                "name":"Anne Hathaway",
-                "role":"Pénélope"
+                "role": "Pénélope"
             },
             {
                 "actor_id": 30,
-                "genre": "man",
-                "name":"Tom Holland",
-                "role":"Télémaque"
+                "role": "Télémaque"
             },
             {
                 "actor_id": 17,
-                "genre": "man",
-                "name":"Robert Pattinson",
-                "role":"Antinoos"
+                "role": "Antinoos"
             },
             {
                 "actor_id": 31,
-                "genre": "woman",
-                "name":"Zendaya",
-                "role":"Athena"
+                "role": "Athena"
             },
             {
                 "actor_id": 26,
-                "genre": "man",
-                "name":"Ben Safdie",
-                "role":"Agamemnon"
+                "role": "Agamemnon"
             },
             {
                 "actor_id": 12,
-                "genre": "man",
-                "name":"Elliot Page",
-                "role":"Sinon"
+                "role": "Sinon"
             },
             {
-                "actor_id":34,
-                "genre": "man",
-                "name":"Jon Bernthal",
-                "role":"Ménélas"
+                "actor_id": 32,
+                "role": "Ménélas"
             },
             {
                 "actor_id": 49,
-                "genre": "woman",
-                "name":"Charlize Theron",
-                "role":"Calypso"
+                "role": "Calypso"
             },
             {
                 "actor_id": 50,
-                "genre": "woman",
-                "name":"Lupita Nyong'o",
-                "role":"Helen of Troy"
+                "role": "Helen of Troy"
             },
             {
                 "actor_id": 51,
-                "genre": "man",
-                "name":"Corey Hawkins",
-                "role":"Polybus"
+                "role": "Polybus"
             },
             {
                 "actor_id": 52,
-                "genre": "man",
-                "name":"Ryan Hurst",
-                "role":"Mentor"
+                "role": "Mentor"
             }
         ],
         "citations": [
             {
-                "text":"The power of the sacrifice is in the cost to the person making it.",
-                "author":"Ulysse"
+                "text": "The power of the sacrifice is in the cost to the person making it.",
+                "author": "Ulysse"
             },
             {
-                "text":"Don't look for gods in men; you'll always be disappointed.",
-                "author":"Ulysse"
+                "text": "Don't look for gods in men; you'll always be disappointed.",
+                "author": "Ulysse"
             },
             {
-                "text":"The structure's nothing without people's respect for its meaning.",
-                "author":"Pénélope"
+                "text": "The structure's nothing without people's respect for its meaning.",
+                "author": "Pénélope"
             },
             {
-                "text":"You can't win with a perfect defence.",
-                "author":"Eumée"
+                "text": "You can't win with a perfect defence.",
+                "author": "Eumée"
             },
             {
-                "text":"Somebody get these beggars out of here!",
-                "author":"Antinoos"
+                "text": "Somebody get these beggars out of here!",
+                "author": "Antinoos"
             }
         ]
     }

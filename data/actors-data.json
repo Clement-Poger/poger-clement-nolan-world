@@ -3,988 +3,359 @@
         "actor-id": 0,
         "name": "Matthew McConaughey",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Joseph Cooper"
-            },
-            {
-                "movie-name": "True Detective",
-                "year": "2014",
-                "role": "Rust Cohle"
-            },
-            {
-                "movie-name": "The Wolf of Wall Street",
-                "year": "2013",
-                "role": "Mark Hanna"
-            }
-        ]
+        "birth_date": "1969-11-04",
+        "real_name": "Matthew David McConaughey"
     },
     {
         "actor-id": 1,
         "name": "Anne Hathaway",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Dr. Amelia Brand"
-            },
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Pénélope"
-            },
-            {
-                "movie-name": "The End of Oak Street",
-                "year": "2026",
-                "role": "Denise Platt"
-            }
-        ]
+        "birth_date": "1982-11-12",
+        "real_name": "Anne Jacqueline Hathaway"
     },
     {
         "actor-id": 2,
         "name": "Michael Caine",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Dr. Brand"
-            },
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Professeur Miles"
-            },
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Michael Crosby"
-            }
-        ]
+        "birth_date": "1933-03-14",
+        "death_date": "2026-12-01",
+        "real_name": "Maurice Joseph Micklewhite Jr."
     },
     {
         "actor-id": 3,
         "name": "Matt Damon",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Dr. Mann"
-            },
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Leslie Groves"
-            },
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Ulysse"
-            }
-        ]
+        "birth_date": "1970-10-08",
+        "real_name": "Matthew Paige Damon"
     },
     {
         "actor-id": 4,
         "name": "Jessica Chastain",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Murphy Cooper (Adulte)"
-            },
-            {
-                "movie-name": "It: Chapter Two",
-                "year": "2019",
-                "role": "Beverly Marsh"
-            },
-            {
-                "movie-name": "The Martian",
-                "year": "2015",
-                "role": "Captain Melissa Lewis"
-            }
-        ]
+        "birth_date": "1977-03-24",
+        "real_name": "Jessica Michelle Chastain"
     },
     {
         "actor-id": 5,
         "name": "Casey Affleck",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Tom Cooper (Adulte)"
-            },
-            {
-                "movie-name": "Manchester by the Sea",
-                "year": "2016",
-                "role": "Lee Chandler"
-            },
-            {
-                "movie-name": "Gone Baby Gone",
-                "year": "2007",
-                "role": "Patrick Kenzie"
-            }
-        ]
+        "birth_date": "1975-08-12",
+        "real_name": "Caleb Casey McGuire Affleck-Boldt"
     },
     {
         "actor-id": 6,
         "name": "Mackenzie Foy",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Murphy Cooper (Jeune)"
-            },
-            {
-                "movie-name": "The Twilight Saga: Breaking Dawn – Part 2",
-                "year": "2012",
-                "role": "Renesmee Cullen"
-            },
-            {
-                "movie-name": "The Nutcracker and the Four Realms",
-                "year": "2018",
-                "role": "Clara Stahlbaum"
-            }
-        ]
+        "birth_date": "2000-11-10",
+        "real_name": "Mackenzie Christine Foy"
     },
     {
         "actor-id": 7,
-        "name": "Timothee Chalamet",
+        "name": "Timothée Chalamet",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Tom Cooper (Jeune)"
-            },
-            {
-                "movie-name": "Dune",
-                "year": "2021",
-                "role": "Paul Atreides"
-            },
-            {
-                "movie-name": "Wonka",
-                "year": "2023",
-                "role": "Willy Wonka"
-            }
-        ]
+        "birth_date": "1995-12-27",
+        "real_name": "Timothée Hal Chalamet"
     },
     {
         "actor-id": 8,
         "name": "Leonardo DiCaprio",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Dom Cobb"
-            },
-            {
-                "movie-name": "Titanic",
-                "year": "1997",
-                "role": "Jack Dawson"
-            },
-            {
-                "movie-name": "The Revenant",
-                "year": "2015",
-                "role": "Hugh Glass"
-            }
-        ]
+        "birth_date": "1974-11-11",
+        "real_name": "Leonardo Wilhelm DiCaprio"
     },
     {
         "actor-id": 9,
         "name": "Cillian Murphy",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Robert Fischer Jr."
-            },
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Robert Oppenheimer"
-            },
-            {
-                "movie-name": "Peaky Blinders",
-                "year": "2013",
-                "role": "Tommy Shelby"
-            },
-            {
-                "movie-name": "Batman Begins",
-                "year": "2005",
-                "role": "Dr. Jonathan Crane / Scarecrow"
-            }
-        ]
+        "birth_date": "1976-05-25",
+        "real_name": "Cillian Murphy"
     },
     {
         "actor-id": 10,
         "name": "Joseph Gordon-Levitt",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Arthur"
-            },
-            {
-                "movie-name": "(500) Days of Summer",
-                "year": "2009",
-                "role": "Tom Hansen"
-            },
-            {
-                "movie-name": "The Dark Knight Rises",
-                "year": "2012",
-                "role": "John Blake"
-            }
-        ]
+        "birth_date": "1981-02-17",
+        "real_name": "Joseph Leonard Gordon-Levitt"
     },
     {
         "actor-id": 11,
         "name": "Tom Hardy",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Eames"
-            },
-            {
-                "movie-name": "The Dark Knight Rises",
-                "year": "2012",
-                "role": "Bane"
-            },
-            {
-                "movie-name": "Mad Max: Fury Road",
-                "year": "2015",
-                "role": "Max Rockatansky"
-            }
-        ]
+        "birth_date": "1977-09-15",
+        "real_name": "Edward Thomas Hardy"
     },
     {
         "actor-id": 12,
         "name": "Elliot Page",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Ariadne"
-            },
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Sinon"
-            },
-            {
-                "movie-name": "Juno",
-                "year": "2007",
-                "role": "Juno MacGuff"
-            }
-        ]
+        "birth_date": "1987-02-21",
+        "real_name": "Elliot Page"
     },
     {
         "actor-id": 13,
         "name": "Marion Cotillard",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Mall Cobb"
-            },
-            {
-                "movie-name": "La Vie en Rose",
-                "year": "2007",
-                "role": "Édith Piaf"
-            },
-            {
-                "movie-name": "The Dark Knight Rises",
-                "year": "2012",
-                "role": "Miranda Tate / Talia al Ghul"
-            }
-        ]
+        "birth_date": "1975-09-30",
+        "real_name": "Marion Cotillard"
     },
     {
         "actor-id": 14,
         "name": "Ken Watanabe",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Saito"
-            },
-            {
-                "movie-name": "The Last Samurai",
-                "year": "2003",
-                "role": "Katsumoto"
-            },
-            {
-                "movie-name": "Batman Begins",
-                "year": "2005",
-                "role": "Ra's al Ghul"
-            }
-        ]
+        "birth_date": "1959-10-21",
+        "real_name": "Kensaku Watanabe"
     },
     {
         "actor-id": 16,
         "name": "John David Washington",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "The Protagonist"
-            },
-            {
-                "movie-name": "BlacKkKlansman",
-                "year": "2018",
-                "role": "Ron Stallworth"
-            },
-            {
-                "movie-name": "Malcolm & Marie",
-                "year": "2021",
-                "role": "Malcolm"
-            }
-        ]
+        "birth_date": "1984-07-28",
+        "real_name": "John David Washington"
     },
     {
         "actor-id": 17,
         "name": "Robert Pattinson",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Neil"
-            },
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Antinoos"
-            },
-            {
-                "movie-name": "Twilight",
-                "year": "2008",
-                "role": "Edward Cullen"
-            }
-        ]
+        "birth_date": "1986-05-13",
+        "real_name": "Robert Douglas Thomas Pattinson"
     },
     {
         "actor-id": 18,
         "name": "Elizabeth Debicki",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Kat"
-            },
-            {
-                "movie-name": "The Great Gatsby",
-                "year": "2013",
-                "role": "Jordan Baker"
-            },
-            {
-                "movie-name": "Widows",
-                "year": "2018",
-                "role": "Alice Gunner"
-            }
-        ]
+        "birth_date": "1990-08-24",
+        "real_name": "Elizabeth Debicki"
     },
     {
         "actor-id": 19,
         "name": "Kenneth Branagh",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Andrei Sator"
-            },
-            {
-                "movie-name": "Hamlet",
-                "year": "1996",
-                "role": "Hamlet"
-            },
-            {
-                "movie-name": "Murder on the Orient Express",
-                "year": "2017",
-                "role": "Hercule Poirot"
-            }
-        ]
+        "birth_date": "1960-12-10",
+        "real_name": "Kenneth Charles Branagh"
     },
     {
         "actor-id": 20,
         "name": "Dimple Kapadia",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Priya Singh"
-            },
-            {
-                "movie-name": "Bobby",
-                "year": "1973",
-                "role": "Bobby Braganza"
-            },
-            {
-                "movie-name": "Rudaali",
-                "year": "1993",
-                "role": "Sanichari"
-            }
-        ]
+        "birth_date": "1957-06-08",
+        "real_name": "Dimple Kapadia"
     },
     {
         "actor-id": 21,
         "name": "Himesh Patel",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Mahir"
-            },
-            {
-                "movie-name": "Yesterday",
-                "year": "2019",
-                "role": "Jack Malik"
-            },
-            {
-                "movie-name": "Station Eleven",
-                "year": "2021",
-                "role": "Jeevan Chaudhary"
-            }
-        ]
+        "birth_date": "1990-10-13",
+        "real_name": "Himesh Patel"
     },
     {
         "actor-id": 22,
         "name": "Fiona Dourif",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Wheeler"
-            },
-            {
-                "movie-name": "Curse of Chucky",
-                "year": "2013",
-                "role": "Nica Pierce"
-            },
-            {
-                "movie-name": "Dirk Gently's Holistic Detective Agency",
-                "year": "2016",
-                "role": "Bart Curlish"
-            }
-        ]
+        "birth_date": "1981-10-30",
+        "real_name": "Fiona Christianne Dourif"
     },
     {
         "actor-id": 23,
         "name": "Emily Blunt",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Katherine 'Kitty' Oppenheimer"
-            },
-            {
-                "movie-name": "The Devil Wears Prada",
-                "year": "2006",
-                "role": "Emily Charlton"
-            },
-            {
-                "movie-name": "Edge of Tomorrow",
-                "year": "2014",
-                "role": "Rita Vrataski"
-            }
-        ]
+        "birth_date": "1983-02-23",
+        "real_name": "Emily Olivia Laura Blunt"
     },
     {
         "actor-id": 24,
         "name": "Florence Pugh",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Jean Tatlock"
-            },
-            {
-                "movie-name": "Midsommar",
-                "year": "2019",
-                "role": "Dani Ardor"
-            },
-            {
-                "movie-name": "Little Women",
-                "year": "2019",
-                "role": "Amy March"
-            }
-        ]
+        "birth_date": "1996-01-03",
+        "real_name": "Florence Pugh"
     },
     {
         "actor-id": 25,
         "name": "Josh Hartnett",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Ernest Lawrence"
-            },
-            {
-                "movie-name": "Pearl Harbor",
-                "year": "2001",
-                "role": "Danny Walker"
-            },
-            {
-                "movie-name": "30 Days of Night",
-                "year": "2007",
-                "role": "Eben Oleson"
-            }
-        ]
+        "birth_date": "1978-07-21",
+        "real_name": "Josh Hartnett"
     },
     {
         "actor-id": 26,
         "name": "Ben Safdie",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Edward Teller"
-            },
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Agamemnon"
-            },
-            {
-                "movie-name": "Good Time",
-                "year": "2017",
-                "role": "Nick Nikas"
-            }
-        ]
+        "birth_date": "1986-02-24",
+        "real_name": "Benjamin Safdie"
     },
     {
         "actor-id": 27,
         "name": "Robert Downey Jr.",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Lewis Strauss"
-            },
-            {
-                "movie-name": "Iron Man",
-                "year": "2008",
-                "role": "Tony Stark"
-            },
-            {
-                "movie-name": "Sherlock Holmes",
-                "year": "2009",
-                "role": "Sherlock Holmes"
-            }
-        ]
+        "birth_date": "1965-04-04",
+        "real_name": "Robert John Downey"
     },
     {
         "actor-id": 28,
         "name": "Tom Conti",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Albert Einstein"
-            },
-            {
-                "movie-name": "Reuben, Reuben",
-                "year": "1983",
-                "role": "Gowan McGland"
-            },
-            {
-                "movie-id": "the-dark-knight-rises",
-                "movie-name": "The Dark Knight Rises",
-                "year": "2012",
-                "role": "Prisoner"
-            }
-        ]
+        "birth_date": "1941-11-22",
+        "real_name": "Tom Conti"
     },
     {
         "actor-id": 30,
         "name": "Tom Holland",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Télémaque"
-            },
-            {
-                "movie-name": "Spider-Man: Brand New Day",
-                "year": "2026",
-                "role": "Peter Parker / Spider-Man"
-            },
-            {
-                "movie-name": "The Impossible",
-                "year": "2012",
-                "role": "Lucas Bennett"
-            }
-        ]
+        "birth_date": "1996-06-01",
+        "real_name": "Thomas Stanley Holland"
     },
     {
         "actor-id": 31,
         "name": "Zendaya",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Athena"
-            },
-            {
-                "movie-name": "Euphoria",
-                "year": "2019",
-                "role": "Rue Bennett"
-            },
-            {
-                "movie-name": "Dune",
-                "year": "2021",
-                "role": "Chani"
-            }
-        ]
+        "birth_date": "1996-09-01",
+        "real_name": "Zendaya Maree Stoermer Coleman"
     },
     {
         "actor-id": 32,
         "name": "Jon Bernthal",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Ménélas"
-            },
-            {
-                "movie-name": "The Walking Dead",
-                "year": "2010",
-                "role": "Shane Walsh"
-            },
-            {
-                "movie-name": "The Punisher",
-                "year": "2017",
-                "role": "Frank Castle"
-            }
-        ]
+        "birth_date": "1976-09-20",
+        "real_name": "Jonathan Edward Bernthal"
     },
     {
         "actor-id": 33,
         "name": "David Gyasi",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Romilly"
-            }
-        ]
+        "birth_date": "1980-01-02",
+        "real_name": "David Kwaku Asamoah Gyasi"
     },
     {
         "actor-id": 34,
         "name": "Wes Bentley",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Doyle"
-            }
-        ]
+        "birth_date": "1978-09-04",
+        "real_name": "Wes Bentley"
     },
     {
         "actor-id": 35,
         "name": "Topher Grace",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "Getty"
-            }
-        ]
+        "birth_date": "1978-07-12",
+        "real_name": "Topher Grace"
     },
     {
         "actor-id": 36,
         "name": "Bill Irwin",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "interstellar",
-                "movie-name": "Interstellar",
-                "year": "2014",
-                "role": "TARS (voix)"
-            }
-        ]
+        "birth_date": "1950-04-11",
+        "real_name": "Bill Irwin"
     },
     {
         "actor-id": 37,
         "name": "Dileep Rao",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Yusuf"
-            }
-        ]
+        "birth_date": "1973-07-29",
+        "real_name": "Dileep Rao"
     },
     {
         "actor-id": 38,
         "name": "Tom Berenger",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Peter Browning"
-            }
-        ]
+        "birth_date": "1949-05-31",
+        "real_name": "Tom Berenger"
     },
     {
         "actor-id": 39,
         "name": "Lukas Haas",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Nash"
-            }
-        ]
+        "birth_date": "1976-04-16",
+        "real_name": "Lukas Haas"
     },
     {
         "actor-id": 40,
         "name": "Pete Postlethwaite",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "inception",
-                "movie-name": "Inception",
-                "year": "2010",
-                "role": "Maurice Fischer"
-            }
-        ]
+        "birth_date": "1946-02-07",
+        "real_name": "Peter William Postlethwaite",
+        "death_date": "2011-01-02"
     },
     {
         "actor-id": 41,
         "name": "Aaron Taylor-Johnson",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Ives"
-            }
-        ]
+        "birth_date": "1990-06-13",
+        "real_name": "Aaron Perry Johnson"
     },
     {
         "actor-id": 42,
         "name": "Clémence Poésy",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Barbara"
-            }
-        ]
+        "birth_date": "1982-10-30",
+        "real_name": "Clémence Guichard"
     },
     {
         "actor-id": 43,
         "name": "Martin Donovan",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Fay"
-            }
-        ]
+        "birth_date": "1957-08-19",
+        "real_name": "Martin Donovan"
     },
     {
         "actor-id": 44,
         "name": "Andrew Howard",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "tenet",
-                "movie-name": "Tenet",
-                "year": "2020",
-                "role": "Case"
-            }
-        ]
+        "birth_date": "1969-06-12",
+        "real_name": "Andrew Howard"
     },
     {
         "actor-id": 45,
         "name": "Rami Malek",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "David Hill"
-            }
-        ]
+        "birth_date": "1981-05-12",
+        "real_name": "Rami Said Malek"
     },
     {
         "actor-id": 46,
         "name": "Dane DeHaan",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Kenneth Nichols"
-            }
-        ]
+        "birth_date": "1986-02-06",
+        "real_name": "Dane DeHaan"
     },
     {
         "actor-id": 47,
         "name": "David Krumholtz",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Isidor Rabi"
-            }
-        ]
+        "birth_date": "1978-05-15",
+        "real_name": "David Krumholtz"
     },
     {
         "actor-id": 48,
         "name": "Matthew Modine",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "oppenheimer",
-                "movie-name": "Oppenheimer",
-                "year": "2023",
-                "role": "Vannevar Bush"
-            }
-        ]
+        "birth_date": "1959-03-22",
+        "real_name": "Matthew Avery Modine"
     },
     {
         "actor-id": 49,
         "name": "Charlize Theron",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Calypso"
-            }
-        ]
+        "birth_date": "1975-08-07",
+        "real_name": "Charlize Theron"
     },
     {
         "actor-id": 50,
         "name": "Lupita Nyong'o",
         "genre": "woman",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Helen of Troy"
-            }
-        ]
+        "birth_date": "1983-03-01",
+        "real_name": "Lupita Amondi Nyong’o"
     },
     {
         "actor-id": 51,
         "name": "Corey Hawkins",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Polybus"
-            }
-        ]
+        "birth_date": "1988-10-22",
+        "real_name": "Corey Hawkins"
     },
     {
         "actor-id": 52,
         "name": "Ryan Hurst",
         "genre": "man",
-        "movies": [
-            {
-                "movie-id": "the-odyssey",
-                "movie-name": "The Odyssey",
-                "year": "2026",
-                "role": "Mentor"
-            }
-        ]
+        "birth_date": "1976-06-19",
+        "real_name": "Corey Hawkins"
     }
 ]
