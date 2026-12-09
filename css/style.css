@@ -310,10 +310,7 @@ body.light-theme .movies .movie-box {
     display: block;
     max-width: 100%;
     object-fit: contain;
-    filter: drop-shadow(-3px 3px 10px rgba(39, 39, 39, 0.7))
-    drop-shadow(-3px -3px 10px rgba(39, 39, 39, 0.7))
-    drop-shadow(3px 3px 10px rgba(39, 39, 39, 0.7))
-    drop-shadow(3px -3px 10px rgba(39, 39, 39, 0.7));
+    filter: drop-shadow(-3px 3px 10px rgba(39, 39, 39, 0.7)) drop-shadow(-3px -3px 10px rgba(39, 39, 39, 0.7)) drop-shadow(3px 3px 10px rgba(39, 39, 39, 0.7)) drop-shadow(3px -3px 10px rgba(39, 39, 39, 0.7));
 }
 
 .movie-box:hover .movie-btn,
@@ -392,10 +389,10 @@ body.light-theme .movies .movie-box {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-self: center;
 }
 
-.actor-btn, .actors-page-button {
+.actor-btn,
+.actors-page-button {
     position: relative;
     display: flex;
     max-width: 100%;
@@ -421,7 +418,8 @@ body.light-theme .movies .movie-box {
     transition: all 0.3s ease-in-out;
 }
 
-.actor-btn:hover, .actors-page-button:hover {
+.actor-btn:hover,
+.actors-page-button:hover {
     transform: translateY(-2px);
     border-color: var(--accent);
     background: var(--accent);
@@ -436,8 +434,7 @@ body.light-theme .movies .movie-box {
 }
 
 .actor-btn-icon,
-.actor-btn-icon-left
-{
+.actor-btn-icon-left {
     width: 20px;
     height: 20px;
     fill: currentColor;
@@ -461,7 +458,8 @@ body.light-theme .movies .movie-box {
     animation: none;
 }
 
-.actor-btn::before, .actors-page-button::before {
+.actor-btn::before,
+.actors-page-button::before {
     position: absolute;
     top: 0;
     left: -100px;
@@ -857,6 +855,7 @@ body.light-theme .cast-search {
 }
 
 .actors-browser .cast-list {
+    min-width: 0;
     margin-top: 0;
 }
 
@@ -968,28 +967,40 @@ body.light-theme .cast-search {
 }
 
 .cast-name {
-    max-height: 0;
-    margin: 0;
+    max-height: none;
+    margin: 4px 0 0;
     overflow: hidden;
     color: var(--movie-accent);
-    font: 700 0.7rem/1.4 var(--display-font);
+    display: -webkit-box;
+    font: 700 0.75rem/1.3 var(--display-font);
     overflow-wrap: anywhere;
-    opacity: 0;
-    transform: translateY(5px);
-    transition: max-height 0.2s ease, margin-top 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
 }
 
 .cast-role {
-    margin: 0;
+    margin: 4px 0 0;
     color: #fff;
     font: 600 0.65rem/1.3 var(--body-font);
     overflow-wrap: anywhere;
 }
 
-.cast-card:hover .cast-name,
-.cast-card:focus-within .cast-name {
+.home-page .cast-role,
+.movie-page .cast-role {
+    max-height: 0;
+    margin: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: max-height 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+}
+
+.home-page .cast-card:hover .cast-role,
+.home-page .cast-card:focus-within .cast-role,
+.movie-page .cast-card:hover .cast-role,
+.movie-page .cast-card:focus-within .cast-role {
     max-height: 3em;
-    margin-top: 4px;
     opacity: 1;
     transform: none;
 }
@@ -1116,48 +1127,120 @@ body.light-theme .movie-quote {
     font-weight: 700;
 }
 
-.actor-role-list {
+.actor-timeline-scroll {
+    margin-top: 14px;
+    overflow-x: auto;
+    padding: 14px 2px 14px;
+    scrollbar-color: var(--muted) transparent;
+}
+
+.actor-timeline {
+    position: relative;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 12px;
-    margin-top: 16px;
-}
-
-.actor-role-card {
-    min-width: 0;
-    padding: 16px;
-    border: 1px solid var(--border);
-    background: linear-gradient(145deg, var(--surface-light), var(--surface));
-}
-
-.actor-role-name {
+    grid-template-columns: repeat(var(--actor-timeline-count), minmax(120px, 1fr));
     margin: 0;
-    color: var(--movie-accent);
-    font: 700 0.76rem/1.4 var(--display-font);
-    overflow-wrap: anywhere;
+    padding: 0;
+    list-style: none;
 }
 
-.actor-role-film {
+.actor-timeline-item {
+    position: relative;
+    min-width: 0;
+    text-align: center;
+}
+
+.actor-timeline-item::before {
+    position: absolute;
+    top: 21px;
+    left: 50%;
+    width: 100%;
+    height: 2px;
+    background: var(--border);
+    content: "";
+}
+
+.actor-timeline-item:last-child::before {
+    display: none;
+}
+
+.actor-timeline-entry {
+    position: relative;
+    z-index: 1;
     display: block;
-    margin: 10px 0 0;
-    color: var(--text);
-    font-size: 1rem;
-    font-weight: 700;
+    min-width: 0;
+    padding: 0 8px;
+    color: var(--muted);
     text-decoration: none;
 }
 
-a.actor-role-film:hover,
-a.actor-role-film:focus-visible {
-    color: var(--movie-accent);
+.actor-timeline-item.is-participating .actor-timeline-entry {
+    color: var(--accent);
 }
 
-.actor-role-year {
-    margin: 4px 0 0;
-    color: var(--muted);
-    font-size: 0.85rem;
+.actor-timeline-entry:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
 }
 
-.actor-empty {
-    margin: 16px 0 0;
+@media (hover: hover) and (pointer: fine) {
+    .actor-timeline-item.is-participating .actor-timeline-entry {
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+
+    .actor-timeline-item.is-participating .actor-timeline-entry:hover {
+        transform: translateY(-2px);
+    }
+
+    .actor-timeline-item.is-participating .actor-timeline-year {
+        transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .actor-timeline-item.is-participating .actor-timeline-entry:hover .actor-timeline-year {
+        transform: scale(1.08);
+        background: var(--surface);
+        color: var(--accent);
+        box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent);
+    }
+
+    .actor-timeline-item.is-participating .actor-timeline-entry:hover .actor-timeline-title {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+}
+
+.actor-timeline-year {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid currentColor;
+    border-radius: 5%;
+    background: var(--surface);
+    font: 700 0.7rem var(--display-font);
+}
+
+.actor-timeline-item.is-participating .actor-timeline-year {
+    background: var(--accent);
+    color: #191916;
+}
+
+.actor-timeline-title {
+    margin: 12px 0 0;
+    color: inherit;
+    font: 700 0.7rem/1.4 var(--display-font);
+    overflow-wrap: anywhere;
+}
+
+.actor-timeline-role {
+    margin: 5px 0 0;
+    color: var(--text);
+    font-size: 0.8rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.actor-timeline-item.is-participating .actor-timeline-role {
     color: var(--muted);
 }

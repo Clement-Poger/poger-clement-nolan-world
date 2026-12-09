@@ -71,7 +71,7 @@ async function fillActorsSelector() {
 
   const actorsData = await loadActorsData();
   const actors = Array.isArray(actorsData) ? actorsData : Object.values(actorsData);
-  const actorsPerPage = 20;
+  let actorsPerPage = 20;
   let currentPage = 0;
   let visibleActors = actors;
 
@@ -83,11 +83,10 @@ async function fillActorsSelector() {
 
     visibleActors.slice(firstActor, firstActor + actorsPerPage).forEach(actor => {
       const actorName = actor.name || "Acteur";
-      const role = actor.genre === "woman" ? "Actrice" : "Acteur";
       const card = document.createElement("a");
       card.classList.add("cast-card");
       card.href = getActorPageUrl(actor["actor-id"]).href;
-      card.setAttribute("aria-label", `${actorName} : ${role}`);
+      card.setAttribute("aria-label", `Allez voir la page de ${actorName}`);
       const portrait = document.createElement("img");
       portrait.classList.add("cast-portrait");
       portrait.src = resolveSiteAsset(
@@ -100,15 +99,15 @@ async function fillActorsSelector() {
       const info = document.createElement("div");
       info.classList.add("cast-info");
 
-      card.dataset.search = `${actorName} ${role}`.toLocaleLowerCase("fr");
+      card.dataset.search = `${actorName}`.toLocaleLowerCase("fr");
       const roleElement = document.createElement("p");
       roleElement.classList.add("cast-role");
-      roleElement.textContent = role;
+      roleElement.textContent = "En savoir plus";
       const nameElement = document.createElement("h3");
       nameElement.classList.add("cast-name");
       nameElement.textContent = actorName;
-      info.appendChild(roleElement);
       info.appendChild(nameElement);
+      info.appendChild(roleElement);
       card.appendChild(portrait);
       card.appendChild(info);
       castList.appendChild(card);
@@ -122,11 +121,23 @@ async function fillActorsSelector() {
   const filterCast = () => {
     const query = searchInput.value.trim().toLocaleLowerCase("fr");
     visibleActors = actors.filter(actor => {
-      const actorName = actor.name || "Acteur";
-      const role = actor.genre === "woman" ? "Actrice" : "Acteur";
-      return `${actorName} ${role}`.toLocaleLowerCase("fr").includes(query);
+      const actorName = actor.name || "Acteur"; 
+      return `${actorName}`.toLocaleLowerCase("fr").includes(query);
     });
     currentPage = 0;
+    renderActors();
+  };
+
+  const updateActorsPerPage = () => {
+    const columnCount = getComputedStyle(castList).gridTemplateColumns.split(/\s+/).length;
+    const nextActorsPerPage = Math.max(columnCount, 1) * 2;
+    if (nextActorsPerPage === actorsPerPage) {
+      return;
+    }
+
+    const firstVisibleActor = currentPage * actorsPerPage;
+    actorsPerPage = nextActorsPerPage;
+    currentPage = Math.floor(firstVisibleActor / actorsPerPage);
     renderActors();
   };
 
@@ -143,10 +154,12 @@ async function fillActorsSelector() {
     }
   });
   searchInput.addEventListener("input", filterCast);
+  window.addEventListener("resize", updateActorsPerPage);
   castForm.addEventListener("submit", event => {
     event.preventDefault();
     filterCast();
   });
+  updateActorsPerPage();
   renderActors();
 }
 
