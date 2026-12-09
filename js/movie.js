@@ -20,16 +20,18 @@ function fillCast(movie, actorsData) {
   const movieActors = Array.isArray(movie.actors) ? movie.actors.slice(0, 12) : [];
   movieActors.forEach(movieActor => {
     const actorRecord = actorsData.find(actor => actor["actor-id"] === movieActor.actor_id);
-    const movieCredit = actorRecord?.movies?.find(credit => credit["movie-id"] === movie.id);
-    const actorName = actorRecord?.name || movieActor.name || "Acteur";
-    const role = movieCredit?.role || movieActor.role || "";
+    if (!actorRecord) {
+      throw new Error(`NV by Clement POGER: Actor ${movieActor.actor_id} is missing from actors-data.json.`);
+    }
+
+    const actorName = actorRecord.name;
+    const role = movieActor.role || "";
     const card = createElement("a", "cast-card");
     card.href = getActorPageUrl(movieActor.actor_id).href;
     card.setAttribute("aria-label", `${actorName} : ${role}`);
     const portrait = createElement("img", "cast-portrait");
-    const actorGenre = movieActor.genre || actorRecord?.genre;
     portrait.src = resolveSiteAsset(
-      actorGenre === "woman"
+      actorRecord.genre === "woman"
         ? "./img/actors/defaut-femme.svg"
         : "./img/actors/defaut-homme.svg"
     );
@@ -38,8 +40,8 @@ function fillCast(movie, actorsData) {
     const info = createElement("div", "cast-info");
 
     card.dataset.search = `${actorName} ${role}`.toLocaleLowerCase("fr");
-    info.appendChild(createElement("p", "cast-role", role));
     info.appendChild(createElement("h3", "cast-name", actorName));
+    info.appendChild(createElement("p", "cast-role", role));
     card.appendChild(portrait);
     card.appendChild(info);
     castList.appendChild(card);
@@ -168,11 +170,9 @@ async function fillMoviePage() {
     applyMovieTheme(event.detail.isLight);
   });
 
-  const synopsisText = movie.synopsis && movie.synopsis !== "Quick Synopsis"
+  const synopsisText = movie.synopsis?.trim() && movie.synopsis !== "Quick Synopsis"
     ? movie.synopsis
-    : movie.description && movie.description !== "Quick Description"
-      ? movie.description
-      : "Le synopsis de ce film sera bientôt disponible.";
+    : "Le synopsis de ce film sera bientôt disponible.";
   synopsis.textContent = synopsisText;
   whyWatch.textContent = movie.why_watch?.trim() || "Informations à venir.";
 
