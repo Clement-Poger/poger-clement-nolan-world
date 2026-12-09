@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#191916">
-  <title>Nolan Verse — Artiste</title>
+  <title>Acteurs — Nolan Verse</title>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="icon" type="image/svg+xml" href="../img/clap.svg">
@@ -34,8 +34,6 @@
         <div class="movie-hero-content">
           <p class="movie-kicker">
             <span data-actor-profession></span>
-            <span aria-hidden="true">/</span>
-            <span data-actor-role-count></span>
           </p>
           <h1 id="actor-name" data-actor-name></h1>
         </div>
@@ -46,15 +44,14 @@
       <div class="movie-content">
         <section class="movie-section" aria-labelledby="actor-about-title">
           <h2 id="actor-about-title">À propos</h2>
-          <p class="actor-summary" data-actor-summary></p>
           <dl class="actor-facts">
             <div>
-              <dt>Profession</dt>
-              <dd data-actor-profession></dd>
+              <dt>Nom</dt>
+              <dd data-actor-real-name></dd>
             </div>
-            <div>
-              <dt>Rôles répertoriés</dt>
-              <dd data-actor-role-count></dd>
+            <div data-actor-age-fact>
+              <dt>Âge</dt>
+              <dd data-actor-age></dd>
             </div>
             <div>
               <dt>Films de Christopher Nolan</dt>
@@ -63,10 +60,11 @@
           </dl>
         </section>
 
-        <section class="movie-section" aria-labelledby="actor-roles-title">
-          <h2 id="actor-roles-title">Rôles répertoriés</h2>
-          <div class="actor-role-list" data-actor-roles></div>
-          <p class="actor-empty" data-actor-empty hidden>Aucun rôle n’est renseigné pour cet artiste.</p>
+        <section class="movie-section" aria-labelledby="actor-filmography-title">
+          <h2 id="actor-filmography-title">Parcours dans les films de Christopher Nolan</h2>
+          <div class="actor-timeline-scroll" role="region" aria-label="Chronologie des films de Christopher Nolan" tabindex="0">
+            <ol class="actor-timeline" data-actor-timeline></ol>
+          </div>
         </section>
       
         <section class="movie-section" aria-labelledby="actor-navigation">

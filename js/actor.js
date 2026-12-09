@@ -8,37 +8,63 @@ import {
   showPageStatus
 } from "./shared/site.js";
 
-function fillActorRoles(actor, moviesData, roleList, emptyMessage) {
-  const credits = Array.isArray(actor.movies) ? actor.movies : [];
+function getActorAge(birthDate, referenceDate = new Date()) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(birthDate || "")) {
+    return null;
+  }
 
-  credits.forEach(credit => {
-    const linkedMovie = credit["movie-id"]
-      ? moviesData[credit["movie-id"]]
-      : Object.values(moviesData).find(movie => movie.name === credit["movie-name"]);
-    const movieName = credit["movie-name"] || linkedMovie?.name || "Film non renseigné";
-    const card = createElement("article", "actor-role-card");
-    const role = createElement("h3", "actor-role-name", credit.role || "Rôle non renseigné");
-    const movieTitle = linkedMovie
+  const [year, month, day] = birthDate.split("-").map(Number);
+  const parsedDate = new Date(Date.UTC(year, month - 1, day));
+  if (parsedDate.getUTCFullYear() !== year || parsedDate.getUTCMonth() !== month - 1
+    || parsedDate.getUTCDate() !== day) {
+    return null;
+  }
+
+  let age = referenceDate.getFullYear() - year;
+  if (referenceDate.getMonth() + 1 < month
+    || (referenceDate.getMonth() + 1 === month && referenceDate.getDate() < day)) {
+    age -= 1;
+  }
+
+  return age >= 0 ? age : null;
+}
+
+function fillActorTimeline(actor, moviesData, timeline) {
+  const movies = Object.values(moviesData).sort((first, second) => Number(first.year) - Number(second.year));
+  timeline.style.setProperty("--actor-timeline-count", movies.length);
+  timeline.style.minWidth = `${movies.length * 120}px`;
+
+  movies.forEach(movie => {
+    const credit = Array.isArray(movie.actors)
+      ? movie.actors.find(movieActor => movieActor.actor_id === actor["actor-id"])
+      : null;
+    const item = createElement("li", "actor-timeline-item");
+    const entry = credit
       ? document.createElement("a")
-      : createElement("p");
-    movieTitle.className = "actor-role-film";
-    movieTitle.textContent = movieName;
+      : createElement("div");
+    const movieYear = createElement("span", "actor-timeline-year", movie.year);
+    const movieTitle = createElement("h3", "actor-timeline-title", movie.name);
+    const role = credit
+      ? createElement("p", "actor-timeline-role", credit.role || "Rôle non renseigné")
+      : null;
 
-    if (linkedMovie) {
-      movieTitle.href = getMoviePageUrl(linkedMovie.id).href;
+    entry.className = "actor-timeline-entry";
+    if (credit) {
+      entry.href = getMoviePageUrl(movie.id).href;
+      item.classList.add("is-participating");
+      item.setAttribute("aria-label", `${movie.year} — ${movie.name} : ${credit.role || "Rôle non renseigné"}`);
+    } else {
+      item.setAttribute("aria-label", `${movie.year} — ${movie.name} : aucune participation répertoriée`);
     }
 
-    card.appendChild(role);
-    card.appendChild(movieTitle);
-
-    if (linkedMovie?.year || credit.year) {
-      card.appendChild(createElement("p", "actor-role-year", linkedMovie?.year || credit.year));
+    entry.appendChild(movieYear);
+    entry.appendChild(movieTitle);
+    if (role) {
+      entry.appendChild(role);
     }
-
-    roleList.appendChild(card);
+    item.appendChild(entry);
+    timeline.appendChild(item);
   });
-
-  emptyMessage.hidden = credits.length > 0;
 }
 
 async function fillActorPage() {
@@ -72,30 +98,28 @@ async function fillActorPage() {
 
   const portrait = document.querySelector("[data-actor-portrait]");
   const name = document.querySelector("[data-actor-name]");
-  const profession = actor.genre === "woman" ? "Actrice" : actor.genre === "man" ? "Acteur" : "Artiste";
-  const professionElements = document.querySelectorAll("[data-actor-profession]");
-  const summary = document.querySelector("[data-actor-summary]");
-  const roleCountElements = document.querySelectorAll("[data-actor-role-count]");
+  const realName = document.querySelector("[data-actor-real-name]");
+  const realNameFact = realName?.parentElement;
+  const age = document.querySelector("[data-actor-age]");
+  const ageFact = document.querySelector("[data-actor-age-fact]");
   const nolanMovieCountElement = document.querySelector("[data-actor-nolan-count]");
-  const roleList = document.querySelector("[data-actor-roles]");
-  const emptyMessage = document.querySelector("[data-actor-empty]");
+  const timeline = document.querySelector("[data-actor-timeline]");
 
-  if (!portrait || !name || !professionElements.length || !summary || !roleCountElements.length
-    || !nolanMovieCountElement || !roleList || !emptyMessage) {
+  if (!portrait || !name || !realName || !realNameFact
+    || !age || !ageFact || !nolanMovieCountElement || !timeline) {
     throw new Error("NV by Clement POGER: The actor page template is incomplete.");
   }
 
-  const credits = Array.isArray(actor.movies) ? actor.movies : [];
-  const nolanMovieCount = new Set(
-    credits
-      .filter(credit => credit["movie-id"] && moviesData[credit["movie-id"]])
-      .map(credit => credit["movie-id"])
-  ).size;
-  const roleLabel = `${credits.length} rôle${credits.length === 1 ? "" : "s"} répertorié${credits.length === 1 ? "" : "s"}`;
+  const nolanMovieCount = Object.values(moviesData).filter(movie =>
+    Array.isArray(movie.actors)
+    && movie.actors.some(movieActor => movieActor.actor_id === actor["actor-id"])
+  ).length;
   const nolanMovieLabel = `${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"}`;
   const nolanSummary = nolanMovieCount === 0
-    ? "Aucun film de Christopher Nolan n’y est répertorié."
-    : `${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"} de Christopher Nolan y ${nolanMovieCount === 1 ? "est" : "sont"} répertorié${nolanMovieCount === 1 ? "" : "s"}.`;
+    ? `Aucune participation de ${actor.name} à un film de Christopher Nolan n’est répertoriée.`
+    : `${actor.name} apparaît dans ${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"} de Christopher Nolan répertorié${nolanMovieCount === 1 ? "" : "s"} dans les données du site.`;
+  const ageReferenceDate = actor.death_date ? new Date(`${actor.death_date}T00:00:00`) : new Date();
+  const actorAge = getActorAge(actor.birth_date, ageReferenceDate);
 
   portrait.src = resolveSiteAsset(
     actor.genre === "woman"
@@ -104,17 +128,16 @@ async function fillActorPage() {
   );
   portrait.alt = "";
   name.textContent = actor.name;
-  professionElements.forEach(element => {
-    element.textContent = profession;
-  });
-  summary.textContent = `Les données de Nolan Verse recensent ${credits.length} rôle${credits.length === 1 ? "" : "s"} pour ${actor.name}. ${nolanSummary}`;
-  roleCountElements.forEach(element => {
-    element.textContent = roleLabel;
-  });
+  realName.textContent = actor.real_name || "";
+  realNameFact.hidden = !actor.real_name;
+  age.textContent = actorAge === null
+    ? ""
+    : `${actorAge} ans${actor.death_date ? " (†)" : ""}`;
+  ageFact.hidden = actorAge === null;
   nolanMovieCountElement.textContent = nolanMovieLabel;
   document.title = `${actor.name} — Nolan Verse`;
 
-  fillActorRoles(actor, moviesData, roleList, emptyMessage);
+  fillActorTimeline(actor, moviesData, timeline);
   actorPage.hidden = false;
   
   const previousActor = document.querySelector("[data-actor-prev]");
@@ -125,19 +148,19 @@ async function fillActorPage() {
   }
 
 
-  const actors = await loadActorsData();
-  const lastActorId =Array.isArray(actors) ? actors.length + 1 : 0;
+  const currentActorIndex = actorsData.findIndex(item => item["actor-id"] === actorId);
 
   previousActor.addEventListener("click", () => {
-    const previousActorId = actorId === 0 ? lastActorId : actorId - 1;
+    const previousActor = actorsData[(currentActorIndex - 1 + actorsData.length) % actorsData.length];
+    const previousActorId = previousActor["actor-id"];
     window.location.href = getActorPageUrl(previousActorId).href;
   });
 
   nextActor.addEventListener("click", () => {
-    const nextActorId = actorId === lastActorId ? 0 : actorId + 1;
+    const nextActor = actorsData[(currentActorIndex + 1) % actorsData.length];
+    const nextActorId = nextActor["actor-id"];
     window.location.href = getActorPageUrl(nextActorId).href;
   });
-
 }
 
 fillActorPage().catch(error => {
