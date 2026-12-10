@@ -125,7 +125,8 @@ body.light-theme .site-header:focus-within {
     transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.site-brand img {
+.site-brand .site-logo {
+    position: relative;
     display: block;
     width: 25px;
     height: 25px;
@@ -136,7 +137,28 @@ body.light-theme .site-header:focus-within {
     transition: all 0.2s ease;
 }
 
-body.light-theme .site-brand img {
+.site-brand .site-logo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.site-brand .logo-under {
+    z-index: 0;
+}
+
+.site-brand .logo-upper {
+    z-index: 1;
+    transform: rotateZ(0deg) translateX(0) translateY(0);
+    transition: all ease 0.2s;
+}
+
+.site-brand:hover .logo-upper {
+    transform: rotateZ(-27deg) translateX(2.5px) translateY(-1px);
+}
+
+body.light-theme .site-brand .site-logo {
     filter: brightness(0);
 }
 
