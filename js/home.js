@@ -29,7 +29,13 @@ async function fillMoviesSelector() {
   previousButton.classList.add("movies-arrow");
   previousButton.type = "button";
   previousButton.setAttribute("aria-label", "Films précédents");
-  previousButton.textContent = "‹";
+  previousButton.innerHTML = `<svg fill="currentColor" viewBox="0 0 24 24" class="movie-btn-icon">
+        <path
+        clip-rule="evenodd"
+        d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-4.28 10.28a.75.75 0 000-1.06l3-3a.75.75 0 111.06 1.06l-1.72 1.72h5.69a.75.75 0 010 1.5h-5.69l1.72 1.72a.75.75 0 11-1.06 1.06l-3-3z"
+        fill-rule="evenodd">
+        </path>
+      </svg>`;
   const dots = document.createElement("div");
   dots.classList.add("movies-dots");
   dots.setAttribute("role", "group");
@@ -38,7 +44,13 @@ async function fillMoviesSelector() {
   nextButton.classList.add("movies-arrow");
   nextButton.type = "button";
   nextButton.setAttribute("aria-label", "Films suivants");
-  nextButton.textContent = "›";
+  nextButton.innerHTML = `<svg fill="currentColor" viewBox="0 0 24 24" class="movie-btn-icon">
+        <path
+        clip-rule="evenodd"
+        d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+        fill-rule="evenodd">
+        </path>
+      </svg>`;
   let currentIndex = 0;
   let isProgrammaticScroll = false;
   let programmaticScrollTimeout;

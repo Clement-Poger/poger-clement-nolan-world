@@ -1,124 +1,4 @@
 {
-    "interstellar": {
-        "id": "interstellar",
-        "name": "Interstellar",
-        "year": "2014",
-        "director": "Christopher Nolan",
-        "poster": "./img/posters/interstellar.jpg",
-        "logo": "./img/movies-logo/interstellar_logo.webp",
-        "movie_colors": {
-            "primary_color": [
-                211,
-                221,
-                226
-            ],
-            "secondary_color": [
-                94,
-                110,
-                122
-            ]
-        },
-        "trailers_link": {
-            "us": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
-            "fr": "https://www.youtube.com/watch?v=VaOijhK3CRU"
-        },
-        "synopsis": "En 2067, la Terre est devenue inhospitalière : des tempêtes de sable ravagent les cultures les unes après les autres et menacent l'espèce humaine. Quand Cooper, ancien pilote devenu agriculteur, découvre une mission secrète, il quitte sa famille pour s'engager dans un voyage à travers un trou de ver. Avec une équipe d'explorateurs, il doit trouver une planète susceptible d'assurer la survie de l'humanité.",
-        "why_watch": "Interstellar peut sembler austère au premier abord, surtout avec ses références scientifiques, mais il reste avant tout une aventure humaine très accessible. Entre émotions fortes, images spectaculaires et idée exaltante de survie, le film donne envie de réfléchir tout en passant un excellent moment.",
-        "where_watch": [
-            {
-                "platform-name": "Netflix",
-                "link": "https://www.netflix.com/title/70305903"
-            },
-            {
-                "platform-name": "Prime Video",
-                "link": "https://www.primevideo.com/detail/0L49T3G1D7SZD8FP62KB0QAY2C"
-            },
-            {
-                "platform-name": "Canal +",
-                "link": "https://www.canalplus.com/cinema/interstellar/h/4920580_40099"
-            },
-            {
-                "platform-name": "Apple Tv",
-                "link": "https://tv.apple.com/fr/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3"
-            },
-            {
-                "platform-name": "HBO",
-                "link": "https://www.hbomax.com/fr/fr/movie/aa5b9295-8f9c-44f5-809b-3f2b84badfbf"
-            },
-            {
-                "platform-name": "Youtube",
-                "link": "https://www.youtube.com/watch?v=RDG29onvM3Q"
-            }
-        ],
-        "actors": [
-            {
-                "actor_id": 0,
-                "role": "Joseph Cooper"
-            },
-            {
-                "actor_id": 1,
-                "role": "Dr. Amelia Brand"
-            },
-            {
-                "actor_id": 2,
-                "role": "Professor John Brand"
-            },
-            {
-                "actor_id": 3,
-                "role": "Dr. Mann"
-            },
-            {
-                "actor_id": 4,
-                "role": "Murphy Cooper (Adulte)"
-            },
-            {
-                "actor_id": 5,
-                "role": "Tom Cooper (Adulte)"
-            },
-            {
-                "actor_id": 6,
-                "role": "Murphy Cooper (Jeune)"
-            },
-            {
-                "actor_id": 7,
-                "role": "Tom Cooper (Jeune)"
-            },
-            {
-                "actor_id": 33,
-                "role": "Romilly"
-            },
-            {
-                "actor_id": 34,
-                "role": "Doyle"
-            },
-            {
-                "actor_id": 35,
-                "role": "Getty"
-            },
-            {
-                "actor_id": 36,
-                "role": "TARS (voix)"
-            }
-        ],
-        "citations": [
-            {
-                "text": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
-                "author": "Joseph Cooper"
-            },
-            {
-                "text": "Mankind was born on Earth. It was never meant to die here.",
-                "author": "Joseph Cooper"
-            },
-            {
-                "text": "When you become a parent, one thing becomes really clear. And that's that you want to make sure your children feel safe. And that rules out telling a 10-year old that the world's ending.",
-                "author": "Joseph Cooper"
-            },
-            {
-                "text": "Cooper, this is no time for caution.",
-                "author": "CASE"
-            }
-        ]
-    },
     "inception": {
         "id": "inception",
         "name": "Inception",
@@ -236,6 +116,126 @@
             {
                 "text": "The dreamer can always remember the genesis of the idea. True inspiration is impossible to fake.",
                 "author": "Arthur"
+            }
+        ]
+    },
+    "interstellar": {
+        "id": "interstellar",
+        "name": "Interstellar",
+        "year": "2014",
+        "director": "Christopher Nolan",
+        "poster": "./img/posters/interstellar.jpg",
+        "logo": "./img/movies-logo/interstellar_logo.webp",
+        "movie_colors": {
+            "primary_color": [
+                211,
+                221,
+                226
+            ],
+            "secondary_color": [
+                94,
+                110,
+                122
+            ]
+        },
+        "trailers_link": {
+            "us": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+            "fr": "https://www.youtube.com/watch?v=VaOijhK3CRU"
+        },
+        "synopsis": "En 2067, la Terre est devenue inhospitalière : des tempêtes de sable ravagent les cultures les unes après les autres et menacent l'espèce humaine. Quand Cooper, ancien pilote devenu agriculteur, découvre une mission secrète, il quitte sa famille pour s'engager dans un voyage à travers un trou de ver. Avec une équipe d'explorateurs, il doit trouver une planète susceptible d'assurer la survie de l'humanité.",
+        "why_watch": "Interstellar peut sembler austère au premier abord, surtout avec ses références scientifiques, mais il reste avant tout une aventure humaine très accessible. Entre émotions fortes, images spectaculaires et idée exaltante de survie, le film donne envie de réfléchir tout en passant un excellent moment.",
+        "where_watch": [
+            {
+                "platform-name": "Netflix",
+                "link": "https://www.netflix.com/title/70305903"
+            },
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/detail/0L49T3G1D7SZD8FP62KB0QAY2C"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/interstellar/h/4920580_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/aa5b9295-8f9c-44f5-809b-3f2b84badfbf"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=RDG29onvM3Q"
+            }
+        ],
+        "actors": [
+            {
+                "actor_id": 0,
+                "role": "Joseph Cooper"
+            },
+            {
+                "actor_id": 1,
+                "role": "Dr. Amelia Brand"
+            },
+            {
+                "actor_id": 2,
+                "role": "Professor John Brand"
+            },
+            {
+                "actor_id": 3,
+                "role": "Dr. Mann"
+            },
+            {
+                "actor_id": 4,
+                "role": "Murphy Cooper (Adulte)"
+            },
+            {
+                "actor_id": 5,
+                "role": "Tom Cooper (Adulte)"
+            },
+            {
+                "actor_id": 6,
+                "role": "Murphy Cooper (Jeune)"
+            },
+            {
+                "actor_id": 7,
+                "role": "Tom Cooper (Jeune)"
+            },
+            {
+                "actor_id": 33,
+                "role": "Romilly"
+            },
+            {
+                "actor_id": 34,
+                "role": "Doyle"
+            },
+            {
+                "actor_id": 35,
+                "role": "Getty"
+            },
+            {
+                "actor_id": 36,
+                "role": "TARS (voix)"
+            }
+        ],
+        "citations": [
+            {
+                "text": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+                "author": "Joseph Cooper"
+            },
+            {
+                "text": "Mankind was born on Earth. It was never meant to die here.",
+                "author": "Joseph Cooper"
+            },
+            {
+                "text": "When you become a parent, one thing becomes really clear. And that's that you want to make sure your children feel safe. And that rules out telling a 10-year old that the world's ending.",
+                "author": "Joseph Cooper"
+            },
+            {
+                "text": "Cooper, this is no time for caution.",
+                "author": "CASE"
             }
         ]
     },
