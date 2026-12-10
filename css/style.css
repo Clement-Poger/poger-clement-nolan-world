@@ -595,6 +595,19 @@ body.light-theme .movies .movie-box {
     line-height: 1.7;
 }
 
+.faq-item a {
+    text-decoration: none;
+    font-size: bold;
+    color: var(--text);
+    transition: all ease .25s;
+}
+
+.faq-item a:hover {
+    text-decoration: none;
+    color: #5aa289;
+    font-size: bold;
+}
+
 details>summary {
     list-style: none;
 }

@@ -404,7 +404,7 @@
         "name": "The Odyssey",
         "year": "2026",
         "director": "Christopher Nolan",
-        "poster": "./img/posters/the_odyssey.jpg",
+        "poster": "./img/posters/the-odyssey.jpg",
         "logo": "./img/movies-logo/the_odyssey_logo.png",
         "movie_colors": {
             "primary_color": [
