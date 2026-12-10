@@ -763,7 +763,7 @@ body.light-theme .movie-content {
 .movie-section {
     display: flex;
     flex-direction: column;
-    margin: 20px auto;
+    margin: 0px auto 20px;
     padding: 26px 22px;
     width: min(90%, 1250px);
     border-bottom: 1px solid var(--border);

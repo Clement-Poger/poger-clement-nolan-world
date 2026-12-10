@@ -159,6 +159,12 @@
     .site-nav a[only-for-phone] {
         visibility: visible;
     }
+    .movie-page .cast-role {
+        display: flex;
+        max-height: 3em;
+        opacity: 1;
+        transform: none;
+    }
 }
 
 @media (min-width: 701px) {
