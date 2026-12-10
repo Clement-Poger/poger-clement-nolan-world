@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #111;
+    margin: 0;
+    padding: 24px
+}
+
+main {
+    max-width: 900px;
+    margin: auto
+}
+
+h1 {
+    color: #4b00eb
+}
+
+button {
+    background: #ddf849;
+    border: 1px solid #111;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer
+}
+
+img {
+    max-width: 100%
+}
+
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #4b00eb
+}
+
+.slider {
+    max-width: 800px;
+    margin: auto
+}
+
+.slider img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 12px
+}
+
+.commandes {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px
+}
