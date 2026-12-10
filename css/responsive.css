@@ -276,6 +276,8 @@
     .site-nav a {
         padding: 8px;
         font-size: 13px;
+        width: auto;
+        margin: 0 auto;
     }
 
     main {
