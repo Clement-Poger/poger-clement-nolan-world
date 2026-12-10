@@ -603,9 +603,8 @@ body.light-theme .movies .movie-box {
 }
 
 .faq-item a:hover {
-    text-decoration: none;
-    color: #5aa289;
-    font-size: bold;
+    color: var(--accent);
+    font-weight: 600;
 }
 
 details>summary {
@@ -1103,7 +1102,7 @@ body.light-theme .cast-search {
 
 .watch-platforms {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
     margin-top: 16px;
 }
@@ -1123,11 +1122,11 @@ body.light-theme .cast-search {
     transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.netflix::before, .prime-video::before, .canal-plus::before, .apple-tv::before,
-.disney-plus::before, .hbo::before, .youtube::before {
+.netflix::before, .prime-video::before, .canal-plus::before,
+.hbo::before, .youtube::before, .apple-tv::before {
     display: block;
-    width: 50px;
-    height: 50px;
+    width: 30px;
+    height: 30px;
     content: "";
     background-image: url("../img/stream/netflix.svg");
     background-repeat: no-repeat;
@@ -1140,30 +1139,31 @@ body.light-theme .cast-search {
     background-image: url("../img/stream/amazon-prime.svg");
 }
 
-.apple-tv::before {
-    background-image: url("../img/stream/apple-tv.svg");
-}
-
 .canal-plus::before {
     background-image: url("../img/stream/canal.svg");
-}
-
-.disney-plus::before {
-    background-image: url("../img/stream/disney-plus.svg");
+    filter: none;
 }
 
 .hbo::before {
     background-image: url("../img/stream/hbo.svg");
 }
 
+.apple-tv::before {
+    background-image: url("../img/stream/apple-tv.svg");
+}
+
+body.light-theme .apple-tv::before {
+    background-image: url("../img/stream/apple-tv.svg");
+    filter: invert(1);
+}
+
 .youtube::before {
     background-image: url("../img/stream/youtube.svg");
+    filter: none;
 }
 
 body.light-theme .netflix::before, body.light-theme .prime-video::before,
-body.light-theme .canal-plus::before, body.light-theme .apple-tv::before,
-body.light-theme .disney-plus::before, body.light-theme .hbo::before,
-body.light-theme .youtube::before {
+body.light-theme .hbo::before {
     filter: none;
 }
 

@@ -24,6 +24,9 @@
     .cast-list {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+    .watch-platforms {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 700px) {
@@ -266,6 +269,11 @@
 
     .actor-hero-portrait {
         padding: 20px;
+    }
+    
+    .netflix::before, .prime-video::before, .canal-plus::before,
+    .hbo::before, .youtube::before, .apple-tv::before {
+        display: none;
     }
 }
 

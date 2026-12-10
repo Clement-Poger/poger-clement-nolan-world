@@ -28,6 +28,26 @@
             {
                 "platform-name": "Netflix",
                 "link": "https://www.netflix.com/title/70305903"
+            },
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/detail/0L49T3G1D7SZD8FP62KB0QAY2C"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/interstellar/h/4920580_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/aa5b9295-8f9c-44f5-809b-3f2b84badfbf"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=RDG29onvM3Q"
             }
         ],
         "actors": [
@@ -128,6 +148,26 @@
             {
                 "platform-name": "Netflix",
                 "link": "https://www.netflix.com/title/70131314"
+            },
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/detail/0FFJSDLK6HUWC5T8XJUQODMFJ3"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/inception/h/510368_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/14552c93-d318-4563-a00b-343df7e35d0b"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=UGxyBahBPlI"
             }
         ],
         "actors": [
@@ -228,6 +268,26 @@
             {
                 "platform-name": "Netflix",
                 "link": "https://www.netflix.com/title/81198930"
+            },
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/detail/0SXMIJPJ25O9LQBBHV0Y11PV0B"
+            },
+            {
+                "platform-name": "Canal Plus",
+                "link": "https://www.canalplus.com/cinema/tenet/h/14544566_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/tenet/umc.cmc.198i48vdau0mtd8gtsdxjtz9w"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/61979865-270b-460d-b209-915dd7706095"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=S3zYui_8y74"
             }
         ],
         "actors": [
@@ -331,7 +391,19 @@
             },
             {
                 "platform-name": "Prime Video",
-                "link": "https://www.primevideo.com/detail/0TQ0HYSFFKAO9W3UUIOMSTPUJ7?ref_=atv_sr_fle_c_sr454129_pvsearchresults_1_3"
+                "link": "https://www.primevideo.com/detail/0TQ0HYSFFKAO9W3UUIOMSTPUJ7"
+            },
+            {
+                "platform-name": "Canal Plus",
+                "link": "https://www.canalplus.com/cinema/oppenheimer/h/22973546_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/oppenheimer/umc.cmc.5gylew9icuhfiifdv3oxwxen8"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=-pt2X1N_R-w"
             }
         ],
         "actors": [
@@ -417,9 +489,9 @@
                 158
             ],
             "secondary_color": [
-                11,
-                0,
-                55
+                52,
+                91,
+                117
             ]
         },
         "trailers_link": {
@@ -428,7 +500,24 @@
         },
         "synopsis": "Après la guerre de Troie, Ulysse, roi d'Ithaque, entreprend de revenir à son royaume. Seulement, son trajet ne se révèle pas aussi facile que prévu, alors que le trône qu'il occupe semble intéresser bon nombre de courtisans.",
         "why_watch": "The Odyssey a tout pour donner envie de découvrir une grande aventure portée par l'univers du cinéma: un héros confronté à l'impossible, un long voyage plein d'obstacles et des personnages mémorables. Pas besoin d'être expert en mythologie pour se laisser embarquer dans cette histoire de pouvoir, détermination, aiguisée par la ruse.",
-        "where_watch": [],
+        "where_watch": [
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/detail/0GJKEO73O691T3BW9K4EG4R584"
+            },
+            {
+                "platform-name": "Canal Plus",
+                "link": "https://www.canalplus.com/cinema/l-odyssee/h/32264083_40099"
+            },
+            {
+                "platform-name": "Apple Tv",
+                "link": "https://tv.apple.com/fr/movie/lodyssee/umc.cmc.6eajl34lcx7px4ru72dciw40r"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=Vb50ZOpZ2pQ"
+            }
+        ],
         "actors": [
             {
                 "actor_id": 3,
