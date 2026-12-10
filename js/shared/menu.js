@@ -4,6 +4,20 @@ document.querySelectorAll(".site-header").forEach((header) => {
     return;
   }
 
+  const normalizePath = path => path.endsWith("/") ? `${path}index.html` : path;
+  const currentPath = normalizePath(window.location.pathname);
+
+  header.querySelectorAll("a[href]").forEach(link => {
+    const isCurrentPage = normalizePath(new URL(link.href).pathname) === currentPath;
+    link.classList.toggle("active", isCurrentPage);
+
+    if (isCurrentPage) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+
   const themeToggle = document.createElement("button");
   themeToggle.className = "theme-toggle";
   themeToggle.type = "button";
