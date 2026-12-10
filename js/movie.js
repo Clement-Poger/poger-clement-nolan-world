@@ -82,7 +82,7 @@ function fillWatchPlatforms(movie) {
     : [];
 
   platforms.forEach(platform => {
-    const stream = platform["platform-name"].toLocaleLowerCase().replace(" ", "-").replace("+", "plus")
+    const stream = platform["platform-name"].toLocaleLowerCase().replace(" ", "-").replace("+", "plus");
     const link = createElement("a", `watch-platform ${stream}`, platform["platform-name"]);
     link.href = platform.link;
     link.target = "_blank";
@@ -171,10 +171,10 @@ async function fillMoviePage() {
     applyMovieTheme(event.detail.isLight);
   });
 
-  let synopsisText = movie.synopsis?.trim() && movie.synopsis !== "Quick Synopsis"
+  const synopsisText = movie.synopsis?.trim() && movie.synopsis !== "Quick Synopsis"
     ? movie.synopsis
     : "Le synopsis de ce film sera bientôt disponible.";
-  synopsis.innerHTML = synopsisText;
+  synopsis.textContent = synopsisText;
   whyWatch.textContent = movie.why_watch?.trim() || "Informations à venir.";
 
   const trailerUrl = movie.trailers_link?.fr || movie.trailers_link?.us;

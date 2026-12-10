@@ -159,9 +159,6 @@
         margin: 4px 0;
     }
 
-    .site-nav a[only-for-phone] {
-        visibility: visible;
-    }
     .movie-page .cast-role {
         display: flex;
         max-height: 3em;
@@ -173,10 +170,6 @@
 @media (min-width: 701px) {
     .menu-toggle {
         display: none;
-    }
-
-    .site-nav a[only-for-phone] {
-        visibility: hidden;
     }
 }
 
@@ -195,17 +188,19 @@
         grid-column: 1 / -1;
     }
 
-    .movies {
-        flex-direction: column;
-        height: auto;
+    .movies-viewport {
+        height: clamp(180px, 34vh, 280px);
+        padding: 18px;
+        scroll-padding-inline: 18px;
+    }
+
+    .movies-track {
         gap: 12px;
     }
 
-    .movies .movie-box,
-    .movie-box:hover {
-        flex: none;
-        width: 100%;
-        height: clamp(150px, 15vw, 340px);
+    .movies .movie-box {
+        height: auto;
+        padding: 12px;
     }
 
     .movie-title {
@@ -270,7 +265,7 @@
     .actor-hero-portrait {
         padding: 20px;
     }
-    
+
     .netflix::before, .prime-video::before, .canal-plus::before,
     .hbo::before, .youtube::before, .apple-tv::before {
         display: none;

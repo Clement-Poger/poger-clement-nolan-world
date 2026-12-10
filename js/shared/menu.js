@@ -9,7 +9,7 @@ document.querySelectorAll(".site-header").forEach((header) => {
   themeToggle.type = "button";
   nav.appendChild(themeToggle);
 
-  const setTheme = (isLight) => {
+  const renderTheme = isLight => {
     document.body.classList.toggle("light-theme", isLight);
     themeToggle.setAttribute("aria-pressed", String(isLight));
     themeToggle.setAttribute(
@@ -17,6 +17,10 @@ document.querySelectorAll(".site-header").forEach((header) => {
       isLight ? "Activer le thème sombre" : "Activer le thème clair"
     );
     themeToggle.textContent = isLight ? "Mode sombre" : "Mode clair";
+  };
+
+  const setTheme = isLight => {
+    renderTheme(isLight);
     localStorage.setItem("nolan-verse-theme", isLight ? "light" : "dark");
     document.dispatchEvent(new CustomEvent("site-theme-change", {
       detail: { isLight }
@@ -24,13 +28,7 @@ document.querySelectorAll(".site-header").forEach((header) => {
   };
 
   const savedTheme = localStorage.getItem("nolan-verse-theme");
-  document.body.classList.toggle("light-theme", savedTheme === "light");
-  themeToggle.setAttribute("aria-pressed", String(savedTheme === "light"));
-  themeToggle.setAttribute(
-    "aria-label",
-    savedTheme === "light" ? "Activer le thème sombre" : "Activer le thème clair"
-  );
-  themeToggle.textContent = savedTheme === "light" ? "Mode sombre" : "Mode clair";
+  renderTheme(savedTheme === "light");
   themeToggle.addEventListener("click", () => {
     setTheme(!document.body.classList.contains("light-theme"));
   });

@@ -1,9 +1,10 @@
-import { 
-  getMoviePageUrl, 
-  loadMoviesData, 
-  getActorPageUrl, 
-  loadActorsData, 
-  resolveSiteAsset } from "./shared/site.js";
+import {
+  getMoviePageUrl,
+  loadMoviesData,
+  getActorPageUrl,
+  loadActorsData,
+  resolveSiteAsset
+} from "./shared/site.js";
 
 async function fillMoviesSelector() {
   const moviesSelector = document.querySelector(".movies");
@@ -12,8 +13,56 @@ async function fillMoviesSelector() {
   }
 
   const moviesData = await loadMoviesData();
+  const movies = Object.values(moviesData);
+  const viewport = document.createElement("div");
+  viewport.classList.add("movies-viewport");
+  viewport.setAttribute("role", "region");
+  viewport.setAttribute("aria-label", "Films de Christopher Nolan");
+  viewport.setAttribute("tabindex", "0");
+  const track = document.createElement("div");
+  track.classList.add("movies-track");
+  track.setAttribute("role", "group");
+  const controls = document.createElement("div");
+  controls.classList.add("movies-controls");
+  controls.setAttribute("aria-label", "Navigation du carrousel");
+  const previousButton = document.createElement("button");
+  previousButton.classList.add("movies-arrow");
+  previousButton.type = "button";
+  previousButton.setAttribute("aria-label", "Films précédents");
+  previousButton.textContent = "‹";
+  const dots = document.createElement("div");
+  dots.classList.add("movies-dots");
+  dots.setAttribute("role", "group");
+  dots.setAttribute("aria-label", "Choisir un film");
+  const nextButton = document.createElement("button");
+  nextButton.classList.add("movies-arrow");
+  nextButton.type = "button";
+  nextButton.setAttribute("aria-label", "Films suivants");
+  nextButton.textContent = "›";
+  let currentIndex = 0;
+  let isProgrammaticScroll = false;
+  let programmaticScrollTimeout;
 
-  Object.values(moviesData).forEach(movie => {
+  movies.forEach((movie, index) => {
+    const dot = document.createElement("button");
+    dot.classList.add("movies-dot");
+    dot.type = "button";
+    dot.setAttribute("aria-label", `Afficher à partir de ${movie.name}`);
+    dot.addEventListener("click", () => scrollToMovie(index));
+    dots.appendChild(dot);
+  });
+
+  const updateActiveDot = pageIndex => {
+    Array.from(dots.children).forEach((dot, index) => {
+      if (index === pageIndex) {
+        dot.setAttribute("aria-current", "true");
+      } else {
+        dot.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  function createMovieCard(movie) {
     const movieCard = document.createElement("section");
     movieCard.classList.add("movie-box");
     movieCard.style.setProperty("--movie-primary-color", movie.movie_colors.primary_color.join(", "));
@@ -49,11 +98,134 @@ async function fillMoviesSelector() {
     movieTitle.appendChild(movieLogoFrame);
     movieTitle.appendChild(movieButton);
     movieCard.appendChild(movieTitle);
-    moviesSelector.appendChild(movieCard);
+    return movieCard;
+  }
+
+  const movieCards = movies.map(createMovieCard);
+  const getViewportPadding = () => {
+    const styles = window.getComputedStyle(viewport);
+    return {
+      left: Number.parseFloat(styles.paddingLeft) || 0,
+      right: Number.parseFloat(styles.paddingRight) || 0
+    };
+  };
+  const updateCarouselSpacing = () => {
+    if (!movieCards.length) {
+      return;
+    }
+
+    const padding = getViewportPadding();
+    const contentWidth = viewport.clientWidth - padding.left - padding.right;
+    const gap = Number.parseFloat(window.getComputedStyle(track).columnGap) || 0;
+    const isMobile = window.matchMedia("(max-width: 600px)").matches;
+    const cardWidth = isMobile ? contentWidth : (contentWidth - gap) / 2;
+    const centeredGutter = (contentWidth - cardWidth) / 2;
+    track.style.width = "max-content";
+    track.style.paddingLeft = `${centeredGutter}px`;
+    movieCards.forEach(card => {
+      card.style.flex = `0 0 ${cardWidth}px`;
+    });
+    const endGutter = Math.max(24, centeredGutter);
+    track.style.setProperty("--movies-end-gutter", `${Math.max(0, endGutter - gap)}px`);
+  };
+  const getCurrentMovieIndex = () => {
+    if (!movieCards.length) {
+      return 0;
+    }
+
+    const viewportRect = viewport.getBoundingClientRect();
+    const padding = getViewportPadding();
+    const viewportCenter = viewportRect.left + padding.left
+      + (viewport.clientWidth - padding.left - padding.right) / 2;
+    return movieCards.reduce((closestIndex, card, index) => {
+      const currentRect = card.getBoundingClientRect();
+      const closestRect = movieCards[closestIndex].getBoundingClientRect();
+      const currentDistance = Math.abs(currentRect.left + currentRect.width / 2 - viewportCenter);
+      const closestDistance = Math.abs(closestRect.left + closestRect.width / 2 - viewportCenter);
+      return currentDistance < closestDistance ? index : closestIndex;
+    }, 0);
+  };
+
+  const scrollToMovie = movieIndex => {
+    if (!movies.length) {
+      return;
+    }
+
+    const nextIndex = (movieIndex + movies.length) % movies.length;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    currentIndex = nextIndex;
+    updateActiveDot(currentIndex);
+    isProgrammaticScroll = true;
+    window.clearTimeout(programmaticScrollTimeout);
+    const card = movieCards[nextIndex];
+    const viewportRect = viewport.getBoundingClientRect();
+    const padding = getViewportPadding();
+    const contentWidth = viewport.clientWidth - padding.left - padding.right;
+    const centeredOffset = (contentWidth - card.getBoundingClientRect().width) / 2;
+    const left = card.getBoundingClientRect().left
+      - viewportRect.left
+      + viewport.scrollLeft
+      - padding.left
+      - centeredOffset;
+    viewport.scrollTo({ left, behavior: reduceMotion ? "auto" : "smooth" });
+    programmaticScrollTimeout = window.setTimeout(() => {
+      isProgrammaticScroll = false;
+    }, reduceMotion ? 0 : 600);
+  };
+
+  viewport.appendChild(track);
+  track.append(...movieCards);
+  controls.append(previousButton, dots, nextButton);
+  moviesSelector.append(viewport, controls);
+  updateCarouselSpacing();
+  updateActiveDot(currentIndex);
+  window.addEventListener("resize", updateCarouselSpacing);
+  previousButton.addEventListener("click", () => scrollToMovie(currentIndex - 1));
+  nextButton.addEventListener("click", () => scrollToMovie(currentIndex + 1));
+  viewport.addEventListener("wheel", event => {
+    const atStart = viewport.scrollLeft <= 1;
+    const atEnd = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 1;
+    if ((event.deltaX < 0 && atStart) || (event.deltaX > 0 && atEnd)) {
+      event.preventDefault();
+      scrollToMovie(event.deltaX > 0 ? 0 : movies.length - 1);
+    }
+  }, { passive: false });
+  let scrollEndTimeout;
+  viewport.addEventListener("scroll", () => {
+    window.clearTimeout(scrollEndTimeout);
+    scrollEndTimeout = window.setTimeout(() => {
+      if (!isProgrammaticScroll) {
+        currentIndex = getCurrentMovieIndex();
+        updateActiveDot(currentIndex);
+      }
+    }, 100);
+  }, { passive: true });
+  let touchStartX = 0;
+  let touchStartedAtStart = false;
+  let touchStartedAtEnd = false;
+  viewport.addEventListener("touchstart", event => {
+    touchStartX = event.changedTouches[0].clientX;
+    touchStartedAtStart = viewport.scrollLeft <= 1;
+    touchStartedAtEnd = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 1;
+  }, { passive: true });
+  viewport.addEventListener("touchend", event => {
+    const swipe = touchStartX - event.changedTouches[0].clientX;
+    if (swipe > 40 && touchStartedAtEnd) {
+      scrollToMovie(0);
+    } else if (swipe < -40 && touchStartedAtStart) {
+      scrollToMovie(movies.length - 1);
+    }
+  }, { passive: true });
+  viewport.addEventListener("keydown", event => {
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      const direction = event.key === "ArrowRight" ? 1 : -1;
+      scrollToMovie(currentIndex + direction);
+    }
   });
 }
 
-fillMoviesSelector(0, 20).catch(error => {
+fillMoviesSelector().catch(error => {
   console.error(error);
 });
 
@@ -70,7 +242,7 @@ async function fillActorsSelector() {
   }
 
   const actorsData = await loadActorsData();
-  const actors = Array.isArray(actorsData) ? actorsData : Object.values(actorsData);
+  const actors = actorsData;
   let actorsPerPage = 20;
   let currentPage = 0;
   let visibleActors = actors;

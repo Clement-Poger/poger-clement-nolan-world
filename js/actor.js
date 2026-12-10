@@ -32,7 +32,6 @@ function getActorAge(birthDate, referenceDate = new Date()) {
 function fillActorTimeline(actor, moviesData, timeline) {
   const movies = Object.values(moviesData).sort((first, second) => Number(first.year) - Number(second.year));
   timeline.style.setProperty("--actor-timeline-count", movies.length);
-  timeline.style.minWidth = `${movies.length * 120}px`;
 
   movies.forEach(movie => {
     const credit = Array.isArray(movie.actors)
@@ -136,28 +135,20 @@ async function fillActorPage() {
 
   fillActorTimeline(actor, moviesData, timeline);
   actorPage.hidden = false;
-  
+
   const previousActor = document.querySelector("[data-actor-prev]");
   const nextActor = document.querySelector("[data-actor-next]");
 
   if (!previousActor || !nextActor) {
     throw new Error("NV by Clement POGER: The actor navigation is incomplete.");
   }
-
-
   const currentActorIndex = actorsData.findIndex(item => item["actor-id"] === actorId);
-
-  previousActor.addEventListener("click", () => {
-    const previousActor = actorsData[(currentActorIndex - 1 + actorsData.length) % actorsData.length];
-    const previousActorId = previousActor["actor-id"];
-    window.location.href = getActorPageUrl(previousActorId).href;
-  });
-
-  nextActor.addEventListener("click", () => {
-    const nextActor = actorsData[(currentActorIndex + 1) % actorsData.length];
-    const nextActorId = nextActor["actor-id"];
-    window.location.href = getActorPageUrl(nextActorId).href;
-  });
+  const navigateActor = offset => {
+    const actorIndex = (currentActorIndex + offset + actorsData.length) % actorsData.length;
+    window.location.href = getActorPageUrl(actorsData[actorIndex]["actor-id"]).href;
+  };
+  previousActor.addEventListener("click", () => navigateActor(-1));
+  nextActor.addEventListener("click", () => navigateActor(1));
 }
 
 fillActorPage().catch(error => {
