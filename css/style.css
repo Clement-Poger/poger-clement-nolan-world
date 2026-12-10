@@ -1112,7 +1112,7 @@ body.light-theme .cast-search {
     display: flex;
     min-height: 54px;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 10px;
     padding: 12px;
     border: 1px solid var(--border);
@@ -1121,6 +1121,50 @@ body.light-theme .cast-search {
     font-weight: 700;
     text-decoration: none;
     transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.netflix::before, .prime-video::before, .canal-plus::before, .apple-tv::before,
+.disney-plus::before, .hbo::before, .youtube::before {
+    display: block;
+    width: 50px;
+    height: 50px;
+    content: "";
+    background-image: url("../img/stream/netflix.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    filter: brightness(0) invert(1);
+}
+
+.prime-video::before {
+    background-image: url("../img/stream/amazon-prime.svg");
+}
+
+.apple-tv::before {
+    background-image: url("../img/stream/apple-tv.svg");
+}
+
+.canal-plus::before {
+    background-image: url("../img/stream/canal.svg");
+}
+
+.disney-plus::before {
+    background-image: url("../img/stream/disney-plus.svg");
+}
+
+.hbo::before {
+    background-image: url("../img/stream/hbo.svg");
+}
+
+.youtube::before {
+    background-image: url("../img/stream/youtube.svg");
+}
+
+body.light-theme .netflix::before, body.light-theme .prime-video::before,
+body.light-theme .canal-plus::before, body.light-theme .apple-tv::before,
+body.light-theme .disney-plus::before, body.light-theme .hbo::before,
+body.light-theme .youtube::before {
+    filter: none;
 }
 
 body.light-theme .watch-platform,
@@ -1135,6 +1179,7 @@ body.light-theme .actor-facts>div {
 }
 
 .watch-platform span {
+    margin-left: auto;
     color: var(--movie-accent);
 }
 

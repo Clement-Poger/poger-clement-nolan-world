@@ -82,7 +82,8 @@ function fillWatchPlatforms(movie) {
     : [];
 
   platforms.forEach(platform => {
-    const link = createElement("a", "watch-platform", platform["platform-name"]);
+    const stream = platform["platform-name"].toLocaleLowerCase().replace(" ", "-").replace("+", "plus")
+    const link = createElement("a", `watch-platform ${stream}`, platform["platform-name"]);
     link.href = platform.link;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
