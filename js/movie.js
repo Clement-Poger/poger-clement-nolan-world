@@ -170,10 +170,10 @@ async function fillMoviePage() {
     applyMovieTheme(event.detail.isLight);
   });
 
-  const synopsisText = movie.synopsis?.trim() && movie.synopsis !== "Quick Synopsis"
+  let synopsisText = movie.synopsis?.trim() && movie.synopsis !== "Quick Synopsis"
     ? movie.synopsis
     : "Le synopsis de ce film sera bientôt disponible.";
-  synopsis.textContent = synopsisText;
+  synopsis.innerHTML = synopsisText;
   whyWatch.textContent = movie.why_watch?.trim() || "Informations à venir.";
 
   const trailerUrl = movie.trailers_link?.fr || movie.trailers_link?.us;

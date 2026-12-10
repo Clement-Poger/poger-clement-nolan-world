@@ -115,9 +115,6 @@ async function fillActorPage() {
     && movie.actors.some(movieActor => movieActor.actor_id === actor["actor-id"])
   ).length;
   const nolanMovieLabel = `${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"}`;
-  const nolanSummary = nolanMovieCount === 0
-    ? `Aucune participation de ${actor.name} à un film de Christopher Nolan n’est répertoriée.`
-    : `${actor.name} apparaît dans ${nolanMovieCount} film${nolanMovieCount === 1 ? "" : "s"} de Christopher Nolan répertorié${nolanMovieCount === 1 ? "" : "s"} dans les données du site.`;
   const ageReferenceDate = actor.death_date ? new Date(`${actor.death_date}T00:00:00`) : new Date();
   const actorAge = getActorAge(actor.birth_date, ageReferenceDate);
 
