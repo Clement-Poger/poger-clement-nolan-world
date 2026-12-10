@@ -1,4 +1,309 @@
 {
+    "batman-begins": {
+        "id": "batman-begins",
+        "name": "Batman Begins",
+        "year": "2005",
+        "director": "Christopher Nolan",
+        "poster": "./img/posters/batman-begins.jpg",
+        "logo": "./img/movies-logo/batman_begins_logo.png",
+        "movie_colors": {
+            "primary_color": [
+                255,
+                195,
+                54
+            ],
+            "secondary_color": [
+                161,
+                144,
+                97
+            ]
+        },
+        "trailers_link": {
+            "us": "https://www.youtube.com/watch?v=lirBhHXvDSg",
+            "fr": "https://www.youtube.com/watch?v=jXrFsn9pcZY"
+        },
+        "synopsis": "Après la mort de ses parents, Bruce Wayne revient à Gotham et cherche un moyen de combattre l'injustice qui gangrène la ville. Formé par la mystérieuse Ligue des ombres, il choisit de devenir Batman et affronte une menace qui vise à détruire Gotham.",
+        "why_watch": "Batman Begins raconte avec sobriété la naissance d'un héros et les peurs qui le façonnent. Entre enquête, entraînement et action, le film donne à Gotham une atmosphère réaliste et pose les bases de la trilogie.",
+        "where_watch": [
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/dp/amzn1.dv.gti.9ea9f6e4-c7d9-319f-e828-d79a8bb85e05"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/batman-begins/h/40442387_50889"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/9cd867d4-81e5-433a-839a-a1c111b2623d"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=8MI0R9QCQwc"
+            }],
+        "actors": [
+            {
+                "actor_id": 53,
+                "role": "Bruce Wayne / Batman"
+            },
+            {
+                "actor_id": 68,
+                "role": "Henri Ducard / Ra's al Ghul"
+            },
+            {
+                "actor_id": 2,
+                "role": "Alfred Pennyworth"
+            },
+            {
+                "actor_id": 69,
+                "role": "Rachel Dawes"
+            },
+            {
+                "actor_id": 56,
+                "role": "James Gordon"
+            },
+            {
+                "actor_id": 58,
+                "role": "Lucius Fox"
+            },
+            {
+                "actor_id": 9,
+                "role": "Dr. Jonathan Crane"
+            },
+            {
+                "actor_id": 14,
+                "role": "Faux Ra's al Ghul"
+            },
+            {
+                "actor_id": 71,
+                "role": "Carmine Falcone"
+            },
+            {
+                "actor_id": 70,
+                "role": "William Earle"
+            }
+        ],
+        "citations": [
+            {
+                "text": "Why do we fall, sir? So that we can learn to pick ourselves up.",
+                "author": "Thomas Wayne"
+            },
+            {
+                "text": "It's not who I am underneath, but what I do that defines me.",
+                "author": "Bruce Wayne"
+            },
+            {
+                "text": "A hero can be anyone.",
+                "author": "James Gordon"
+            },
+            {
+                "text": "People need dramatic examples to shake them out of apathy.",
+                "author": "Bruce Wayne"
+            }
+        ]
+    },
+    "the-prestige": {
+        "id": "the-prestige",
+        "name": "The Prestige",
+        "year": "2006",
+        "director": "Christopher Nolan",
+        "poster": "./img/posters/the-prestige.webp",
+        "logo": "./img/movies-logo/the_prestige_logo.webp",
+        "movie_colors": {
+            "primary_color": [
+                150,
+                91,
+                68
+            ],
+            "secondary_color": [
+                153,
+                98,
+                97
+            ]
+        },
+        "trailers_link": {
+            "us": "https://www.youtube.com/watch?v=RLtaA9fFNXU",
+            "fr": "https://www.youtube.com/watch?v=8UYo3uBaLe8"
+        },
+        "synopsis": "À la fin du XIXe siècle, deux magiciens londoniens, Robert Angier et Alfred Borden, deviennent rivaux après un tour de magie qui tourne au drame. Leur obsession de surpasser l'autre les entraîne dans une escalade de secrets, de sacrifices et d'illusions.",
+        "why_watch": "The Prestige transforme la rivalité de deux illusionnistes en un puzzle captivant sur l'ambition et le prix de la réussite. Chaque détail compte, et le film donne envie d'être revu pour repérer les indices semés par Nolan.",
+        "where_watch": [
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/dp/amzn1.dv.gti.f4a9f755-ff35-fd0a-d38e-80f9da908114"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/le-prestige/h/40436219_50889"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/ac5e7cf1-3087-4208-a5f0-199e80b1dc30"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=TDm5c_s10gs"
+            }],
+        "actors": [
+            {
+                "actor_id": 59,
+                "role": "Robert Angier"
+            },
+            {
+                "actor_id": 53,
+                "role": "Alfred Borden"
+            },
+            {
+                "actor_id": 2,
+                "role": "John Cutter"
+            },
+            {
+                "actor_id": 60,
+                "role": "Olivia Wenscombe"
+            },
+            {
+                "actor_id": 61,
+                "role": "Sarah Borden"
+            },
+            {
+                "actor_id": 62,
+                "role": "Alley"
+            },
+            {
+                "actor_id": 63,
+                "role": "Nikola Tesla"
+            },
+            {
+                "actor_id": 64,
+                "role": "Julia McCullough"
+            },
+            {
+                "actor_id": 65,
+                "role": "Milton"
+            }
+        ],
+        "citations": [
+            {
+                "text": "Are you watching closely?",
+                "author": "Alfred Borden"
+            },
+            {
+                "text": "The secret impresses no one. The trick you use it for is everything.",
+                "author": "Alfred Borden"
+            },
+            {
+                "text": "Now you're looking for the secret. But you won't find it, of course, because you aren't really looking.",
+                "author": "John Cutter"
+            },
+            {
+                "text": "The audience knows the truth. The world is simple. It's miserable. Solid all the way through. But if you could fool them, even for a second, then you can make them wonder.",
+                "author": "Alfred Borden"
+            }
+        ]
+    },
+    "the-dark-knight": {
+        "id": "the-dark-knight",
+        "name": "The Dark Knight",
+        "year": "2008",
+        "director": "Christopher Nolan",
+        "poster": "./img/posters/the-dark-knight.webp",
+        "logo": "./img/movies-logo/the_dark_knight_logo.svg",
+        "movie_colors": {
+            "primary_color": [
+                255,
+                135,
+                54
+            ],
+            "secondary_color": [
+                161,
+                122,
+                97
+            ]
+        },
+        "trailers_link": {
+            "us": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+            "fr": "https://www.youtube.com/watch?v=UMgb3hQCb08"
+        },
+        "synopsis": "Alors que Bruce Wayne poursuit sa croisade contre le crime à Gotham, l'arrivée du Joker plonge la ville dans le chaos. Avec le lieutenant Jim Gordon et le procureur Harvey Dent, Batman tente d'arrêter ce criminel imprévisible, qui pousse chacun à ses limites morales.",
+        "why_watch": "The Dark Knight est à la fois un thriller policier tendu et un film de super-héros spectaculaire. La confrontation entre Batman et le Joker, portée par des personnages complexes et des choix impossibles, en fait l'un des récits les plus marquants de Christopher Nolan.",
+        "where_watch": [
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/dp/amzn1.dv.gti.4aa9f68b-5e9d-1955-a451-d4d0087ef56c"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/the-dark-knight/h/40429566_50889"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/52217243-a137-45d6-9c6a-0dfab4633034"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=5dOGAvjdT7w"
+            }],
+        "actors": [
+            {
+                "actor_id": 53,
+                "role": "Bruce Wayne / Batman"
+            },
+            {
+                "actor_id": 54,
+                "role": "Joker"
+            },
+            {
+                "actor_id": 55,
+                "role": "Harvey Dent"
+            },
+            {
+                "actor_id": 56,
+                "role": "James Gordon"
+            },
+            {
+                "actor_id": 57,
+                "role": "Rachel Dawes"
+            },
+            {
+                "actor_id": 2,
+                "role": "Alfred Pennyworth"
+            },
+            {
+                "actor_id": 58,
+                "role": "Lucius Fox"
+            },
+            {
+                "actor_id": 9,
+                "role": "Dr. Jonathan Crane / Scarecrow"
+            },
+            {
+                "actor_id": 66,
+                "role": "Sal Maroni"
+            },
+            {
+                "actor_id": 67,
+                "role": "Le maire Anthony Garcia"
+            }
+        ],
+        "citations": [
+            {
+                "text": "Why so serious?",
+                "author": "Joker"
+            },
+            {
+                "text": "You either die a hero, or you live long enough to see yourself become the villain.",
+                "author": "Harvey Dent"
+            },
+            {
+                "text": "Some men just want to watch the world burn.",
+                "author": "Alfred Pennyworth"
+            },
+            {
+                "text": "It's not who I am underneath, but what I do that defines me.",
+                "author": "Bruce Wayne"
+            }
+        ]
+    },
     "inception": {
         "id": "inception",
         "name": "Inception",
@@ -116,6 +421,117 @@
             {
                 "text": "The dreamer can always remember the genesis of the idea. True inspiration is impossible to fake.",
                 "author": "Arthur"
+            }
+        ]
+    },
+    "the-dark-knight-rises": {
+        "id": "the-dark-knight-rises",
+        "name": "The Dark Knight Rises",
+        "year": "2012",
+        "director": "Christopher Nolan",
+        "poster": "./img/posters/the-dark-knight-rises.jpg",
+        "logo": "./img/movies-logo/the_dark_knight_rises_logo.svg",
+        "movie_colors": {
+            "primary_color": [
+                255,
+                75,
+                54
+            ],
+            "secondary_color": [
+                161,
+                100,
+                97
+            ]
+        },
+        "trailers_link": {
+            "us": "https://www.youtube.com/watch?v=g8evyE9TuYk",
+            "fr": "https://www.youtube.com/watch?v=OiqPQ7L_C00"
+        },
+        "synopsis": "Huit ans après les événements de The Dark Knight, Bruce Wayne vit retiré du monde tandis que Gotham connaît une paix fragile. L'arrivée de Bane et de Selina Kyle le pousse à reprendre le masque pour défendre la ville et affronter les conséquences de ses choix.",
+        "why_watch": "The Dark Knight Rises conclut la trilogie sur une grande échelle, avec une Gotham au bord du soulèvement et un héros contraint de se reconstruire. Le film mêle spectacle, tension et réflexion sur le sacrifice et l'espoir.",
+        "where_watch": [
+            {
+                "platform-name": "Prime Video",
+                "link": "https://www.primevideo.com/dp/amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375"
+            },
+            {
+                "platform-name": "Canal +",
+                "link": "https://www.canalplus.com/cinema/the-dark-knight-rises/h/40433119_50889"
+            },
+            {
+                "platform-name": "HBO",
+                "link": "https://www.hbomax.com/fr/fr/movie/6ce5965d-cdb2-4f9c-b22b-ae7a091d95a8"
+            },
+            {
+                "platform-name": "Youtube",
+                "link": "https://www.youtube.com/watch?v=JtPmFFTW3jc"
+            }],
+        "actors": [
+            {
+                "actor_id": 53,
+                "role": "Bruce Wayne / Batman"
+            },
+            {
+                "actor_id": 11,
+                "role": "Bane"
+            },
+            {
+                "actor_id": 1,
+                "role": "Selina Kyle"
+            },
+            {
+                "actor_id": 10,
+                "role": "John Blake"
+            },
+            {
+                "actor_id": 13,
+                "role": "Miranda Tate / Talia al Ghul"
+            },
+            {
+                "actor_id": 56,
+                "role": "James Gordon"
+            },
+            {
+                "actor_id": 2,
+                "role": "Alfred Pennyworth"
+            },
+            {
+                "actor_id": 58,
+                "role": "Lucius Fox"
+            },
+            {
+                "actor_id": 48,
+                "role": "Peter Foley"
+            },
+            {
+                "actor_id": 72,
+                "role": "Jen"
+            },
+            {
+                "actor_id": 9,
+                "role": "Dr. Jonathan Crane"
+            },
+            {
+                "actor_id": 68,
+                "role": "Ra's al Ghul"
+            }
+        ],
+        "citations": [
+            {
+                "text": "A hero can be anyone, even a man doing something as simple and reassuring as putting a coat around a young boy's shoulders.",
+                "author": "James Gordon"
+            },
+            {
+                "text": "The shadows betray you, because they belong to me.",
+                "author": "Bane"
+            },
+            {
+                "text": "You don't owe these people any more. You've given them everything.",
+                "author": "Alfred Pennyworth"
+            },
+            {
+                "text": "There's a storm coming, Mr. Wayne.",
+                "author": "Selina Kyle"
             }
         ]
     },

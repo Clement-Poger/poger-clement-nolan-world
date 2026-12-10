@@ -357,5 +357,150 @@
         "genre": "man",
         "birth_date": "1976-06-19",
         "real_name": "Corey Hawkins"
+    },
+    {
+        "actor-id": 53,
+        "name": "Christian Bale",
+        "genre": "man",
+        "birth_date": "1974-01-30",
+        "real_name": "Christian Charles Philip Bale"
+    },
+    {
+        "actor-id": 54,
+        "name": "Heath Ledger",
+        "genre": "man",
+        "birth_date": "1979-04-04",
+        "death_date": "2008-01-22",
+        "real_name": "Heath Andrew Ledger"
+    },
+    {
+        "actor-id": 55,
+        "name": "Aaron Eckhart",
+        "genre": "man",
+        "birth_date": "1968-03-12",
+        "real_name": "Aaron Edward Eckhart"
+    },
+    {
+        "actor-id": 56,
+        "name": "Gary Oldman",
+        "genre": "man",
+        "birth_date": "1958-03-21",
+        "real_name": "Gary Leonard Oldman"
+    },
+    {
+        "actor-id": 57,
+        "name": "Maggie Gyllenhaal",
+        "genre": "woman",
+        "birth_date": "1977-11-16",
+        "real_name": "Margalit Ruth Gyllenhaal"
+    },
+    {
+        "actor-id": 58,
+        "name": "Morgan Freeman",
+        "genre": "man",
+        "birth_date": "1937-06-01",
+        "real_name": "Morgan Freeman"
+    },
+    {
+        "actor-id": 59,
+        "name": "Hugh Jackman",
+        "genre": "man",
+        "birth_date": "1968-10-12",
+        "real_name": "Hugh Michael Jackman"
+    },
+    {
+        "actor-id": 60,
+        "name": "Scarlett Johansson",
+        "genre": "woman",
+        "birth_date": "1984-11-22",
+        "real_name": "Scarlett Ingrid Johansson"
+    },
+    {
+        "actor-id": 61,
+        "name": "Rebecca Hall",
+        "genre": "woman",
+        "birth_date": "1982-05-03",
+        "real_name": "Rebecca Maria Hall"
+    },
+    {
+        "actor-id": 62,
+        "name": "Andy Serkis",
+        "genre": "man",
+        "birth_date": "1964-04-20",
+        "real_name": "Andrew Clement Serkis"
+    },
+    {
+        "actor-id": 63,
+        "name": "David Bowie",
+        "genre": "man",
+        "birth_date": "1947-01-08",
+        "death_date": "2016-01-10",
+        "real_name": "David Robert Jones"
+    },
+    {
+        "actor-id": 64,
+        "name": "Piper Perabo",
+        "genre": "woman",
+        "birth_date": "1976-10-31",
+        "real_name": "Piper Lisa Perabo"
+    },
+    {
+        "actor-id": 65,
+        "name": "Ricky Jay",
+        "genre": "man",
+        "birth_date": "1946-06-26",
+        "death_date": "2018-11-24",
+        "real_name": "Richard Jay Potash"
+    },
+    {
+        "actor-id": 66,
+        "name": "Eric Roberts",
+        "genre": "man",
+        "birth_date": "1956-04-18",
+        "real_name": "Eric Anthony Roberts"
+    },
+    {
+        "actor-id": 67,
+        "name": "Nestor Carbonell",
+        "genre": "man",
+        "birth_date": "1967-12-01",
+        "real_name": "Nestor Gastón Carbonell"
+    },
+    {
+        "actor-id": 68,
+        "name": "Liam Neeson",
+        "genre": "man",
+        "birth_date": "1952-06-07",
+        "real_name": "William John Neeson"
+    },
+    {
+        "actor-id": 69,
+        "name": "Katie Holmes",
+        "genre": "woman",
+        "birth_date": "1978-12-18",
+        "real_name": "Kate Noelle Holmes"
+    },
+    {
+        "actor-id": 70,
+        "name": "Rutger Hauer",
+        "genre": "man",
+        "birth_date": "1944-01-23",
+        "death_date": "2019-07-19",
+        "real_name": "Rutger Oelsen Hauer"
+    },
+    {
+        "actor-id": 71,
+        "name": "Tom Wilkinson",
+        "genre": "man",
+        "birth_date": "1948-02-05",
+        "death_date": "2023-12-30",
+        "real_name": "Thomas Geoffrey Wilkinson"
+    },
+    {
+        "actor-id": 72,
+        "name": "Juno Temple",
+        "genre": "woman",
+        "birth_date": "1989-07-21",
+        "real_name": "Juno Violet Temple"
     }
 ]
