@@ -160,7 +160,6 @@
     }
 
     .movie-page .cast-role {
-        display: flex;
         max-height: 3em;
         opacity: 1;
         transform: none;
@@ -303,13 +302,6 @@
 
     .cast-list {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (hover: none) {
-    .home-page .cast-role,
-    .movie-page .cast-role {
-        display: none;
     }
 }
 
