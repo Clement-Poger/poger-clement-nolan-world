@@ -12,6 +12,7 @@ async function fillMoviesSelector() {
     throw new Error("NV by Clement POGER: Unable to find the movie selector section.");
   }
 
+  // Charge les données puis transforme l'objet JSON en liste de cartes.
   const moviesData = await loadMoviesData();
   const movies = Object.values(moviesData);
   const viewport = document.createElement("div");
@@ -51,10 +52,12 @@ async function fillMoviesSelector() {
         fill-rule="evenodd">
         </path>
       </svg>`;
+  // L'état du carrousel suit la position active et les défilements programmés.
   let currentIndex = 0;
   let isProgrammaticScroll = false;
   let programmaticScrollTimeout;
 
+  // Chaque point permet d'accéder directement à un film.
   movies.forEach((movie, index) => {
     const dot = document.createElement("button");
     dot.classList.add("movies-dot");
@@ -64,6 +67,7 @@ async function fillMoviesSelector() {
     dots.appendChild(dot);
   });
 
+  // Synchronise les indicateurs visuels avec la carte actuellement affichée.
   const updateActiveDot = pageIndex => {
     Array.from(dots.children).forEach((dot, index) => {
       if (index === pageIndex) {
@@ -74,6 +78,7 @@ async function fillMoviesSelector() {
     });
   };
 
+  // Construit une carte complète avec ses couleurs, son visuel et son lien.
   function createMovieCard(movie) {
     const movieCard = document.createElement("section");
     movieCard.classList.add("movie-box");
@@ -121,6 +126,7 @@ async function fillMoviesSelector() {
       right: Number.parseFloat(styles.paddingRight) || 0
     };
   };
+  // Calcule une largeur adaptée en conservant un film central sur ordinateur.
   const updateCarouselSpacing = () => {
     if (!movieCards.length) {
       return;
@@ -140,6 +146,7 @@ async function fillMoviesSelector() {
     const endGutter = Math.max(24, centeredGutter);
     track.style.setProperty("--movies-end-gutter", `${Math.max(0, endGutter - gap)}px`);
   };
+  // Détermine la carte la plus proche du centre visible.
   const getCurrentMovieIndex = () => {
     if (!movieCards.length) {
       return 0;
@@ -158,6 +165,7 @@ async function fillMoviesSelector() {
     }, 0);
   };
 
+  // Centre la carte demandée tout en respectant la préférence de mouvement réduit.
   const scrollToMovie = movieIndex => {
     if (!movies.length) {
       return;
@@ -194,6 +202,7 @@ async function fillMoviesSelector() {
   window.addEventListener("resize", updateCarouselSpacing);
   previousButton.addEventListener("click", () => scrollToMovie(currentIndex - 1));
   nextButton.addEventListener("click", () => scrollToMovie(currentIndex + 1));
+  // Ramène la navigation au premier ou dernier film aux limites du carrousel.
   viewport.addEventListener("wheel", event => {
     const atStart = viewport.scrollLeft <= 1;
     const atEnd = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 1;
@@ -202,6 +211,7 @@ async function fillMoviesSelector() {
       scrollToMovie(event.deltaX > 0 ? 0 : movies.length - 1);
     }
   }, { passive: false });
+  // Attend la fin du défilement avant de recalculer la carte active.
   let scrollEndTimeout;
   viewport.addEventListener("scroll", () => {
     window.clearTimeout(scrollEndTimeout);
@@ -212,6 +222,7 @@ async function fillMoviesSelector() {
       }
     }, 100);
   }, { passive: true });
+  // Les gestes de bord permettent de boucler entre les extrémités du carrousel.
   let touchStartX = 0;
   let touchStartedAtStart = false;
   let touchStartedAtEnd = false;
@@ -228,6 +239,7 @@ async function fillMoviesSelector() {
       scrollToMovie(movies.length - 1);
     }
   }, { passive: true });
+  // Rend le carrousel navigable avec les touches fléchées.
   viewport.addEventListener("keydown", event => {
     if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
       event.preventDefault();
@@ -254,11 +266,13 @@ async function fillActorsSelector() {
   }
 
   const actorsData = await loadActorsData();
+  // La liste visible peut être filtrée sans recharger les données complètes.
   const actors = actorsData;
   let actorsPerPage = 20;
   let currentPage = 0;
   let visibleActors = actors;
 
+  // Découpe les artistes en pages puis met à jour les commandes de navigation.
   const renderActors = () => {
     const pageCount = Math.ceil(visibleActors.length / actorsPerPage);
     currentPage = Math.min(currentPage, Math.max(pageCount - 1, 0));
@@ -302,6 +316,7 @@ async function fillActorsSelector() {
     nextButton.disabled = currentPage >= pageCount - 1;
   };
 
+  // Filtre les noms en tenant compte des caractères accentués français.
   const filterCast = () => {
     const query = searchInput.value.trim().toLocaleLowerCase("fr");
     visibleActors = actors.filter(actor => {
@@ -312,6 +327,7 @@ async function fillActorsSelector() {
     renderActors();
   };
 
+  // Ajuste le nombre d'artistes affichés selon la grille responsive.
   const updateActorsPerPage = () => {
     const columnCount = getComputedStyle(castList).gridTemplateColumns.split(/\s+/).length;
     const nextActorsPerPage = Math.max(columnCount, 1) * 2;

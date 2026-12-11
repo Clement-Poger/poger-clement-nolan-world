@@ -8,6 +8,7 @@ import {
   showPageStatus
 } from "./shared/site.js";
 
+// Calcule l'âge à partir d'une date de naissance valide.
 function getActorAge(birthDate, referenceDate = new Date()) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(birthDate || "")) {
     return null;
@@ -29,10 +30,12 @@ function getActorAge(birthDate, referenceDate = new Date()) {
   return age >= 0 ? age : null;
 }
 
+// Affiche tous les films sur une frise triée chronologiquement.
 function fillActorTimeline(actor, moviesData, timeline) {
   const movies = Object.values(moviesData).sort((first, second) => Number(first.year) - Number(second.year));
   timeline.style.setProperty("--actor-timeline-count", movies.length);
 
+  // Pour chaque film, distingue les participations de l'artiste des autres titres.
   movies.forEach(movie => {
     const credit = Array.isArray(movie.actors)
       ? movie.actors.find(movieActor => movieActor.actor_id === actor["actor-id"])
@@ -66,12 +69,14 @@ function fillActorTimeline(actor, moviesData, timeline) {
   });
 }
 
+// Charge l'artiste demandé dans l'URL puis remplit sa fiche.
 async function fillActorPage() {
   const actorPage = document.querySelector("[data-actor-page]");
   if (!actorPage) {
     throw new Error("NV by Clement POGER: Unable to find the actor detail page.");
   }
 
+  // L'identifiant est obligatoire et doit représenter un entier.
   const actorIdValue = new URLSearchParams(window.location.search).get("id");
   if (!actorIdValue) {
     showPageStatus("Aucun artiste n’a été sélectionné.");
@@ -84,6 +89,7 @@ async function fillActorPage() {
     return;
   }
 
+  // Les données nécessaires à la fiche sont chargées en parallèle.
   const [actorsData, moviesData] = await Promise.all([
     loadActorsData(),
     loadMoviesData()
@@ -109,6 +115,7 @@ async function fillActorPage() {
     throw new Error("NV by Clement POGER: The actor page template is incomplete.");
   }
 
+  // Compte uniquement les films où l'artiste apparaît dans le casting.
   const nolanMovieCount = Object.values(moviesData).filter(movie =>
     Array.isArray(movie.actors)
     && movie.actors.some(movieActor => movieActor.actor_id === actor["actor-id"])
@@ -117,6 +124,7 @@ async function fillActorPage() {
   const ageReferenceDate = actor.death_date ? new Date(`${actor.death_date}T00:00:00`) : new Date();
   const actorAge = getActorAge(actor.birth_date, ageReferenceDate);
 
+  // Utilise une silhouette selon le genre lorsque aucun portrait n'est fourni.
   portrait.src = resolveSiteAsset(
     actor.genre === "woman"
       ? "./img/actors/defaut-femme.svg"
@@ -133,6 +141,7 @@ async function fillActorPage() {
   nolanMovieCountElement.textContent = nolanMovieLabel;
   document.title = `${actor.name} — Nolan Verse`;
 
+  // Conserve la fiche masquée jusqu'à ce que toutes les informations soient prêtes.
   fillActorTimeline(actor, moviesData, timeline);
   actorPage.hidden = false;
 
@@ -143,6 +152,7 @@ async function fillActorPage() {
     throw new Error("NV by Clement POGER: The actor navigation is incomplete.");
   }
   const currentActorIndex = actorsData.findIndex(item => item["actor-id"] === actorId);
+  // La navigation reprend depuis le début ou la fin de la liste si nécessaire.
   const navigateActor = offset => {
     const actorIndex = (currentActorIndex + offset + actorsData.length) % actorsData.length;
     window.location.href = getActorPageUrl(actorsData[actorIndex]["actor-id"]).href;

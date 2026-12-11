@@ -7,6 +7,7 @@ import {
   showPageStatus
 } from "./shared/site.js";
 
+// Remplit la liste des acteurs présents dans ce film.
 function fillCast(movie, actorsData) {
   const castList = document.querySelector("[data-cast-list]");
   const emptyMessage = document.querySelector("[data-cast-empty]");
@@ -17,6 +18,7 @@ function fillCast(movie, actorsData) {
     throw new Error("NV by Clement POGER: The movie page cast section is incomplete.");
   }
 
+  // Limite l'affichage aux douze premières participations pour garder la page compacte.
   const movieActors = Array.isArray(movie.actors) ? movie.actors.slice(0, 12) : [];
   movieActors.forEach(movieActor => {
     const actorRecord = actorsData.find(actor => actor["actor-id"] === movieActor.actor_id);
@@ -47,6 +49,7 @@ function fillCast(movie, actorsData) {
     castList.appendChild(card);
   });
 
+  // Filtre localement les cartes selon le nom ou le rôle recherché.
   const filterCast = () => {
     const query = searchInput.value.trim().toLocaleLowerCase("fr");
     let visibleCount = 0;
@@ -77,6 +80,7 @@ function fillWatchPlatforms(movie) {
     throw new Error("NV by Clement POGER: The movie page watch section is incomplete.");
   }
 
+  // Ignore les liens incomplets afin d'éviter des boutons inutilisables.
   const platforms = Array.isArray(movie.where_watch)
     ? movie.where_watch.filter(platform => platform["platform-name"] && platform.link)
     : [];
@@ -100,12 +104,14 @@ async function fillMoviePage() {
     throw new Error("NV by Clement POGER: Unable to find the movie detail page.");
   }
 
+  // Retrouve le film demandé grâce au paramètre d'URL.
   const movieId = new URLSearchParams(window.location.search).get("id");
   if (!movieId) {
     showPageStatus("Aucun film n’a été sélectionné.");
     return;
   }
 
+  // Charge les films et les artistes simultanément pour préparer le casting.
   const [moviesData, actorsData] = await Promise.all([
     loadMoviesData(),
     loadActorsData()
@@ -130,6 +136,7 @@ async function fillMoviePage() {
     throw new Error("NV by Clement POGER: The movie page template is incomplete.");
   }
 
+  // Les couleurs du film servent à personnaliser tout le thème de la page.
   const primaryColor = movie.movie_colors.primary_color;
   const secondaryColor = movie.movie_colors.secondary_color;
 
@@ -140,6 +147,7 @@ async function fillMoviePage() {
   director.textContent = movie.director;
   document.title = `${movie.name} — Nolan Verse`;
 
+  // Calcule la luminosité relative afin de choisir une couleur de texte lisible.
   const linearizeColor = value => {
     const channel = value / 255;
     return channel <= 0.04045
@@ -157,6 +165,7 @@ async function fillMoviePage() {
   document.body.style.setProperty("--movie-accent-light", `rgb(${secondaryColor.join(" ")})`);
   document.body.style.setProperty("--movie-accent-light-ink", getInkColor(secondaryColor));
 
+  // Adapte le fond du film lorsque l'utilisateur change de thème global.
   const applyMovieTheme = isLight => {
     if (isLight) {
       document.body.style.removeProperty("background");
@@ -177,6 +186,7 @@ async function fillMoviePage() {
   synopsis.textContent = synopsisText;
   whyWatch.textContent = movie.why_watch?.trim() || "Informations à venir.";
 
+  // Privilégie la bande-annonce française, puis la version américaine.
   const trailerUrl = movie.trailers_link?.fr || movie.trailers_link?.us;
   if (trailerUrl) {
     trailerLink.href = trailerUrl;
@@ -187,6 +197,7 @@ async function fillMoviePage() {
   fillCast(movie, actorsData);
   fillWatchPlatforms(movie);
 
+  // Sélectionne une citation aléatoire parmi celles associées au film.
   const quote = Array.isArray(movie.citations) && movie.citations.length
     ? movie.citations[Math.floor(Math.random() * movie.citations.length)]
     : null;
