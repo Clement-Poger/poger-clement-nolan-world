@@ -1,7 +1,5 @@
 # Nolan Verse
 
-![Maquette du site : page d’accueil et fiche film](img/plan.png)
-
 Nolan Verse est un site statique consacré aux films de Christopher Nolan. Il permet d’explorer une sélection de neuf œuvres, d’accéder à leurs informations principales et de retrouver leur casting.
 
 L’objectif est de réunir sur une même interface l’essentiel pour choisir un film : son univers, son synopsis, les raisons de le découvrir, sa bande-annonce, ses acteurs et les plateformes indiquées pour le visionnage. La navigation reste simple et donne envie de passer d’une œuvre à l’autre.
@@ -35,7 +33,11 @@ Sur cette page, on retrouve notamment :
 
 ## Direction visuelle
 
-Le projet cherche à créer une expérience immersive sans compliquer l’accès à l’information. Les cartes et leurs animations au survol s’inspirent d’exemples de [UIverse](https://uiverse.io). Sur une fiche film, les couleurs d’accent du film se fondent progressivement dans une palette sombre et neutre.
+Le projet cherche à créer une expérience immersive sans compliquer l’accès à l’information. Basé sur les encyclopédies IMDB et Lutterboxed pour la structure, Les cartes et leurs animations au survol s’inspirent elles d’exemples de [UIverse](https://uiverse.io). Sur une fiche film, les couleurs d’accent du film se fondent progressivement dans une palette sombre et neutre.
+
+## Notion de Luminance
+Pour choisir entre blanc et noir pour un texte sur une image dans le JavaScript, j'utilise le principe de Luminance.
+Article sur la notion : [Link](https://fr.wikipedia.org/wiki/Luminance#Matriçage)
 
 ## Stack
 
