@@ -148,12 +148,14 @@ async function fillMoviePage() {
   document.title = `${movie.name} — Nolan Verse`;
 
   // Calcule la luminosité relative afin de choisir une couleur de texte lisible.
+  // Basé sur l'article Wikipedia "Luminance" (plus d'infos dans le README.md)
   const linearizeColor = value => {
     const channel = value / 255;
     return channel <= 0.04045
       ? channel / 12.92
       : ((channel + 0.055) / 1.055) ** 2.4;
   };
+
   const getInkColor = color => {
     const luminance = color
       .map(linearizeColor)
